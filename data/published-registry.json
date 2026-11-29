@@ -1,25 +1,4 @@
 {
- "1fc609f49362f1b2": {
-  "t": "India’s Government Fails to Crush Gen Z Protests: A Constitutional Crisis in Progress",
-  "d": "2026-10-14",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "bd51f1317217b156": {
-  "t": "Amit Shah Warns Rahul Gandhi of Defeat in 2029 Polls",
-  "d": "2026-10-14",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-nemotron"
- },
- "e1ce0a82d29913a8": {
-  "t": "Boat Capsize in Bihar's Vaishali: 13 Dead, 7 Injured, 3-4 Missing",
-  "d": "2026-10-14",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
  "01653b33ba91eeb8": {
   "t": "Keemo Paul Five-For Secures West Indies 2-2 TIE Against India in Hybrid Series",
   "d": "2026-10-15",
@@ -12595,6 +12574,195 @@
   "d": "2026-11-28",
   "c": "World",
   "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "e003f852a9ece347": {
+  "t": "Thirupparankundram Deepam: SC Order Ignites Legal & Political Firestorm",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ce0293fe0fc3f565": {
+  "t": "Immediate Reaction: Real Madrid 1-2 Deportivo Alavés",
+  "d": "2026-11-29",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "e190c34626e6fb56": {
+  "t": "Spain elections: What a government with the far right, a first since Franco, could mean | HT Explainers",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "f192b559ae573e2b": {
+  "t": "Sindarov Draws Game 4, Pushes Gukesh in World Chess Championship",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "01ffd6b59d54bd4b": {
+  "t": "India’s 2026 Bills Expand Presidential Electoral College, Reducing MP‑MLA Vote Weight",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "7dd109e78bc19dfb": {
+  "t": "Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces suppo",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "1ba878d65806d626": {
+  "t": "Sonia Gandhi Voter List Inclusion: Delhi Police Court Filing",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "dca5e1f835eeeb6f": {
+  "t": "UN Expert Barred: Costa Rica Faces Global Condemnation",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "572b2193ab06423f": {
+  "t": "India's Economy: Growth Strong, But Inflation Risks Loom",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "b3c48806ca5e0f2e": {
+  "t": "DMK Endorses Delimitation Bill: A Strategic Political Maneuver",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "c52c31754e24dba3": {
+  "t": "Jazan Refinery Attack: Saudi Security Under Scrutiny",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "defbaf92bc7bd377": {
+  "t": "SEBI Scrutiny: APL Apollo-Tata Steel Deal & Shareholder Safeguards",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "9abf0ed38150f175": {
+  "t": "Nvidia's Huang Ouster: CZ Cites Government Influence",
+  "d": "2026-11-29",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "9409d3caa1ed7f43": {
+  "t": "Constitutional Amendments Face Calls for Extended Public Scrutiny",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "a4b89ab9edaec922": {
+  "t": "Sharad Pawar’s Delimitation Deal: BJP Support and Supriya Sule’s Cabinet Prospect",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "6704dba1fc84cced": {
+  "t": "Global Brands Pivot: India Gains Amidst Bangladesh's Supply Chain Turmoil",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7217093e623be38a": {
+  "t": "India Slaps Five‑Fold Penalties on Number‑Plate Tampering and FASTag Evasion",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "709a62b9aaeef1dc": {
+  "t": "Supreme Court Justice, Election Chiefs to Oversee Constituency Redrawing",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "cc80a14c45b2ea1a": {
+  "t": "Women's Quota in India: Decades of Data on Impact",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "2140ffd2bd540cb6": {
+  "t": "India's Defence Chief Flags China-Pak-Turkey Security Threat",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7ec97ab5495f5f14": {
+  "t": "Bangladesh Political Tensions Escalate Over Hasina's Potential Return",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "0c1cc5547f59ee58": {
+  "t": "India's Power Sector Crossroads: Nuclear Sites, Discom Woes, and Investment Needs",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "ef5961e200642146": {
+  "t": "Saurav Das Says He’s Delhi‑Born on Piers Morgan; Passport Row Sparks Legal Scrutiny",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "31d2d17fb97aa8c4": {
+  "t": "Kuwait Drone Strike Kills Two Italians, Sparks Diplomatic Rift as Trump Claims War Powers",
+  "d": "2026-11-29",
+  "c": "World",
+  "k": "news",
+  "p": "groq"
+ },
+ "001c3c40f19ea31a": {
+  "t": "RSSB CET 12th Admit Card 2026 Live: Download, Dates, and Exam Day Tips",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "20e0bfb5b596d2d0": {
+  "t": "Inside Anant Singh’s Grand Bihar Wedding: Power, Horses, and Politics",
+  "d": "2026-11-29",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "horoscopes-2026-11-29": {
+  "t": "daily horoscopes",
+  "d": "2026-11-29",
+  "c": "Astrology",
+  "k": "special",
   "p": "vercel-nemotron-free"
  }
 }
