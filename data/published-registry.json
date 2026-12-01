@@ -1,109 +1,4 @@
 {
- "21984a470eb9ae4d": {
-  "t": "Houthi Attack on Aden Palace Kills 5, Strikes Saudi Infrastructure",
-  "d": "2026-10-16",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "d08c2d77086df8ce": {
-  "t": "Oregon Elementary Shooting: 3 Children, 1 Adult Killed",
-  "d": "2026-10-16",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "0ac8757db8cd1a81": {
-  "t": "Ebola Outbreak Expands to New Eastern Congolese Province Amid Growing Crisis",
-  "d": "2026-10-16",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "884332eda0c5777d": {
-  "t": "Mass Shooting Plot at U.S. Hindu Temple Foiled After Rifle Jams",
-  "d": "2026-10-16",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "e16c00f3fa79eed2": {
-  "t": "India-US Trade Deal First Tranche Finalised, Draft Expected Soon",
-  "d": "2026-10-16",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "6a2a7671b8062b1f": {
-  "t": "Houthi Strikes End Saudi Containment Strategy in Yemen",
-  "d": "2026-10-16",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "17816f3661db0811": {
-  "t": "One Petitioner Must Explain Conduct: Supreme Court Seeks Replies from CEC on ECI Protest Case",
-  "d": "2026-10-16",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "020977a7dac7c1d7": {
-  "t": "Imran Khan Faces Judicial Battle Over 'Leave India' Order After Protest Participation",
-  "d": "2026-10-16",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "fe3c518093148f15": {
-  "t": "Non-Hormonal Menopause Drug: Real-World Evidence and Patient Impact",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-nemotron-3.5-super-vl:free"
- },
- "4fab9fc870973e9f": {
-  "t": "Has the World Escaped COVID-19's Grip? 2026 Assessment",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "af5bdab123437cc9": {
-  "t": "Lean but Fatty? Why MASLD Strikes Even the Thinnest",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
- "907abae75921667f": {
-  "t": "Childhood Pneumonia: Prevention, Symptoms, and Treatment Guide",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-nemotron-3.5-super-vl:free"
- },
- "a0fda5da794dacfa": {
-  "t": "Possible HIV Exposure? Why PEP Treatment Must Begin Within 72 Hours",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-dots-3-note-preview:free"
- },
- "19957d251fc82c1f": {
-  "t": "H. pylori and Cancer Risk: What a Gastroenterologist Wants You to Know",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-nemotron-3.5-super-vl:free"
- },
- "6176aa5db5fc69bf": {
-  "t": "Santa Barbara Journalist Hospitalized by West Nile Virus; What It Means for Public Health",
-  "d": "2026-10-16",
-  "c": "Health",
-  "k": "news",
-  "p": "openrouter-lfm-2.5-2.6b:free"
- },
  "56476ce9cbdac6dc": {
   "t": "The Trauma Code Seasons 2 and 3: Ju Ji-hoon, Choo Young-woo Return",
   "d": "2026-10-19",
@@ -13252,5 +13147,194 @@
   "c": "Astrology",
   "k": "special",
   "p": "vercel-nemotron-free"
+ },
+ "ed4555744153759a": {
+  "t": "Anemia in Pregnancy: Elevated Heart Failure Risk Demands Vigilance",
+  "d": "2026-12-01",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "fa0b7606bbda1431": {
+  "t": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
+  "d": "2026-12-01",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "6ca2c166ac943efa": {
+  "t": "NCP (SP) Rift Deepens Over Delimitation Bill",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "000916b8c33a8e88": {
+  "t": "AHF marks World AIDS Day 2026 with events in 45 countries and a Ricky Martin concert",
+  "d": "2026-12-01",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "235798b7a3c64b69": {
+  "t": "Delimitation 2026: Owaisi Challenges Fairness, Abstains from Vote",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "bbb376e56180ae36": {
+  "t": "Ganga Water Treaty: Dhaka Dismisses Delhi's Concerns, Seeks Renewal",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "41ebc9e68289bc11": {
+  "t": "India's Labour Uprising: 1 Lakh Workers March on Parliament",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "c9664af8e0e2e653": {
+  "t": "Andhra Pradesh ULB Polls: NDA Secures Dominant Victory in Phase II",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "6436dc7bc710b3a7": {
+  "t": "PM tells women MPs over lunch diplomacy that he built such a large Parliament ‘to do something’",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "61191f228a957afd": {
+  "t": "Spain's Right Takes Power: EU Implications Analyzed by TIVRA News",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "cee3c3897cefb351": {
+  "t": "US Destroys Iranian Drone Laying Mines in Hormuz",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7abd9ba8b86c7540": {
+  "t": "Pahalgam Attack: India Alleges Chinese Satellite Surveillance, Beijing Denies",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "6d1a1002e114809b": {
+  "t": "Lok Sabha Debates Delimitation, Constitution Bills: A Deep Dive",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "1493aabefbcf8cf9": {
+  "t": "Israel's Rotating PM Plan: Netanyahu's Bid for Stability Amidst Political Turmoil",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "f78fbcdab91a1e5f": {
+  "t": "Bangladesh Speaker's 1971 War U-Turn: Diplomatic Fallout and Regional Stability",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "1383506f3a7c697f": {
+  "t": "DMK's Delimitation Stance vs. Kurian Joseph Committee",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "82d9da4aee363e44": {
+  "t": "NC Presses Amit Shah for Clear Timeline on Jammu & Kashmir Statehood",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "8e6bc5db3793824b": {
+  "t": "MP Priya Saroj Leaves Haldi Ceremony to Vote on Delimitation Bill",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "cde6bb2a09e0df19": {
+  "t": "INDIA Bloc Tensions: Yadav Questions Congress's Alliance Strategy",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "e1ca743f6e94a708": {
+  "t": "Tata Sons IPO Greenlit: Decoding India Inc.'s Landmark Listing in 2027",
+  "d": "2026-12-01",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "df6d663a1b13775a": {
+  "t": "Supreme Court Eyes Total Acid Ban: India's Retail Sales Under Scrutiny",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "701bdec9e92c1feb": {
+  "t": "Uddhav Thackeray Challenges Delimitation: A Political Crossroads",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "b804b668d52416e3": {
+  "t": "Supreme Court Declines Vande Mataram Mandate Stay",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "5b29dc62e8daf16a": {
+  "t": "RSS Chief: Nation Over Party, India's Global Rise Inevitable",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7625511dac5a273c": {
+  "t": "Shah-Owaisi Lok Sabha Exchange: Delimitation Sparks Heated Minority Debate",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ccf2f7f553c873ce": {
+  "t": "B.L. Verma Resigns as Union Minister as Rajya Sabha Term Ends",
+  "d": "2026-12-01",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "horoscopes-2026-12-01": {
+  "t": "daily horoscopes",
+  "d": "2026-12-01",
+  "c": "Astrology",
+  "k": "special",
+  "p": "groq"
  }
 }
