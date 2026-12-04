@@ -13931,5 +13931,187 @@
   "d": "2026-12-04",
   "c": "Analysis",
   "k": "analysis"
+ },
+ "f82b28a944a3153b": {
+  "t": "Google Unveils Pillowfort: AI-Powered 3D Game Maker",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "0a5e3f5f2529fc78": {
+  "t": "PJ.2.1 'Perijove': Understanding the New COVID-19 Variant",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "f5c487a62eaa3b2d": {
+  "t": "NASA Shares Stunning Space Station Aurora Footage",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "f26d57fcb1a33750": {
+  "t": "The Geminid Meteor Shower Peaks This December 2026",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "2575d727981300c1": {
+  "t": "Amarinder Singh Rejoins Congress, Political Repercussions Analyzed",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "1f4431326259094e": {
+  "t": "New AI Model Predicts Pulmonary Fibrosis Severity Accurately",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "2df6961b170ce938": {
+  "t": "Bengal Assembly Speaker Reinstates Rebel MLA as LoP",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "641a6dd3497eb7d4": {
+  "t": "India Redraws Electoral Map: Parliament Approves Delimitation Bill",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "0f78656f57f1c372": {
+  "t": "Madan Mitra Passes Away: TMC MLA and Ex-Minister Dies at 72",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "b77aeeae339cb088": {
+  "t": "Stalin Blasts Rahul Gandhi: 'DMK Target is Cover-Up for Betrayal'",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "8c8d19cb98f20a30": {
+  "t": "Guruvayur Apartment Blast: Two Dead, Multiple Injured",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "9f959ea79021a39c": {
+  "t": "Nvidia CEO Jensen Huang Faces Senate Inquiry Amid AI‑Industry Scrutiny",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "37f8bf358a7b0088": {
+  "t": "India's Parliament Approves 33% Women Reservation in Lok Sabha and State Assemblies",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "1f73fcfc641b244d": {
+  "t": "Kremlin Accuses France and UK of Nuclear Escalation Amid Denials",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "fe218d9ff9f449ef": {
+  "t": "Papua Unrest: 62 Dead in Independence-Linked Clashes",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "f6f74e9fc609a552": {
+  "t": "Four Syrian Soldiers Killed During Military Exercise in Saudi Arabia",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5f63e575b3725d21": {
+  "t": "RBI MPC: Rate Hike Signals Resilience, Growth Concerns Persist",
+  "d": "2026-12-04",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "b56bcef549faa89f": {
+  "t": "PM Modi Blasts Congress As Party Of Obstruction In Tirupati",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "3db6370c7770856a": {
+  "t": "DMK-Congress Tensions Flare Over Delimitation Row",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "d6f5d2709c3f3c39": {
+  "t": "Captain Amarinder Singh Quits BJP and Returns to Congress",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "7bbb47ed8c66bf51": {
+  "t": "FBI Captures Major Singh: Punjab Crime Syndicate Hit in California Raid",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "e9066b428cba8546": {
+  "t": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
+  "d": "2026-12-04",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "98f50d99755d44f8": {
+  "t": "UPPSC PCS Prelims 2026: Allahabad High Court Declines Stay",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "87e33cbecc6cc005": {
+  "t": "India’s Parliament Grows to 551 Seats – What It Means for Democracy and Public Spending",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "69aecb97c65bcae9": {
+  "t": "Delhi Court Defers Framing of Charges in IRCTC Hotels Scam Involving Lalu Yadav Family",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "881a952def4b57f4": {
+  "t": "Rahul Gandhi And RJD MP Misa Bharti Clash Over Delimitation Bill",
+  "d": "2026-12-04",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
  }
 }
