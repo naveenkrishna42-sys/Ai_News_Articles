@@ -14879,5 +14879,187 @@
   "d": "2026-12-06",
   "c": "Analysis",
   "k": "analysis"
+ },
+ "6251630d2fa3cca9": {
+  "t": "AI Giants Warn: OpenAI and Anthropic Accelerate Crypto Defenses",
+  "d": "2026-12-06",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "e18bdc0d7606d600": {
+  "t": "Diljit Dosanjh Stuns Lucknow Fan With Onstage Dance Before Wedding",
+  "d": "2026-12-06",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ca7a94f862580324": {
+  "t": "Andhra Clinches Maiden Syed Mushtaq Ali Title in Nagpur Thriller",
+  "d": "2026-12-06",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "4fca60c5c9810236": {
+  "t": "Vinod Kambli Hospitalised for Brain Clot; Undergoing Robotic Therapy",
+  "d": "2026-12-06",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "17ffa4385b756686": {
+  "t": "WHO Agency Classifies Cannabis Smoking as Probably Carcinogenic",
+  "d": "2026-12-06",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "3403cb4a8994b146": {
+  "t": "Congress Dominates Ladakh Council Polls, BJP Outperformed by Independents",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "cf166d0b4863b8fe": {
+  "t": "Israel Says Airstrike Killed Senior Hamas Military Chief in Gaza",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "c00a5178ab2f66e2": {
+  "t": "Kirti Azad Files Criminal Defamation Case Against Mahua Moitra",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "989108e2b419c129": {
+  "t": "Delimitation Bill Requires 14-State Ratification Before Presidential Nod",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "6be58cdfa4e4f10a": {
+  "t": "Tiger Escapes Vandalur Zoo, Found Inside Rehabilitation Centre – Forest Minister Responds",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "ce56333b1030f4f9": {
+  "t": "Rahul Gandhi on Delimitation: Politics vs. Management",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "f5ed46c6664fcdcb": {
+  "t": "U.S. Military Executes Former Major Nidal Hasan at Fort Hood",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "cec3b7060c142e4d": {
+  "t": "MH370 Search Resumes Amidst Family Hope",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "469d17714d94a232": {
+  "t": "CIA Chief John Ratcliffe: Iran Faces Total Oil Revenue Collapse",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "d54a8b331562dd20": {
+  "t": "Stock Market Hours Shift: Key Changes for Equity & F&O Traders",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "cdc70b80f24936a5": {
+  "t": "India Proposes Five-Year Anti-Dumping Duty on Chinese Paper and Rubber",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5b70998f61af58bc": {
+  "t": "Ladakh Election Results: Congress Dominates LAHDC Polls",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "d422da8bdb474b95": {
+  "t": "Sharad Pawar’s Potential NDA Move Shakes Maharashtra Politics",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "fda374ade6c898c3": {
+  "t": "Maharashtra Opposition Rift: NCP(SP) Skips Crucial MVA Meet",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "2494359424e87f56": {
+  "t": "India’s 2026 Wrapped: Analyzing PM Modi’s Milestone Recap",
+  "d": "2026-12-06",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "openrouter-gemma"
+ },
+ "7783b2fd67b8a373": {
+  "t": "Odisha Hooch Tragedy Claims Over 40 Lives Amid Urgent Probe",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "2332d55f0b2e88bf": {
+  "t": "Remembering Dr. B.R. Ambedkar: His Enduring Legacy on Mahaparinirvan Diwas",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "8de3a58026c04dd0": {
+  "t": "PM Modi, Amit Shah Signal Shift in India's Police Security Strategy",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "fd5afd0ec5e4305f": {
+  "t": "India and Canada Advance Toward Landmark Bilateral Trade Deal",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "0b8b3d5cc384d274": {
+  "t": "Congress Pushes to Oust RJD from I.N.D.I.A.; Mamata and Akhilesh Hold the Balance",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "dc716f40afb73a18": {
+  "t": "Kashmir Resorts Blanket In Snow As Winter Storms Hit",
+  "d": "2026-12-06",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
  }
 }
