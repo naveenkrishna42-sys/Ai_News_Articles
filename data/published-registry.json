@@ -1,130 +1,4 @@
 {
- "4f2cde2a0311b33b": {
-  "t": "Jio IPO Oversubscribed 5.3x: What Investors Need to Know",
-  "d": "2026-10-22",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "a8e95727c641524a": {
-  "t": "Global Diesel Prices Defy Trump-Russia Deal: Why Costs Remain High",
-  "d": "2026-10-22",
-  "c": "World",
-  "k": "news",
-  "p": "gemini"
- },
- "eda5c76caab2f6a3": {
-  "t": "Delhi High Court Reserves Verdict on Neha Bora's Peace Bond Challenge",
-  "d": "2026-10-22",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-kotak-811-zero-balance-savings-account-2026-10-22": {
-  "t": "Kotak 811: India's Zero Balance Digital Savings Account Deep Dive",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-makemytrip-flights-&-hotels-2026-10-22": {
-  "t": "MakeMyTrip: Unpacking India's Leading Travel Booking Platform",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "5848caa3f5ed3d6f": {
-  "t": "Microsoft Launches Standalone Cloud Playtime Packs for Xbox Insiders",
-  "d": "2026-10-22",
-  "c": "Technology",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "1cbd6eb711dee611": {
-  "t": "Tacrolimus Variability: A Silent Threat to Kidney Transplant Success",
-  "d": "2026-10-22",
-  "c": "Health",
-  "k": "news",
-  "p": "gemini"
- },
- "horoscopes-2026-10-22": {
-  "t": "daily horoscopes",
-  "d": "2026-10-22",
-  "c": "Astrology",
-  "k": "special",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "b24cad72f89e6d9f": {
-  "t": "Modi Urges Dialogue, Diplomacy in Call with Netanyahu on West Asia",
-  "d": "2026-10-22",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "4a65e2e625cf3f5d": {
-  "t": "Tamil Actor Karthik Sabesh Dies at 37: A Sudden Loss for Kollywood",
-  "d": "2026-10-22",
-  "c": "Entertainment",
-  "k": "news",
-  "p": "gemini"
- },
- "c7cc17a142a2012b": {
-  "t": "Oppo Find X10 & X10 Pro Max Launch: India Pricing & E-E-A-T Review",
-  "d": "2026-10-22",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-bob-card-etihad-travel-perks-2026-10-22": {
-  "t": "BOB Etihad Credit Card: Unlocking Premium Travel Benefits",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-coursera-professional-certificates-&-degrees-2026-10-22": {
-  "t": "Coursera: Strategic Upskilling with Certificates & Degrees for 2026",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "c0c8f063c5ee92cf": {
-  "t": "ZIPAIR 787-8 Flatbed Business Class Review [LAX to NRT]",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "deal-choice-hotels-us-&-international-2026-10-22": {
-  "t": "Choice Hotels US & International: A Value-Driven Stay Analysis",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-agoda-worldwide-hotel-booking-2026-10-22": {
-  "t": "...",
-  "d": "2026-10-22",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "c269c90ebaef4102": {
-  "t": "Puzhal Prison Breach: Escapees Apprehended, Seven Staff Suspended",
-  "d": "2026-10-22",
-  "c": "Chennai",
-  "k": "news",
-  "p": "gemini"
- },
- "68e824350102f935": {
-  "t": "Tibet Rocked: 7.0 Quake Kills 16, Injures Dozens",
-  "d": "2026-10-22",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
  "30c50083e3b9cfef": {
   "t": "Apple Unveils iPhone Duo to Challenge Foldable Market – Sales Begin Ahead of Launch",
   "d": "2026-10-23",
@@ -15243,5 +15117,206 @@
   "c": "India",
   "k": "news",
   "p": "groq-fast"
+ },
+ "3d0466e62397c9f2": {
+  "t": "Massive 2,000kg Car Bomb Threatens Reko Diq Mine Project",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5b602587d841352b": {
+  "t": "Adani Enterprises NCD Issue 2026: Yields Up To 9.25% Explained",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "25998a6b5f00902e": {
+  "t": "Vembu: AI Chip Wars Fuel Jensen Huang 'Scandal'; Advocates IBM/Apple Model",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "619d84c3902b93a9": {
+  "t": "Vrushakarma Box Office Day 3: Naga Chaitanya Film Crosses Rs 40 Crore",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "bbf4d5e3c5a41b84": {
+  "t": "Taunted for taking cab to MP assembly, BJP MLA buys scooty on EMI; gets stolen",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "d3534280a89883c5": {
+  "t": "Bollywood Hits Camp Nou: 'Daddy Cool' Echoes at FC Barcelona",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "547024ee824b856c": {
+  "t": "Sanju Samson's India Snub Sparks Fierce Debate Over Selection",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5d1a9f95ede0496c": {
+  "t": "Geminids Peak: Your Guide to December 2026's Meteor Shower",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "26abeb49e5534bbf": {
+  "t": "Nipah Virus Alert Issued in Southern India Amid New Cases",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "cd7fbc9ffcb8534b": {
+  "t": "Lalu Yadav Flags MP Voting Irregularities to Lok Sabha Speaker",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "11c6aa1c3f37b27a": {
+  "t": "Eisenkot Forms Israeli Government: What It Means for Regional Stability",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "b8fb43088ae20060": {
+  "t": "PM Modi's Madurai Temple Visit Sparks Political Debate",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5e61ed820a816250": {
+  "t": "Mumbai Actor Nabbed with US, Turkish Pistols; Pakistan Connection Unveiled",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "2534eca8606d1257": {
+  "t": "Zelenskyy Challenges Trump on Putin Stance",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "3a27116f6a44f3b7": {
+  "t": "Skyscraper in Riyadh Hit by Houthi Drone Strike",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "e5c163c5f5575a37": {
+  "t": "US F-16 Downed by Friendly Fire Near Hormuz",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "518083cd9855780c": {
+  "t": "Malaysia Resumes MH370 Search After 12 Years—Families Hope for Answers",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "69f5027e3dee8502": {
+  "t": "Sensex & Nifty Outlook: Key Triggers for Indian Markets Today",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "3bdb523eef6d3879": {
+  "t": "India's Auto Retail Sales Shatter Records in November 2026",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "699c7fa4749a9b70": {
+  "t": "CAN vs UAE Live: 8th Match Ball-by-Ball Analysis",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "da38c574d3a0a6d9": {
+  "t": "Apple's AI Pivot: Siri Hub & Agent App Store Strategy",
+  "d": "2026-12-07",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7db07303a9919ed9": {
+  "t": "Supreme Court Directs Bilkis Bano Impleaded in Convicts' Appeal",
+  "d": "2026-12-07",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "4405ca31803e5096": {
+  "t": "Modi's Tamil Nadu Visit: Devotion, Diplomacy, and Political Undercurrents",
+  "d": "2026-12-07",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "e9b33078e6f12b3f": {
+  "t": "Akhilesh Yadav Responds To Mayawati's Demand To Split Uttar Pradesh",
+  "d": "2026-12-07",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "10b0be0a211deb87": {
+  "t": "Ladakh Hill Council Polls: Congress Secures Landslide Victory",
+  "d": "2026-12-07",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "a8e0f23f93482865": {
+  "t": "Nifty IT Surges 3% Amid AI Financing Jitters: Market Impact",
+  "d": "2026-12-07",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "horoscopes-2026-12-07": {
+  "t": "daily horoscopes",
+  "d": "2026-12-07",
+  "c": "Astrology",
+  "k": "special",
+  "p": "gemini-flash-lite"
+ },
+ "analysis-11c6aa1c3f37b27a": {
+  "t": "Ex-general Eisenkot forms Israeli government. What’s next?",
+  "d": "2026-12-07",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "analysis-9b6fe92288c1d06e": {
+  "t": "Supreme Court allows Bilkis Bano to intervene in appeals by two gangrape convicts",
+  "d": "2026-12-07",
+  "c": "Analysis",
+  "k": "analysis"
  }
 }
