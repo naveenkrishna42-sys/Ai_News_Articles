@@ -15101,5 +15101,199 @@
   "c": "Astrology",
   "k": "special",
   "p": "groq"
+ },
+ "258e827056940ce6": {
+  "t": "Pakistan Strikes Cross-Border Targets Following Reko Diq Assault",
+  "d": "2026-12-08",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "13405bb8a861305b": {
+  "t": "Modi Targets AAP and Congress in Punjab Over Drug Menace",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "f9cce13ba57a9bb2": {
+  "t": "Abhijeet Dipke's CJP Post Sparks Major Political Speculation",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ef3815eee09cfbd2": {
+  "t": "Bangladesh Garment Sector: Protests Spark Firings and Suspensions",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "85a07fd1bd0ef296": {
+  "t": "Japan PM Sanae Takaichi Defends Rs 11 Lakh Makeup Fund Spending",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "319591b4a02f7d88": {
+  "t": "Delhi's new excise policy approved by Cabinet, liquor prices expected to rise | India News",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "2fd66926e32f70c8": {
+  "t": "Two die of Nipah in southern India, 2 more deaths likely linked",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "00c4ddc9fa237402": {
+  "t": "Indian Markets Hold Steady Pre‑Fed Decision as IT, Auto and Financials Slip",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "68fda1be19857b51": {
+  "t": "Madras HC Directs TN Forest Dept: Capture Vandalur Tiger Alive",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "fa4c97d14ac477aa": {
+  "t": "Supreme Court to Hear 2023 CEC Law Challenge on Jan 19, 2027",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "74a2616a58d63341": {
+  "t": "Supreme Court Intervenes in Stray Dog Crisis After Ex-Judge Paralysed",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "fb875add80e7e37e": {
+  "t": "Gold Rate Today December 8, 2026: Prices Surge Across Major Indian Cities Amid Peak Wedding Demand",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "0c2bb26fdf091d8d": {
+  "t": "Iran Nuclear Talks: Araghchi Confirms Fatwa Void Amid New Red Lines",
+  "d": "2026-12-08",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "03d2596a48d8bf4a": {
+  "t": "Centre Defends 'Leave India' Notice to Actor Imran Khan Using Social Media Evidence",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "b5a38ac206078f85": {
+  "t": "Tiger Strays onto Vandalur Road, Returns to Forest – What It Means for Safety and Conservation",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "9aa3554aa5600e29": {
+  "t": "Delhi Businessman Loses ₹27 Crore in US‑Linked Fraud",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "278900500ec95adc": {
+  "t": "Opposition's New Parliamentary Playbook Without Lalu Yadav and Sharad Pawar",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "3d4a7ed59f2ec4b8": {
+  "t": "BJP Blames Ladakh Groups for Hill Council Loss, Omar Abdullah Calls It Betrayal",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "e1f0d1473a5c380b": {
+  "t": "Ganges Water Treaty: India-Bangladesh Dilemma Looms",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "f477f1049e2ce1b4": {
+  "t": "India's Women's Reservation Bill: A New Era?",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "733df0d0d54fa4d0": {
+  "t": "Odisha’s Hooch Tragedy: Poisoned Liquor Claims Lives of the Poor",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "a1ed85d2db930050": {
+  "t": "Modi Criticises Opposition Over Venice Biennale Award Allegations",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "2a9f5e9c8c6d95f7": {
+  "t": "WhatsApp Scam Shield: E2EE Intact, On-Device Detection Arrives",
+  "d": "2026-12-08",
+  "c": "Business",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "2ab2397a1bca26fe": {
+  "t": "Five NDA-Ruled States Ratify Critical Delimitation Bill",
+  "d": "2026-12-08",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "d0c0aede3dd07be8": {
+  "t": "SpiceJet Faces Severe Cash Crunch as Auditor Resigns Amid Crisis",
+  "d": "2026-12-08",
+  "c": "Business",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5fe174dc43e4adc1": {
+  "t": "India Eases Scotch Import Rules: A Trade Win for UK Distillers",
+  "d": "2026-12-08",
+  "c": "Business",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "analysis-f0187cad63bd8d28": {
+  "t": "India-Canada trade deal uncertain days ahead of Modi’s visit, but signing ‘99%’ likely",
+  "d": "2026-12-08",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "analysis-305a4e9e43898425": {
+  "t": "Stones, scuffles and priests: Akhilesh's Ayodhya visit marred by protests; videos",
+  "d": "2026-12-08",
+  "c": "Analysis",
+  "k": "analysis"
  }
 }
