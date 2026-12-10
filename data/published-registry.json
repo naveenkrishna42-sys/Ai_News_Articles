@@ -1,452 +1,4 @@
 {
- "fecda9f3ed97778f": {
-  "t": "Kompany’s Bayern Absence: Tactical Fallout Amidst Health Scare",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "2a7facaa383132f6": {
-  "t": "France Erupts: Over 400,000 Protest, Paris Sees Clashes",
-  "d": "2026-10-25",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
- "87a33f778dc7b7da": {
-  "t": "...",
-  "d": "2026-10-25",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "d21f667a8b06366d": {
-  "t": "Jamia Millia Islamia Moves Classes Online Citing Student Safety",
-  "d": "2026-10-25",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "openrouter-nemotron-3.5-super-vl:free"
- },
- "deal-agoda-worldwide-hotel-booking-2026-10-25": {
-  "t": "Agoda Worldwide Hotel Booking Review: Unlocking Global Travel Value",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "afa446d7f698afc2": {
-  "t": "Vintage Stone Crystal Bead Necklace Price Drop Review",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "414af5090d6d641b": {
-  "t": "Mastering Quordle #1735: Strategic Insights for the Daily Challenge",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "279af7a0b96f7c55": {
-  "t": "PM Modi Engages AI Avatar of Swami Chinmayananda: A Digital Leap",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "455bb7ae068b205d": {
-  "t": "WestBridge–Princeton rift tests fund allocation logic",
-  "d": "2026-10-25",
-  "c": "Business",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "3d5dbb601e3a0a3c": {
-  "t": "Trump's Iran Gambit: Strike Threat, 'Beautiful Deal' Offer",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "a0e79f3e624d2ff2": {
-  "t": "Kaul's Memoir: CJI Chandrachud's Pre-Approval Practice Rocks Judiciary",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "37d09119aecf839b": {
-  "t": "Chennai Endocrinology Summit: Shaping the Future of Diabetes Care",
-  "d": "2026-10-25",
-  "c": "Chennai",
-  "k": "news",
-  "p": "gemini"
- },
- "88eaa58d51ff27ff": {
-  "t": "Amex Cruise Privileges Guide: Worth It?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "b2ffdcfa8e0703e0": {
-  "t": "Jaishankar: India Will Not Be Helpless Spectator in Global Crises",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "db0c5b9adaa5e361": {
-  "t": "Obama Condemns Trump's 'Cruelty & Corruption' in Midterm Push",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "f9518f4a06e7495c": {
-  "t": "Cyclone Arnab: Andhra & Odisha Brace for 'Very Severe' Impact",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "2d5924099f15de95": {
-  "t": "Operation Trident: ₹100 Cr Hawala, Narco-Cartel Busted Across Northeast",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-trip.com-international-flights-&-stays-2026-10-25": {
-  "t": "Trip.com International: Unpacking Value for Global Flights & Stays",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-udemy-tech-&-business-courses-2026-10-25": {
-  "t": "Udemy Tech & Business Courses Review: Unlocking Value in Online Learning",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "063cd66c4c426cf4": {
-  "t": "OnePlus Nord 6 Price Drop Review: Is This Mid-Range King Worth It?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "10ac566172a750ad": {
-  "t": "Budget Gaming Headsets: Clear Comms Under ₹3,000 Reviewed",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "3494021237b2d72b": {
-  "t": "Bombay HC Orders Action Against Cops, Magistrate Over Illegal Arrest",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "7b4719837403cc03": {
-  "t": "Mumbai Bomb Threats: Digital Vectors, Institutional Response Under Scrutiny",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "84d828e3703d1ba9": {
-  "t": "Mumbai's Air Quality Milestone: 2026 Trends and Winter Action",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "7fe98c5b752a2c28": {
-  "t": "Mumbai University Protests Escalate, Students Demand CEC's Arrest Over 'SIR' Initiative",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "6417261279ae5392": {
-  "t": "Tiger Shroff Case: Defence Challenges Crucial Weapon Evidence Chain",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "2bedcd07c4e0bd73": {
-  "t": "Beyond the Plate: What Makes a Restaurant Truly Great?",
-  "d": "2026-10-25",
-  "c": "Mumbai",
-  "k": "news",
-  "p": "gemini"
- },
- "37ac2aefe44ec1cc": {
-  "t": "RBI Tightens Bank AI Security Audit Standards",
-  "d": "2026-10-25",
-  "c": "Banking",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "1b1efaeb27293847": {
-  "t": "HP Omnipad 12 Review: Is This Under ₹46,000 Tablet Deal Worth It?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "dc69ff4a0272a5da": {
-  "t": "iPhone Air Review: Is Apple's Mid-Range Marvel Worth ₹34,999?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "2b2b5e597d7bbbc3": {
-  "t": "Motorola Edge 50 Ultra 5G: Is This Flagship Killer Worth ₹37,999?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "4e45b8da47eb94ad": {
-  "t": "Europe's Unrest: A Continent Grapples with Deepening Social Divides",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "5d2f34a4dec74eb5": {
-  "t": "Basheerbagh Statue Removal Fuels Hyderabad Naming Dispute",
-  "d": "2026-10-25",
-  "c": "Hyderabad",
-  "k": "news",
-  "p": "gemini"
- },
- "cfd9dfbd1838d131": {
-  "t": "India-EU FTA: December Deadline Looms for Landmark Trade Deal",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "c8490e71bf69903a": {
-  "t": "Cyclone Arnab Threatens East Coast: Preparedness Underway",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "9b161cdc79af122a": {
-  "t": "Virgin Atlantic Upper Class UK Award: Unbeatable Value at 23,000 Points",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "0915c2e856bc2ffc": {
-  "t": "The Shared Tablet: A Smart Family Tech Investment",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "e2578023425120a3": {
-  "t": "Fully Automatic Washing Machines: A Practical Guide for Patchy Water Supply",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "d125e81f2a73727e": {
-  "t": "Delhi's BS6 Mandate: Pre-2020 Vehicle Ban Looms",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "b8e46f399df5e2ae": {
-  "t": "Stock Market Weekly Wrap: Rs 16 lakh crore mcap wiped out — what lies ahead?",
-  "d": "2026-10-25",
-  "c": "Markets",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "292f31a99d44e7b4": {
-  "t": "Cyclone Arnab: Andhra Pradesh, Odisha Brace for Very Severe Impact",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "dd2fd67362528569": {
-  "t": "iPhone 17 Pro Max Price Drop Review: Is Apple's Latest Flagship Worth the Investment?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-bob-card-etihad-travel-perks-2026-10-25": {
-  "t": "BOB Card Etihad Travel Perks Review: Is This Co-Branded Card Worth It?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "862340ed5418805d": {
-  "t": "Amex vs. Capital One: A 2026 Expert Credit Card Ecosystem Analysis",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "12978b72c8ef2191": {
-  "t": "India-EU FTA: The Decisive Sprint Towards a Landmark December Deal",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "edcb3f057691bf3d": {
-  "t": "Pentagon's Global War Plan: Resilient Bases, 90-Day Readiness Push",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "c0b0fe2dfe8d822c": {
-  "t": "Will Apple Take Over Your Smart Home?",
-  "d": "2026-10-25",
-  "c": "Technology",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "30a9f5c53bf3bd1e": {
-  "t": "Machado's Return: A Seismic Shift in Venezuelan Politics",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "2a70813056625cc1": {
-  "t": "Touchland Bundle Deal Review: Massive Discount Inside",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "07054e8aca5d7de8": {
-  "t": "Samsung Galaxy A17 5G Price Drop Review: Is It Worth It?",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "7dd8b819a9f6023a": {
-  "t": "Juvenile Steals Uncle's Rs 14.5 Lakh Gold, Buys Thar SUV, Invites Uncle To Puja",
-  "d": "2026-10-25",
-  "c": "India",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "4fc13fc208ccbe09": {
-  "t": "Sensational Shadab Khan scripts one-wicket thriller for Pakistan",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "9386e67b2804462f": {
-  "t": "Lunar Outpost Race: NASA, SpaceX, Blue Origin Forge Moon Base Future",
-  "d": "2026-10-25",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "ff7b94a9d53da67d": {
-  "t": "IIT-M Faculty Shapes Global Molecular Electronics Breakthrough",
-  "d": "2026-10-25",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "c8589850176ba1c3": {
-  "t": "Hunter's Moon 2026: Observing October's Full Moon & Beyond",
-  "d": "2026-10-25",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "6c2b9a3a3c1846c3": {
-  "t": "Pollution Masks for Kids: Expert Guide to Selection and Fit",
-  "d": "2026-10-25",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "5261999371d0faca": {
-  "t": "iQOO 16R Clears TKDN: Rebrand or New Powerhouse for Global Market?",
-  "d": "2026-10-25",
-  "c": "Technology",
-  "k": "news",
-  "p": "gemini"
- },
- "4f1bdb34daafb697": {
-  "t": "Russia, Ukraine Agree on Ceasefire in Oleshky, Plan Talks Next Month",
-  "d": "2026-10-25",
-  "c": "World",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "93fa30606b92a59a": {
-  "t": "Bibha Chowdhuri: India's Unsung Cosmic Ray Pioneer Honoured",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "28cb5f4684a96f47": {
-  "t": "AirTag 2 Hits $23 on Amazon: Save $6 Today",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "0f4f55a8e21482d2": {
-  "t": "Delayed Fish Seed Release Worries Telangana Fishermen",
-  "d": "2026-10-25",
-  "c": "Hyderabad",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "7d108caa355476d4": {
-  "t": "iPhone Duo's Hinge Crisis: Early Buyers Face Screen Cracks, Warranty Woes",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "be6e731af3f45a2d": {
-  "t": "Machado's Return: Venezuela's Political Crossroads Deepens",
-  "d": "2026-10-25",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "1ea53ea9683b6eb4": {
-  "t": "OnePlus India Festive Offers: Navigating Real Value",
-  "d": "2026-10-25",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
  "0f10f99f9ab74281": {
   "t": "Justice Kaul Alleges Pressure, Questions Ex-CJI Chandrachud's Deference",
   "d": "2026-10-26",
@@ -15257,5 +14809,206 @@
   "c": "India",
   "k": "news",
   "p": "groq"
+ },
+ "e7a75c7694bb5c99": {
+  "t": "Educator Khan Sir Injured in Bihar Car Crash: Status Update",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "29c85d62ee7bfe9a": {
+  "t": "Loewe Atelier OLED TV Launches With 360 Custom Configurations",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "33228090b05f98d1": {
+  "t": "Omar Abdullah Backs Qazi Touqeer in Bigg Boss 20: A Political Endorsement?",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "92479ea09ef423ea": {
+  "t": "Gut Bacteria & DNA Markers for Colorectal Cancer Detection",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "7298104e026a0b44": {
+  "t": "SpiceJet stock suspended from trading on BSE; co appeals order before SAT",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "c0eabe28f4d825c9": {
+  "t": "Modi's Trade Diplomacy: Turning Trump's Tariffs into India-EU Deals",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "91cd1364159904a8": {
+  "t": "Israel's Parliament Votes on New Government, Netanyahu's Era Ends",
+  "d": "2026-12-10",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "80c4d290fbd603e1": {
+  "t": "Punjab Ex‑Minister Laljit Bhullar Dies by Suicide in Jail, Police Confirm",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "2c858ce231542a08": {
+  "t": "Pavan Kapoor Appointed India's New Foreign Secretary",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "63268302df06690c": {
+  "t": "India-Bangladesh Ganga Treaty: A Diplomatic Tightrope",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "baec4d2940822f09": {
+  "t": "Ghaziabad Honor Killing: iPhone Sparks Brutal Family Tragedy",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "51ac9af32ab763dd": {
+  "t": "Vandalur Tiger GFD-22: Search Intensifies Near Chennai",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "8309d8940ec6a330": {
+  "t": "Iran’s Gulf Tanker Strikes & US Sanctions: Why Peace Remains Elusive",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "6e1c8450a8a74c6f": {
+  "t": "Fed Rate Hike: Bitcoin Tops $50K Amid Economic Uncertainty",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "9dab0c9e9f14c468": {
+  "t": "Fed Rate Hikes Spark Market Volatility: What Investors Need to Know",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "a57eb2009407159d": {
+  "t": "Chrome 159 AI Tackles Scams, Patches 273 Vulnerabilities",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "4adc9ee65cc99988": {
+  "t": "Athletes: Diet Over Supplements for Peak Performance",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "249871a89fab186f": {
+  "t": "SC Bans Dargah Flag Hoisting at Disputed Thiruparankundram Tree",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "73bde4b86a2805d0": {
+  "t": "Kumki Elephants Deployed in Vandalur Tiger Search Operation",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "00ff1606aa09a1c7": {
+  "t": "Gold & Silver Rates on Dec 10, 2026: Retail Prices for 24K, 22K, 18K Gold & 999 Silver in Chennai, Mumbai, Del",
+  "d": "2026-12-10",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "fd1059003b81ede9": {
+  "t": "EU Council Approves India‑EU Free Trade Deal Ahead of Modi’s Brussels Signing",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "bb4c66235daff05b": {
+  "t": "U.S. Delays India Trade Deal Announcement at Miami G20, Says Rubio",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "8e0df6c907fe5ce9": {
+  "t": "850‑Seat Lok Sabha: What It Means for India's Democracy and the INDIA Bloc",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "000103bd661280dc": {
+  "t": "Bhagwant Mann Attacks PM Modi Over Punjab Rally and Turban Remarks",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "0327151f5ab5925f": {
+  "t": "India-US Bilateral Ties: Trade Turbulence and Strategic Shifts",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "30bc065e12e0aec0": {
+  "t": "Andaman Fitness Test Death: Rigorous Forest Recruitment Exam Scrutinized",
+  "d": "2026-12-10",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "horoscopes-2026-12-10": {
+  "t": "daily horoscopes",
+  "d": "2026-12-10",
+  "c": "Astrology",
+  "k": "special",
+  "p": "gemini"
+ },
+ "analysis-554337fb02ba3018": {
+  "t": "Thirupparankundram dargah hearing LIVE: Supreme Court allows Uroos, but bars flag hoisting outside dargah premises",
+  "d": "2026-12-10",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "analysis-c0eabe28f4d825c9": {
+  "t": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+  "d": "2026-12-10",
+  "c": "Analysis",
+  "k": "analysis"
  }
 }
