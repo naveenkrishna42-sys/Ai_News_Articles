@@ -1,326 +1,4 @@
 {
- "15554dc9bd2c797e": {
-  "t": "iPhone Duo Screen Cracks Linked to Hinge in iFixit Teardown",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-nemotron-3.5-super-vl:free"
- },
- "97ea868646f76600": {
-  "t": "Compelling, high-CTR headline under 75 chars",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "b5903dba59ced1bc": {
-  "t": "RBI Jammu Unleashes Financial Inclusion Drive: A Saturation Campaign Deep Dive",
-  "d": "2026-10-27",
-  "c": "Banking",
-  "k": "news",
-  "p": "gemini"
- },
- "e33b0ca50da531bc": {
-  "t": "RBI's New Data Centre: Fortifying India's Digital Payment Backbone",
-  "d": "2026-10-27",
-  "c": "Banking",
-  "k": "news",
-  "p": "gemini"
- },
- "dc479b2e66ad470d": {
-  "t": "...",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "1302310e38e932a4": {
-  "t": "UNSC Reform: India Demands Veto Parity for New Permanent Members",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "a487bfb52e889481": {
-  "t": "Hyderabad Farmhouse Tragedy: Death Prompts Foul Play Investigation",
-  "d": "2026-10-27",
-  "c": "India",
-  "k": "news",
-  "p": "gemini"
- },
- "e001ca94236cab99": {
-  "t": "ECI's 'Trade Secret' Stance Sparks Electoral Transparency Concerns",
-  "d": "2026-10-27",
-  "c": "India",
-  "k": "news",
-  "p": "gemini"
- },
- "8d4baae86e1a580b": {
-  "t": "How RBI Governor Malhotra clears doubts over the Sept 11 directive on board approvals",
-  "d": "2026-10-27",
-  "c": "Banking",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "84fcc09fb619ba57": {
-  "t": "NativePHP Mobile: Critical Security Update 4.6.1 Mandates Immediate Action",
-  "d": "2026-10-27",
-  "c": "Technology",
-  "k": "news",
-  "p": "gemini"
- },
- "9df8fc28b55097c6": {
-  "t": "Indian Media Challenges Data Law in SC: Press Freedom Under Threat?",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "71efb49fbd203be0": {
-  "t": "Lawrence Kazak Secures Prestigious NSERC McDonald Fellowship",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "72e2db04eb3b0e45": {
-  "t": "Lemurs Master Opera Singer's Trick for Loud Forest Calls",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "b24208076f94346c": {
-  "t": "Brown's Low-Visibility Cameras: A Leap for Autonomous Tech & Safety",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "4c6af03e20032170": {
-  "t": "Human Impact: Averting Earth's Next Ice Age?",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "a582b74df7798661": {
-  "t": "NASA Accelerates Moon Base Plan: Astronauts by 2028?",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "3f54f5f1c5f5c3d2": {
-  "t": "Ancient Lizard Tail in Amber: 99-Million-Year-Old Defense Revealed",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "5a2d0d4314fa3770": {
-  "t": "GRB 220706A: Unprecedented 27-Day Burst Challenges Cosmic Models",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "3e63b5bde9896576": {
-  "t": "JetBlue & Virgin Voyages Pioneer Child-Free Flights: A New Era for Tranquil Travel",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "65acc02ec175d923": {
-  "t": "Sun PhuQuoc Airways Anniversary Offer: Is This Travel Deal Worth It?",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "da21b740d2da6630": {
-  "t": "AI Fortifies Microsoft Teams: Phishing Defense, Deepfake Scans & Broader Cyber Threats",
-  "d": "2026-10-27",
-  "c": "Technology",
-  "k": "news",
-  "p": "gemini"
- },
- "6925a522863a52b3": {
-  "t": "Stealthy, Low-Cost Magnetic Tech Disrupts Drone Detection",
-  "d": "2026-10-27",
-  "c": "Technology",
-  "k": "news",
-  "p": "gemini"
- },
- "ef00781f80a46acf": {
-  "t": "Apple's Mid-Range Dilemma: Analyzing the Missing ₹60,000 iPhone",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "67273c065bb8fd9f": {
-  "t": "Unveiling Microtubule Vulnerabilities: A New Frontier in Cancer Therapy",
-  "d": "2026-10-27",
-  "c": "Science",
-  "k": "news",
-  "p": "gemini"
- },
- "29bf357c4fc21f34": {
-  "t": "Guwahati Hotel Shootout: Lease Dispute Claims Five Lives, CCTV Captures Attack",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "fe0d9ea692216caa": {
-  "t": "Jordan Strikes ISIS in Syria After Church Attack, Kills Over 20",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "012b4b8a6cef7802": {
-  "t": "Supreme Court Flags Medicine Overpricing: India's Pricing System Under Scrutiny",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "6226a0aded682cb8": {
-  "t": "AI Revolutionizes Early Detection of TB & Lung Cancer in India",
-  "d": "2026-10-27",
-  "c": "Health",
-  "k": "news",
-  "p": "gemini"
- },
- "a9a254c08fe3ceea": {
-  "t": "Apple Unveils 14-inch MacBook Pro with M6 Chip & Touchscreen: A Deep Dive",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "942a111b53c7c099": {
-  "t": "UK Charges Two in Alleged Iranian Plot at RAF Fairford",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "1844e0d44555c2fd": {
-  "t": "India's Supreme Court Challenges 1,000% Cancer Drug Mark-ups",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "ded18be75790db07": {
-  "t": "L&T Q2 Net Surges 33% to ₹5,202 Crore Amidst Record Order Inflow",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "e38673fcf0c7c25e": {
-  "t": "BoB, BOBCARD & MakeMyTrip Partner for Exclusive Travel Discounts",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "17cb36e099cbc8f0": {
-  "t": "Repo Rate Hike Looms: SBI Chief Predicts 50 BPS Jump",
-  "d": "2026-10-27",
-  "c": "Credit Cards & Cashback",
-  "k": "news",
-  "p": "gemini"
- },
- "451c7856c258832c": {
-  "t": "iPhone Duo 'Crackgate': Apple's Foldable Faces Screen Crisis",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "3e6ce3f7f7247bea": {
-  "t": "Bolsonaro's Son Flees Brazil: Political Fallout Deepens After Election Defeat",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "a433d0255ce13ba2": {
-  "t": "MLC Elections 2026: Decoding State Power Shifts & Regional Dynamics",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "26cf7cea9751cd1d": {
-  "t": "Amazon Great Indian Festival Reloaded: Gaming Phone Buyer's Guide",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "e695bf58935df92e": {
-  "t": "AI Momentum Fuels Wall Street: Tech Leads Market Rally",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "8215f1d6200564c3": {
-  "t": "Cyclone Arnab: Andhra Coast Braces for 'Very Severe' Landfall",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "0c9fae6ae9b1fff7": {
-  "t": "Samsung Galaxy A17 5G: £159 Amazon Deal Unpacked",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-udemy-tech-&-business-courses-2026-10-27": {
-  "t": "Udemy: Strategic Upskilling for Tech & Business Career Growth",
-  "d": "2026-10-27",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "7a09fa81c02679ba": {
-  "t": "Indian Markets Navigate Global Headwinds: Crude & Fed Weigh on Gains",
-  "d": "2026-10-27",
-  "c": "Markets",
-  "k": "news",
-  "p": "gemini"
- },
- "62842ee836a7f2e2": {
-  "t": "Tamil Nadu Jailbreak Exposes Critical Security System Flaws",
-  "d": "2026-10-27",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
- "44d5fd4d5bef1e48": {
-  "t": "Israel Election 2026: Coalition Chaos Looms After Tight Vote",
-  "d": "2026-10-27",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
- "0b5bd00fd6f88782": {
-  "t": "Apple Initiates iPhone Duo Replacement Amid Screen Crack Reports",
-  "d": "2026-10-27",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
  "b94e1ac64a66d7db": {
   "t": "Cyclone Arnab Landfall Continues Along Andhra Coast",
   "d": "2026-10-28",
@@ -14978,6 +14656,207 @@
  "analysis-f3e64df7aa838dc4": {
   "t": "Higher wage rule for H-1Bs clears White House review; Indian workers to face tougher job market",
   "d": "2026-12-11",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "ff612458384ccb13": {
+  "t": "Gadi Eisenkot Ousts Netanyahu: Global Reactions to Israel Shift",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "df3a67ae682873ce": {
+  "t": "Global Passport Data Breach Exposes Royals, Leaders, Tech CEOs",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "8412cc0dcb95080c": {
+  "t": "Nirmala Sitharaman Arrives In Sikkim For Public Sector Banks Review Meeting",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "72a93dd85b0ca1de": {
+  "t": "Nipah Virus Scare Grips Haryana After Telangana Deaths",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "3b87d897ecf2f55c": {
+  "t": "1 Killed In Shooting At US' Milwaukee Mosque, Teen Suspect Also Dead",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "89a3f45ff5414301": {
+  "t": "ED Dismantles Rs 417-Crore Punjab Drug Network Run By Rehab Doctor",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-qwen"
+ },
+ "6c0ff6d375e5dca1": {
+  "t": "US Raises H-1B Visa Wage Requirements: Impact on Indian Tech Professionals",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "daec4a302d24b50d": {
+  "t": "Viral Monkey 'Punch' Dies of Parasite Infection at Japanese Zoo",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "b155f3dd774f2466": {
+  "t": "Rahul Gandhi's Youth Employment Accusations in UP",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "d963534239db98e0": {
+  "t": "Ganga Water Treaty Expires: India-Bangladesh Seek New Accord",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "79cd20bd56460141": {
+  "t": "Kyiv Car Bomb Kills Senior Commander as Strike Wave Hits Ukraine",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "994e26c3c4619664": {
+  "t": "Sun Pharma's Organon Deal: A New Global Pharma Powerhouse",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "da843898b4fa6b3c": {
+  "t": "SpiceJet’s Trading Halt Threatens Fresh Capital Raise",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "cb6595cf54912017": {
+  "t": "India and Czech Republic Elevate Bilateral Ties to Strategic Partnership",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "2cd1f93039a80d73": {
+  "t": "Delhi-NCR Weather: December Rain Breaks Warmth, More Forecast",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "8aa7c263a6090a4f": {
+  "t": "Nagaland Refers RIIN Bill to Select Committee Amid Federal Push",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "c21acfc112c150fc": {
+  "t": "Oxford Historian's Kolkata Lecture Cancellation Sparks Outrage",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "9a3113db3cf16a07": {
+  "t": "ECINET Review Panel Controversy Raises Governance Concerns",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "a5977a38263886c9": {
+  "t": "Half of Indian States Ratify Delimitation Bill; President Murmu Awaits Final Assent",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "groq"
+ },
+ "2f97602eaf4b1a5b": {
+  "t": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "b1b95f11c86293cf": {
+  "t": "Muslim Bodies Protest Thiruparankundram SC Order",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "f8c99e935aa6bf4d": {
+  "t": "Shashi Tharoor’s ‘Two Jinnahs’ Remark Sparks Congress’s Quick Deflection",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "32559bb5d27b3389": {
+  "t": "UP Government Launches CM KAMAL Yojana With Rs 10,000 Aid for Women",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "f5c226242d78794b": {
+  "t": "Kerala HC Orders Strict 90,000 Pilgrim Cap at Sabarimala",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "a8e4ac31417eb679": {
+  "t": "BJP Pushes for 2x Seat Share as Alliance Talks With SAD Reach Final Stages",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "a523cc875715ae5d": {
+  "t": "Gujarat Court Denies Lawrence Bishnoi Temporary Bail",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "horoscopes-2026-12-12": {
+  "t": "daily horoscopes",
+  "d": "2026-12-12",
+  "c": "Astrology",
+  "k": "special",
+  "p": "gemini"
+ },
+ "analysis-db520b3230c9f7fa": {
+  "t": "How Canada's Carney and India's Modi are mending ruptured ties",
+  "d": "2026-12-12",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "analysis-df3a67ae682873ce": {
+  "t": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+  "d": "2026-12-12",
   "c": "Analysis",
   "k": "analysis"
  }
