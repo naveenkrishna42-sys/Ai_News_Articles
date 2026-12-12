@@ -14859,5 +14859,187 @@
   "d": "2026-12-12",
   "c": "Analysis",
   "k": "analysis"
+ },
+ "e53d79dcc823aaa3": {
+  "t": "Gaza Strikes Kill Six as Medical Teams Race to Save Unborn Child",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "939f0cc50f0c746b": {
+  "t": "BSF Foils Infiltration Bid Along Samba Border",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "567ee769c26cb9d1": {
+  "t": "India Women Escape South Africa's Bold Declaration to Secure Draw",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "groq"
+ },
+ "f1105257877348c8": {
+  "t": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "77ec39cbe369241b": {
+  "t": "Lakshya Sen Bows Out in Semifinals at BWF World Tour Finals 2026",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "573d3be380888911": {
+  "t": "India vs Sri Lanka ODI 2026: Home Advantage, World Cup Warm‑Up",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "01715f1f9fb0d937": {
+  "t": "Personalised Diets Show No Extra HbA1c Drop With Metformin",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini"
+ },
+ "b1e9a325da4c0d2e": {
+  "t": "Scorchers Dominate BBL Opener in Chennai",
+  "d": "2026-12-12",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "80c24b5d56865924": {
+  "t": "President Murmu Approves Laws for Women's Reservation",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "f47c7cb8461e4e92": {
+  "t": "Netanyahu Changes X Bio as Gadi Eisenkot Takes Power in Israel",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "33aa9b4ceddaeb46": {
+  "t": "India's 'SHER' AK-203: Indigenous Arms Milestone Achieved",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "fc5ab77491db5522": {
+  "t": "Haryana Steps Up Nipah Virus Surveillance After Tragic Fatalities",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "009e4aadbed04b57": {
+  "t": "Rajendra Pal Gautam's 'Jinnah' Remark Sparks Political Firestorm",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "be025b4ce0c098ac": {
+  "t": "Sharad Pawar Turns 86: Political Dynamics and Power Shifts",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "b2ce6fa5f27d7d37": {
+  "t": "Abhishek Banerjee Convoy Attack: Joka Incident Under Scrutiny",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "752dc9d502461607": {
+  "t": "Belgium Government Collapses After Budget Deadlock",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ae41d6b8dbb6da0f": {
+  "t": "Serbian Factory Blast: A Catastrophic Industrial Disaster",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "0f84ab02afa88b5d": {
+  "t": "Alice Huang's MegaSpeed Exit Followed US Federal Investigation",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "530c5ae6e7678393": {
+  "t": "WhatsApp’s SIM‑Binding Rule Faces Indian Backtrack: What Users Need to Know",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "groq"
+ },
+ "fa3482dabb725270": {
+  "t": "Gold Price Forecast 2027: Buy Now?",
+  "d": "2026-12-12",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "c6a3200a640baf8e": {
+  "t": "Modi Praises New Momentum in India-Canada Ties at Stadium Rally",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "6dd0278595b745fd": {
+  "t": "DMK Praises Sonia Gandhi, Jabs at Vijay: What It Means for Tamil Nadu Politics",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "0cdb9204d79735b7": {
+  "t": "Nipah Virus Alert: Telangana Cases Rise, Haryana on High Alert",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "1fd372b290065f45": {
+  "t": "Gas Leak Kills Five Workers at Chhatrapati Sambhajinagar Plant",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "39b1ea51d5acb359": {
+  "t": "UP Assembly Ratifies Delimitation & Women's Quota Bills",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "e22bfecad5f20881": {
+  "t": "UP & Uttarakhand Declare December 14 Holiday: Closures & Exams",
+  "d": "2026-12-12",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
  }
 }
