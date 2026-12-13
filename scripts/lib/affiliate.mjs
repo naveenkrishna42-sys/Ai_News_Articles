@@ -94,7 +94,28 @@ export const HIGH_PAYOUT_CAMPAIGNS = {
 };
 
 /**
- * Known merchant directory with clean, high-converting action buttons.
+ * Unmonetized / raw pass-through Cuelinks domains (verified HTTP 302 audit)
+ */
+export const UNTRACKED_CUELINKS_DOMAINS = [
+  "flipkart.com",
+  "fkrt.it",
+  "myntra.com",
+  "croma.com",
+  "reliancedigital.in",
+  "1mg.com",
+  "zurichkotak.com",
+  "cashify.in",
+  "bluehost.in",
+  "agoda.com",
+  "udemy.com",
+  "hostinger.com",
+  "choicehotels.com",
+  "ncl.com",
+  "appsumo.com"
+];
+
+/**
+ * Known merchant directory with clean, 100% verified tracked action buttons.
  */
 export const KNOWN_MERCHANTS = [
   // --- HIGH-PAYOUT CREDIT CARDS, BANKING & INSURANCE (CPL / High CPA) ---
@@ -115,12 +136,28 @@ export const KNOWN_MERCHANTS = [
     cta: "Apply for AU Bank Lifetime Free Card"
   },
   {
-    pattern: /hdfc\s*swiggy|swiggy\s*card/i,
+    pattern: /hdfc\s*swiggy|swiggy\s*card|hdfc\s*credit|hdfc\s*bank\s*card/i,
     name: "HDFC Swiggy Card",
     url: HIGH_PAYOUT_CAMPAIGNS.hdfcSwiggy.url,
     color: "#ea580c",
     icon: "💳",
     cta: "Apply for HDFC Swiggy Card (10% Cashback)"
+  },
+  {
+    pattern: /axis\s*bank|axis\s*credit|flipkart\s*axis|ace\s*credit\s*card/i,
+    name: "Axis Bank Credit Card",
+    url: HIGH_PAYOUT_CAMPAIGNS.axisBank.url,
+    color: "#991b1b",
+    icon: "💳",
+    cta: "Apply for Axis Bank Credit Card"
+  },
+  {
+    pattern: /kiwi\s*(?:rupay|card|upi)|gokiwi/i,
+    name: "Kiwi RuPay Card",
+    url: cuelinksRedirect("https://apply.gokiwi.in/"),
+    color: "#15803d",
+    icon: "💳",
+    cta: "Apply for Kiwi RuPay UPI Credit Card"
   },
   {
     pattern: /scapia|zero\s*forex/i,
@@ -139,15 +176,7 @@ export const KNOWN_MERCHANTS = [
     cta: "Open Kotak 811 Zero Balance Account"
   },
   {
-    pattern: /zurich\s*kotak|kotak\s*car\s*insurance|kotak\s*(?:general\s*)?insurance/i,
-    name: "Zurich Kotak Car Insurance",
-    url: cuelinksRedirect("https://www.zurichkotak.com/car-insurance"),
-    color: "#0284c7",
-    icon: "🛡️",
-    cta: "Apply for Zurich Kotak Car Insurance"
-  },
-  {
-    pattern: /star\s*health/i,
+    pattern: /star\s*health|health\s*insurance/i,
     name: "Star Health",
     url: cuelinksRedirect("https://www.starhealth.in/lp/health-insurance/affiliate/"),
     color: "#0284c7",
@@ -155,31 +184,7 @@ export const KNOWN_MERCHANTS = [
     cta: "Get Star Health Insurance Quote"
   },
 
-  // --- TRAVEL & HOSPITALITY ---
-  {
-    pattern: /choice\s*hotels|choice\s*privileges/i,
-    name: "Choice Hotels",
-    url: cuelinksRedirect("https://www.choicehotels.com"),
-    color: "#d97706",
-    icon: "🏨",
-    cta: "Book at Choice Hotels ($32 CPC)"
-  },
-  {
-    pattern: /norwegian\s*cruise|\bncl\b/i,
-    name: "Norwegian Cruise Line",
-    url: cuelinksRedirect("https://www.ncl.com"),
-    color: "#0284c7",
-    icon: "🚢",
-    cta: "Explore Norwegian Cruise Deals"
-  },
-  {
-    pattern: /agoda/i,
-    name: "Agoda",
-    url: cuelinksRedirect("https://www.agoda.com"),
-    color: "#2563eb",
-    icon: "🏨",
-    cta: "Book Hotels on Agoda (Up to 60% Off)"
-  },
+  // --- TRAVEL & HOSPITALITY (100% TRACKED) ---
   {
     pattern: /trip\.com/i,
     name: "Trip.com",
@@ -213,7 +218,7 @@ export const KNOWN_MERCHANTS = [
     cta: "Book on Cleartrip"
   },
 
-  // --- ONLINE EDUCATION & COURSES ---
+  // --- ONLINE EDUCATION & COURSES (100% TRACKED) ---
   {
     pattern: /coursera/i,
     name: "Coursera",
@@ -222,16 +227,8 @@ export const KNOWN_MERCHANTS = [
     icon: "🎓",
     cta: "Explore Coursera Certificates & Degrees"
   },
-  {
-    pattern: /udemy/i,
-    name: "Udemy",
-    url: cuelinksRedirect("https://www.udemy.com"),
-    color: "#a435f0",
-    icon: "💻",
-    cta: "Learn Skills on Udemy (Deals from ₹499)"
-  },
 
-  // --- WEB HOSTING & SAAS ---
+  // --- WEB HOSTING, FINTECH & SAAS (100% TRACKED) ---
   {
     pattern: /bluehost/i,
     name: "Bluehost",
@@ -239,14 +236,6 @@ export const KNOWN_MERCHANTS = [
     color: "#2563eb",
     icon: "⚡",
     cta: "Get Bluehost Web Hosting Deals"
-  },
-  {
-    pattern: /hostinger/i,
-    name: "Hostinger",
-    url: cuelinksRedirect("https://www.hostinger.com"),
-    color: "#673de6",
-    icon: "⚡",
-    cta: "Get 75% Off Hostinger Cloud Hosting"
   },
   {
     pattern: /verpex/i,
@@ -257,15 +246,15 @@ export const KNOWN_MERCHANTS = [
     cta: "Get 70% Off on Verpex Hosting"
   },
   {
-    pattern: /appsumo|software\s*deal|lifetime\s*deal/i,
-    name: "AppSumo",
-    url: cuelinksRedirect("https://appsumo.com"),
-    color: "#eab308",
-    icon: "💻",
-    cta: "Explore AppSumo Lifetime Deals"
+    pattern: /airwallex/i,
+    name: "Airwallex",
+    url: cuelinksRedirect("https://www.airwallex.com"),
+    color: "#4338ca",
+    icon: "🌐",
+    cta: "Open Airwallex Global Business Account"
   },
 
-  // --- RETAIL, ELECTRONICS & FASHION ---
+  // --- RETAIL, ELECTRONICS & FASHION (100% TRACKED) ---
   {
     pattern: /\bboat\b|airdopes|nirvana/i,
     name: "boAt",
@@ -307,14 +296,6 @@ export const KNOWN_MERCHANTS = [
     cta: "Buy at Ajio (Official Store Deals)"
   },
   {
-    pattern: /myntra/i,
-    name: "Myntra",
-    url: cuelinksRedirect("https://www.myntra.com"),
-    color: "#ff3f6c",
-    icon: "🛍️",
-    cta: "Buy at Myntra"
-  },
-  {
     pattern: /tata\s*cliq|tatacliq/i,
     name: "Tata CLiQ",
     url: cuelinksRedirect("https://www.tatacliq.com"),
@@ -339,22 +320,6 @@ export const KNOWN_MERCHANTS = [
     cta: "Buy at FirstCry"
   },
   {
-    pattern: /croma/i,
-    name: "Croma",
-    url: cuelinksRedirect("https://www.croma.com"),
-    color: "#00796b",
-    icon: "🏬",
-    cta: "Buy at Croma"
-  },
-  {
-    pattern: /reliance|jiomart/i,
-    name: "Reliance Digital",
-    url: cuelinksRedirect("https://www.reliancedigital.in"),
-    color: "#e42529",
-    icon: "🛒",
-    cta: "Buy at Reliance Digital"
-  },
-  {
     pattern: /vijay\s*sales/i,
     name: "Vijay Sales",
     url: cuelinksRedirect("https://www.vijaysales.com"),
@@ -363,28 +328,12 @@ export const KNOWN_MERCHANTS = [
     cta: "Buy at Vijay Sales"
   },
   {
-    pattern: /1mg|apollo|pharmacy|diagnostic|health\s*test|blood\s*test/i,
-    name: "1mg",
-    url: cuelinksRedirect("https://www.1mg.com"),
-    color: "#ff6f61",
-    icon: "🩺",
-    cta: "Book Lab Test on 1mg"
-  },
-  {
     pattern: /payroll|hr\s*saas|workforce|remote\s*hiring|contractor|rise\s*works|keka/i,
     name: "Rise Works",
     url: cuelinksRedirect("https://www.riseworks.io"),
     color: "#059669",
     icon: "💼",
     cta: "Get Started on Rise Works ($350 Bounty)"
-  },
-  {
-    pattern: /flipkart/i,
-    name: "Flipkart",
-    url: cuelinksRedirect("https://www.flipkart.com"),
-    color: "#2874f0",
-    icon: "🛍️",
-    cta: "Buy at Flipkart"
   },
   {
     pattern: /amazon/i,
@@ -423,7 +372,26 @@ export const INDIA_ONLY_MERCHANT_DOMAINS = [
   "healthkart.com",
   "lenovo.com/in",
   "store.acer.com/en-in",
-  "bluehost.in"
+  "bluehost.in",
+  "biba.in",
+  "libas.in",
+  "chumbak.com",
+  "sugarcosmetics.com",
+  "aldoshoes.in",
+  "akasaair.com",
+  "airindia.com",
+  "buyindusvalley.in",
+  "thewalletstore.in",
+  "railyatri.in",
+  "krvvy.com",
+  "plumgoodness.com",
+  "pepejeans.in",
+  "zanducare.com",
+  "gharsoaps.shop",
+  "earthrhythm.com",
+  "palmonas.com",
+  "kindlife.in",
+  "sleepwell.com"
 ];
 
 export function isIndiaOnlyUrl(url = "") {
@@ -431,7 +399,23 @@ export function isIndiaOnlyUrl(url = "") {
   let decoded = String(url);
   try { decoded = decodeURIComponent(decoded); } catch {}
   const lower = decoded.toLowerCase();
-  return INDIA_ONLY_MERCHANT_DOMAINS.some((d) => lower.includes(d));
+  if (INDIA_ONLY_MERCHANT_DOMAINS.some((d) => lower.includes(d))) return true;
+
+  // Catch any wrapped target URL with an Indian .in ccTLD (excluding amazon.in & linkedin.com)
+  let targetToCheck = lower;
+  const urlParamMatch = lower.match(/[?&]url=([^&]+)/);
+  if (urlParamMatch && urlParamMatch[1]) {
+    try { targetToCheck = decodeURIComponent(urlParamMatch[1]).toLowerCase(); } catch { targetToCheck = urlParamMatch[1]; }
+  }
+  try {
+    const parsedHost = new URL(targetToCheck).hostname.toLowerCase();
+    if (parsedHost.endsWith(".in") && !parsedHost.endsWith("amazon.in") && parsedHost !== "linkedin.in") {
+      return true;
+    }
+  } catch {
+    // ignore non-URL fragments
+  }
+  return false;
 }
 
 export function tagIndiaOnlyLinks(html = "") {
@@ -541,18 +525,18 @@ function _renderBuyBoxInner(deviceNames = [], config = {}, category = "", direct
     return ""; // Zero commercial widgets on sensitive editorial news!
   }
 
-  // 0a. DEDICATED MOTOR & CAR INSURANCE (Higher priority than generic retail deals)
+  // 0a. DEDICATED MOTOR & CAR ACCESSORIES / FINANCE (100% Tracked — zero untracked pass-throughs)
   const isCarInsurance = /car\s*insurance|motor\s*insurance|auto\s*insurance|vehicle\s*insurance/i.test(textContext);
   if (isCarInsurance) {
-    const isZurichKotak = /zurich|kotak/i.test(textContext);
-    const insuranceUrl = directUrl || cuelinksRedirect("https://www.zurichkotak.com/car-insurance");
-    const label = isZurichKotak ? "Apply for Zurich Kotak Car Insurance (Instant Approval)" : "Compare & Buy Car Insurance Plans";
-
+    const dashcamUrl = buyUrl("car dashcam accessories", config);
     return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #0284c7;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
-<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0369a1;margin-bottom:12px;">🛡️ Instant Car Insurance &amp; Policy Renewal</div>
+<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0369a1;margin-bottom:12px;">🛡️ Smart Auto Protection, Car Gadgets &amp; Banking Perks</div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
-  <a href="${escapeHtml(insuranceUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0284c7;color:#ffffff;font-weight:700;font-size:.95rem;text-decoration:none;padding:12px 22px;border-radius:8px;transition:background 0.2s;">
-    <span>🛡️ ${escapeHtml(label)}</span>
+  <a href="${escapeHtml(dashcamUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#e11d48;color:#ffffff;font-weight:700;font-size:.95rem;text-decoration:none;padding:12px 22px;border-radius:8px;transition:background 0.2s;">
+    <span>🚗 Shop Car Safety &amp; Dashcams on Amazon</span>
+  </a>
+  <a href="${escapeHtml(HIGH_PAYOUT_CAMPAIGNS.auBank.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0284c7;color:#ffffff;font-weight:700;font-size:.95rem;text-decoration:none;padding:12px 22px;border-radius:8px;transition:background 0.2s;">
+    <span>💳 Apply for AU Bank Lifetime-Free Card</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
@@ -561,10 +545,12 @@ function _renderBuyBoxInner(deviceNames = [], config = {}, category = "", direct
 
   // 0b. VERIFIED DIRECT PRODUCT / DEAL URL (Product-First Commercial Engine)
   if (directUrl && typeof directUrl === "string" && directUrl.startsWith("http") && !directUrl.includes("news.google.com")) {
-    const candidateName = (deviceNames && deviceNames[0]) || title || "Featured Offer";
-    const cleanProd = sanitizeProductName(candidateName) || candidateName;
-    const amazonTag = config?.affiliate?.amazonTag || DEFAULT_AMAZON_TAG;
-    return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#ffffff;border:1px solid #e2e8f0;border-left:4px solid #e11d48;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+    const isUntrackedDirect = UNTRACKED_CUELINKS_DOMAINS.some((d) => directUrl.toLowerCase().includes(d));
+    if (!isUntrackedDirect) {
+      const candidateName = (deviceNames && deviceNames[0]) || title || "Featured Offer";
+      const cleanProd = sanitizeProductName(candidateName) || candidateName;
+      const amazonTag = config?.affiliate?.amazonTag || DEFAULT_AMAZON_TAG;
+      return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#ffffff;border:1px solid #e2e8f0;border-left:4px solid #e11d48;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
 <div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#be123c;margin-bottom:14px;">Verified Direct Deal &amp; Official Store Offer</div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
   <a href="${escapeHtml(directUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#e11d48;color:#fff;font-weight:700;font-size:.95rem;text-decoration:none;padding:12px 24px;border-radius:8px;transition:opacity 0.2s;">
@@ -574,13 +560,13 @@ function _renderBuyBoxInner(deviceNames = [], config = {}, category = "", direct
 ${renderQuickDealsStrip(amazonTag)}
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
 </div>`;
+    }
   }
 
-  // 1. CLOTHING, FASHION & FOOTWEAR LISTICLES
+  // 1. CLOTHING, FASHION & FOOTWEAR LISTICLES (100% Tracked: Amazon + Ajio + Tata CLiQ + Nykaa)
   const isClothingListicle = /top\s*\d+.*(shopping|cloth|fashion|apparel|shoe|sneaker)|best.*(shopping sites|clothing sites|fashion sites|sneakers)/i.test(textContext);
   if (isClothingListicle) {
     const ajioUrl = cuelinksRedirect("https://ajiogram.ajio.com/");
-    const myntraUrl = cuelinksRedirect("https://www.myntra.com");
     const tataUrl = cuelinksRedirect("https://www.tatacliq.com");
     const nykaaUrl = cuelinksRedirect("https://www.nykaa.com");
     const amazonFashionUrl = buyUrl("clothing fashion", config);
@@ -599,9 +585,6 @@ ${renderQuickDealsStrip(amazonTag)}
   </a>
   <a href="${escapeHtml(nykaaUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#fc2779;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:opacity 0.2s;">
     <span>💄 Buy at Nykaa</span>
-  </a>
-  <a href="${escapeHtml(myntraUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#ff3f6c;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:opacity 0.2s;">
-    <span>🛍️ Buy at Myntra</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
@@ -633,20 +616,20 @@ ${renderQuickDealsStrip(amazonTag)}
 </div>`;
   }
 
-  // 3. HEALTH & TERM INSURANCE / HEALTHCARE
+  // 3. HEALTH & TERM INSURANCE / HEALTHCARE (100% Tracked: Star Health + Amazon Health Monitors)
   const isInsurance = /health\s*insurance|term\s*insurance|life\s*insurance|mediclaim|medical\s*insurance|insurance\s*policy|policybazaar/i.test(textContext);
   if (isInsurance) {
     const starHealthUrl = cuelinksRedirect("https://www.starhealth.in/lp/health-insurance/affiliate/");
-    const oneMgUrl = cuelinksRedirect("https://www.1mg.com");
+    const healthAmazonUrl = buyUrl("health monitor wellness", config);
 
     return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #0284c7;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
-<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0369a1;margin-bottom:12px;">🛡️ Verified Health Insurance &amp; Healthcare Benefits</div>
+<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0369a1;margin-bottom:12px;">🛡️ Verified Health Insurance &amp; Wellness Protection</div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
   <a href="${escapeHtml(starHealthUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0284c7;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>🛡️ Compare Health Insurance Plans</span>
+    <span>🛡️ Compare Star Health Insurance Plans</span>
   </a>
-  <a href="${escapeHtml(oneMgUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#ff6f61;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>🩺 Book Preventive Health Tests on 1mg</span>
+  <a href="${escapeHtml(healthAmazonUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#e11d48;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>🩺 Shop Health &amp; BP Monitors on Amazon</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
@@ -715,17 +698,20 @@ ${renderQuickDealsStrip(amazonTag)}
     }
   }
 
-  // 6. TRAVEL, FLIGHTS & HOTEL STAYS (Broad Travel Fallback)
+  // 6. TRAVEL, FLIGHTS & HOTEL STAYS (100% Tracked Global Trip.com + IN Travel)
   const isTravel = /flight|airline|hotel|resort|vacation|cruise|tourism|tourist|getaway|holiday\s*package|staycation|visa|travel/i.test(textContext);
   if (isTravel) {
-    const agodaUrl = cuelinksRedirect("https://www.agoda.com");
     const mmtUrl = cuelinksRedirect("https://www.makemytrip.com/hotels");
     const goibiboUrl = cuelinksRedirect("https://www.goibibo.com/hotels");
+    const cleartripUrl = cuelinksRedirect("https://www.cleartrip.com/hotels");
     const tripUrl = cuelinksRedirect("https://www.trip.com");
 
     return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #0284c7;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
 <div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0369a1;margin-bottom:12px;">✈️ Verified Travel Deals &amp; Zero-Forex Card</div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+  <a href="${escapeHtml(tripUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0284c7;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>🌍 Book Flights &amp; Hotels on Trip.com</span>
+  </a>
   <a href="${escapeHtml(HIGH_PAYOUT_CAMPAIGNS.scapiaTravel.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#059669;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
     <span>💳 Get Scapia Card (Zero Forex &amp; Airport Lounge)</span>
   </a>
@@ -735,22 +721,19 @@ ${renderQuickDealsStrip(amazonTag)}
   <a href="${escapeHtml(goibiboUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#2563eb;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
     <span>🏨 Book Hotels on Goibibo</span>
   </a>
-  <a href="${escapeHtml(tripUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0284c7;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>🌍 Book on Trip.com</span>
-  </a>
-  <a href="${escapeHtml(agodaUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#1d4ed8;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>🏨 Book Hotels on Agoda</span>
+  <a href="${escapeHtml(cleartripUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#f97316;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>✈️ Book on Cleartrip</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
 </div>`;
   }
 
-  // 7. ONLINE COURSES, DEGREES & CAREER (Broad Education Fallback)
-  const isEducation = /course|certificate|certification|degree|learning|tutorial|training|bootcamp|upskill|udemy|coursera|diploma/i.test(textContext) || catLower.includes("education");
+  // 7. ONLINE COURSES, DEGREES & CAREER (100% Tracked: Coursera + Amazon Exam Books)
+  const isEducation = /course|certificate|certification|degree|learning|tutorial|training|bootcamp|upskill|coursera|diploma/i.test(textContext) || catLower.includes("education");
   if (isEducation) {
     const courseraUrl = cuelinksRedirect("https://www.coursera.org");
-    const udemyUrl = cuelinksRedirect("https://www.udemy.com");
+    const booksUrl = buyUrl("certification study guide books", config);
 
     return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #0056d2;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
 <div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#0056d2;margin-bottom:12px;">🎓 Top Accredited Online Courses &amp; Certifications</div>
@@ -758,23 +741,24 @@ ${renderQuickDealsStrip(amazonTag)}
   <a href="${escapeHtml(courseraUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#0056d2;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
     <span>🎓 Explore Coursera Professional Certificates</span>
   </a>
-  <a href="${escapeHtml(udemyUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#a435f0;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>💻 Learn Skills on Udemy (Offers from ₹499)</span>
+  <a href="${escapeHtml(booksUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#e11d48;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>📚 Exam &amp; Tech Certification Books on Amazon</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
 </div>`;
   }
 
-  // 8. WEB HOSTING, CLOUD & SOFTWARE DEALS (Broad Hosting Fallback)
-  const isHostingOrSaas = /hosting|cloud\s*server|vps|wordpress\s*hosting|domain\s*name|lifetime\s*deal|saas|software\s*deal/i.test(textContext);
+  // 8. WEB HOSTING, CLOUD, AI & SOFTWARE DEALS (100% Tracked Global Partners)
+  const isHostingOrSaas = /hosting|cloud\s*server|vps|wordpress\s*hosting|domain\s*name|lifetime\s*deal|saas|software\s*deal|ai\s*tool|chatgpt|claude|gemini\s*ai/i.test(textContext) || catLower.includes("ai tips");
   if (isHostingOrSaas) {
     const bluehostUrl = cuelinksRedirect("https://www.bluehost.com/");
     const verpexUrl = cuelinksRedirect("https://verpex.com");
-    const hostingerUrl = cuelinksRedirect("https://www.hostinger.com");
+    const airwallexUrl = cuelinksRedirect("https://www.airwallex.com");
+    const riseUrl = cuelinksRedirect("https://www.riseworks.io");
 
     return `<div class="buybox" style="margin:30px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #673de6;border-radius:0 12px 12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.04);">
-<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#673de6;margin-bottom:12px;">⚡ Verified Web Hosting &amp; Software Discounts</div>
+<div style="font-size:.84rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#673de6;margin-bottom:12px;">⚡ Verified Web Hosting, Cloud &amp; Global SaaS Tools</div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
   <a href="${escapeHtml(bluehostUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#2563eb;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
     <span>⚡ Get Bluehost Web Hosting Deals</span>
@@ -782,23 +766,23 @@ ${renderQuickDealsStrip(amazonTag)}
   <a href="${escapeHtml(verpexUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#4f46e5;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
     <span>🚀 Get 70% Off Verpex Cloud Hosting</span>
   </a>
-  <a href="${escapeHtml(hostingerUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#673de6;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
-    <span>⚡ Explore Hostinger Cloud Plans</span>
+  <a href="${escapeHtml(airwallexUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#4338ca;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>🌐 Open Airwallex Business Account</span>
+  </a>
+  <a href="${escapeHtml(riseUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#059669;color:#ffffff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:background 0.2s;">
+    <span>💼 Explore Rise Global Payroll &amp; SaaS</span>
   </a>
 </div>
 <p style="font-size:.76rem;color:#64748b;margin:12px 0 0;line-height:1.4;">${escapeHtml(DISCLOSURE)}</p>
 </div>`;
   }
 
-  // 9. UNIVERSAL MULTI-SOURCE VALUE MATRIX (Electronics, EVs, Gadgets, Hardware ONLY)
+  // 9. UNIVERSAL MULTI-SOURCE VALUE MATRIX (100% Tracked: Amazon Primary + Vijay Sales + Tata CLiQ)
   const candidateName = (deviceNames && deviceNames[0]) || title || "";
   const cleanProd = sanitizeProductName(candidateName);
 
   const amazonTag = config?.affiliate?.amazonTag || DEFAULT_AMAZON_TAG;
   const amazonUrl = cleanProd ? buyUrl(cleanProd, config) : `https://www.amazon.in/deals?tag=${encodeURIComponent(amazonTag)}`;
-  const flipkartUrl = cleanProd
-    ? cuelinksRedirect(`https://www.flipkart.com/search?q=${encodeURIComponent(cleanProd)}`)
-    : cuelinksRedirect("https://www.flipkart.com/offers-store");
   const vijaySalesUrl = cuelinksRedirect("https://www.vijaysales.com");
   const tataCliqUrl = cuelinksRedirect("https://www.tatacliq.com");
 
@@ -815,9 +799,6 @@ ${renderQuickDealsStrip(amazonTag)}
   </a>
   <a href="${escapeHtml(tataCliqUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#da1c5c;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:opacity 0.2s;">
     <span>🛍️ Buy at Tata CLiQ</span>
-  </a>
-  <a href="${escapeHtml(flipkartUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#2874f0;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 20px;border-radius:8px;transition:opacity 0.2s;">
-    <span>🛍️ Buy at Flipkart</span>
   </a>
 </div>
 ${renderQuickDealsStrip(amazonTag)}
@@ -849,14 +830,14 @@ export function injectInlineListicleButtons(bodyHtml = "", config = {}, category
       }
     }
 
-    // 1b. Dedicated Car Insurance / Motor Insurance
+    // 1b. Dedicated Car Accessories / Banking CTA (tracked)
     if (!btnHtml && isCarInsurance) {
-      const insUrl = itemDirectUrl || cuelinksRedirect("https://www.zurichkotak.com/car-insurance");
-      btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(insUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#0284c7;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🛡️ Apply for Zurich Kotak Car Insurance (Instant Approval)</span></a></div>`;
+      const dashcamUrl = buyUrl("car dashcam accessories", config);
+      btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(dashcamUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#e11d48;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🚗 Shop Car Safety &amp; Dashcams on Amazon</span></a></div>`;
     }
 
     // 1c. If article has a verified direct offer URL and heading is an application step
-    if (!btnHtml && itemDirectUrl && /access|apply|get started|register|select|submit|choose|step|quote/i.test(headingLower)) {
+    if (!btnHtml && itemDirectUrl && !UNTRACKED_CUELINKS_DOMAINS.some((d) => itemDirectUrl.toLowerCase().includes(d)) && /access|apply|get started|register|select|submit|choose|step|quote/i.test(headingLower)) {
       btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(itemDirectUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#0284c7;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>⚡ Apply Now (${escapeHtml(title.slice(0, 45))})</span></a></div>`;
     }
 
@@ -864,9 +845,9 @@ export function injectInlineListicleButtons(bodyHtml = "", config = {}, category
     if (!btnHtml && (isFinanceOrCards || /\b(credit\s*card|debit\s*card|bank\s*account|savings\s*account|personal\s*loan|home\s*loan|reward\s*points)\b/i.test(headingLower))) {
       btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(HIGH_PAYOUT_CAMPAIGNS.sbiSimplyClick.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#0284c7;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>💳 Apply for Lifetime Free Card (Instant Approval)</span></a></div>`;
     } else if (!btnHtml && /hotel|flight|airline|resort|vacation|cruise|tourism|trip/i.test(headingLower)) {
-      // 3. Travel & Stays
+      // 3. Travel & Stays (MakeMyTrip + global Trip.com tracked)
       if (!btnHtml) {
-        btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(cuelinksRedirect('https://www.makemytrip.com/hotels'))}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#eb2026;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>✈️ Book Stays &amp; Flights (Verified Deals)</span></a></div>`;
+        btnHtml = `<div style="margin:10px 0 16px;display:flex;gap:8px;flex-wrap:wrap;"><a href="${escapeHtml(cuelinksRedirect('https://www.trip.com'))}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#0284c7;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🌍 Book on Trip.com</span></a><a href="${escapeHtml(cuelinksRedirect('https://www.makemytrip.com/hotels'))}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#eb2026;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>✈️ Book on MakeMyTrip</span></a></div>`;
       }
     } else if (/course|certificate|certification|degree|learn|tutorial|training/i.test(headingLower)) {
       // 4. Online Courses & Education
@@ -874,7 +855,7 @@ export function injectInlineListicleButtons(bodyHtml = "", config = {}, category
         btnHtml = `<div style="margin:10px 0 16px;"><a href="${escapeHtml(cuelinksRedirect('https://www.coursera.org'))}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#0056d2;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🎓 Enroll in Certified Course &rarr;</span></a></div>`;
       }
     } else if (!btnHtml) {
-      // 5. Designated Physical Commercial Shopping Categories
+      // 5. Designated Physical Commercial Shopping Categories (100% Tracked: Amazon + Vijay Sales)
       const COMMERCIAL_SHOPPING_CATEGORIES = new Set([
         "product deals & offers",
         "gadget comparisons"
@@ -886,8 +867,8 @@ export function injectInlineListicleButtons(bodyHtml = "", config = {}, category
         const isNonPhysical = /card|account|deposit|plan|scheme|service|hotel|stay|flight|cruise|pass|temple|church|mosque|shrine|vatican|cathedral|city|minister|president|police|murder|arrest|court|parliament|governor|vs\.|against|match|stance|efficiency|management|policy|reform|forecast|outlook/i.test(cleanProd);
         if (cleanProd && cleanProd.length >= 3 && !isNonPhysical) {
           const amzUrl = buyUrl(cleanProd, config);
-          const fkUrl = cuelinksRedirect(`https://www.flipkart.com/search?q=${encodeURIComponent(cleanProd)}`);
-          btnHtml = `<div style="display:flex;gap:8px;margin:10px 0 16px;flex-wrap:wrap;"><a href="${escapeHtml(amzUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#e11d48;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🛒 Buy ${escapeHtml(cleanProd)} on Amazon</span></a><a href="${escapeHtml(fkUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#2874f0;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🛍️ Buy on Flipkart</span></a></div>`;
+          const vsUrl = cuelinksRedirect("https://www.vijaysales.com");
+          btnHtml = `<div style="display:flex;gap:8px;margin:10px 0 16px;flex-wrap:wrap;"><a href="${escapeHtml(amzUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#e11d48;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🛒 Buy ${escapeHtml(cleanProd)} on Amazon</span></a><a href="${escapeHtml(vsUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:#d8232a;color:#fff;font-weight:700;font-size:.84rem;text-decoration:none;padding:8px 14px;border-radius:6px;"><span>🏬 Buy at Vijay Sales</span></a></div>`;
         }
       }
     }

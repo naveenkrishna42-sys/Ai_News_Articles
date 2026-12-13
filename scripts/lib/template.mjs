@@ -532,7 +532,7 @@ ${normalizeInlineMarkdown(bodyHtml)}
         }
         links[i].href = h;
       }
-      var inDomains = ["flipkart.com","vijaysales.com","tatacliq.com","ajio.com","myntra.com","nykaa.com","firstcry.com","1mg.com","starhealth.in","zurichkotak.com","sbicard.com","au.bank.in","hdfc.bank.in","axis.bank.in","scapia.cards","gokiwi.in","kotak811.com","bobcard.in","makemytrip.com","goibibo.com","cleartrip.com","boat-lifestyle.com","healthkart.com","lenovo.com/in","store.acer.com/en-in","bluehost.in"];
+      var inDomains = ["flipkart.com","vijaysales.com","tatacliq.com","ajio.com","myntra.com","nykaa.com","firstcry.com","1mg.com","starhealth.in","zurichkotak.com","sbicard.com","au.bank.in","hdfc.bank.in","axis.bank.in","scapia.cards","gokiwi.in","kotak811.com","bobcard.in","makemytrip.com","goibibo.com","cleartrip.com","boat-lifestyle.com","healthkart.com","lenovo.com/in","store.acer.com/en-in","bluehost.in","biba.in","libas.in","chumbak.com","sugarcosmetics.com","aldoshoes.in","akasaair.com","airindia.com","buyindusvalley.in","thewalletstore.in","railyatri.in","krvvy.com","plumgoodness.com","pepejeans.in","zanducare.com","gharsoaps.shop","earthrhythm.com","palmonas.com","kindlife.in","sleepwell.com"];
       var allLinks = document.querySelectorAll('a[data-geo="IN"], a[href*="linksredirect.com"]');
       for (var j = 0; j < allLinks.length; j++) {
         var el = allLinks[j];
@@ -543,6 +543,7 @@ ${normalizeInlineMarkdown(bodyHtml)}
           for (var k = 0; k < inDomains.length; k++) {
             if (raw.indexOf(inDomains[k]) !== -1) { hide = true; break; }
           }
+          if (!hide && /\.in(?:\/|\?|#|$)/.test(raw) && raw.indexOf("amazon.in") === -1) hide = true;
         }
         if (hide) {
           el.style.display = "none";

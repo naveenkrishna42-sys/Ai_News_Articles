@@ -82,6 +82,22 @@
     <div class="hero-dots" id="heroDots"></div>
   </section>
 
+  <!-- Verified Deals, Gadget Picks & Cashback Hub -->
+  <section class="deals-hub-strip" aria-label="Verified Deals and Cashback Hub" style="margin:22px 0 18px;padding:16px 20px;background:linear-gradient(135deg,#fff1f2 0%,#ffffff 100%);border:1px solid #fecdd3;border-left:4px solid #e11d48;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.03);">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <div>
+        <span style="font-weight:800;font-size:.9rem;color:#be123c;text-transform:uppercase;letter-spacing:0.6px;">🔥 Verified Deals, Gadget Picks &amp; Cashback Hub</span>
+        <span style="display:block;font-size:.78rem;color:#64748b;">Handpicked price drops, buyer comparisons, and high-value card offers</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="/category?cat=product-deals-offers" style="display:inline-flex;align-items:center;gap:5px;background:#ffffff;color:#0b1220;font-weight:700;font-size:.82rem;padding:8px 13px;border-radius:8px;text-decoration:none;border:1px solid #e2e8f0;">🛍️ Product Deals</a>
+        <a href="/category?cat=gadget-comparisons" style="display:inline-flex;align-items:center;gap:5px;background:#ffffff;color:#0b1220;font-weight:700;font-size:.82rem;padding:8px 13px;border-radius:8px;text-decoration:none;border:1px solid #e2e8f0;">📱 Gadget Comparisons</a>
+        <a href="/category?cat=credit-cards-cashback" style="display:inline-flex;align-items:center;gap:5px;background:#ffffff;color:#0b1220;font-weight:700;font-size:.82rem;padding:8px 13px;border-radius:8px;text-decoration:none;border:1px solid #e2e8f0;">💳 Cards &amp; Cashback</a>
+        <a id="homeAmazonDealsCta" href="https://www.amazon.in/gp/goldbox?tag=sirmohana-21" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:5px;background:#e11d48;color:#ffffff;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:8px;text-decoration:none;">🛒 Today's Amazon Lightning Deals &rarr;</a>
+      </div>
+    </div>
+  </section>
+
   <!-- Interactive Consumer Utilities & Tools Strip -->
   <section class="monetization-strip" aria-label="Interactive Consumer Utilities" style="margin:22px 0 28px;padding:18px 20px;background:#ffffff;border:1px solid #e2e8f0;border-left:4px solid #be123c;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,0.04);">
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
@@ -151,6 +167,19 @@
 </footer>
 
 <script src="/script.js" defer></script>
+<script>
+(function(){
+  try {
+    var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    var lang = (navigator.language || "").toUpperCase();
+    var isIndia = tz === "Asia/Kolkata" || tz === "Asia/Calcutta" || lang.endsWith("-IN");
+    var cta = document.getElementById("homeAmazonDealsCta");
+    if (cta && !isIndia) {
+      cta.href = cta.href.replace(/https?:\/\/(www\.)?amazon\.in/i, "https://www.amazon.com");
+    }
+  } catch(e) {}
+})();
+</script>
 
 </body>
 </html>

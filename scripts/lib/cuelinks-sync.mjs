@@ -448,27 +448,35 @@ export async function fetchLiveOffers(apiKey = CUELINKS_API_KEY, countryCode = "
   }
 }
 
-const UNMONETIZED_CUELINKS_CAMPAIGNS = /\b(udemy|agoda|choice\s*hotels|hostinger|appsumo|zurich\s*kotak)\b|udemy\.com|agoda\.com|choicehotels\.com|hostinger\.com|appsumo\.com|zurichkotak\.com/i;
+const UNMONETIZED_CUELINKS_CAMPAIGNS = /\b(flipkart|myntra|croma|reliance\s*digital|1mg|zurich\s*kotak|cashify|agoda|udemy|hostinger|choice\s*hotels|norwegian\s*cruise|appsumo)\b|flipkart\.com|fkrt\.it|myntra\.com|croma\.com|reliancedigital\.in|1mg\.com|zurichkotak\.com|cashify\.in|bluehost\.in|agoda\.com|udemy\.com|hostinger\.com|choicehotels\.com|ncl\.com|appsumo\.com/i;
 
 /**
  * Product-First Verified Deals Selector
  * Returns structured, verified, active commercial stories directly anchored to live products.
+ * Deduplicates to at most 1 top offer per merchant, scored via scoreOffer(), capped at 10.
  */
 export async function getVerifiedProductDeals() {
   const liveOffers = await fetchLiveOffers(CUELINKS_API_KEY, "", { allowDefaultFallback: false });
+  const sortedOffers = [...liveOffers].sort((a, b) => scoreOffer(b).score - scoreOffer(a).score);
+  const seenMerchants = new Set();
   const verifiedDeals = [];
 
-  for (const offer of liveOffers) {
+  for (const offer of sortedOffers) {
     // Skip evergreen CPL brochure entries unless they carry an actual time-bound promo code or expiry date
     if (offer.isCpl && !offer.coupon_code && !offer.end_date) continue;
     const title = offer.title || offer.name || "";
     if (!title || title.length < 10) continue;
 
     const merchant = offer.campaign_name || offer.name || "Verified Partner";
+    const merchantKey = merchant.toLowerCase().trim();
+    if (seenMerchants.has(merchantKey)) continue;
+
     let trackingUrl = offer.tracking_url || offer.url || "";
     if (UNMONETIZED_CUELINKS_CAMPAIGNS.test(`${merchant} ${trackingUrl}`)) {
       continue;
     }
+
+    seenMerchants.add(merchantKey);
 
     if (trackingUrl.includes("linksredirect.com")) {
       trackingUrl = normalizeZurichKotakUrl(trackingUrl.replace(/cid=\d+/, "cid=316413"));
@@ -496,6 +504,8 @@ export async function getVerifiedProductDeals() {
       summary: offer.description || `${merchant} verified commercial offer and application link.`,
       isProductFirstDeal: true
     });
+
+    if (verifiedDeals.length >= 10) break;
   }
 
   return verifiedDeals;

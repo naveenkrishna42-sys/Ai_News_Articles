@@ -487,6 +487,24 @@ function main() {
     slug: a.slug
   }));
 
+  const commercialSlugs = new Set([
+    "product-deals-offers",
+    "gadget-comparisons",
+    "credit-cards-cashback",
+    "ai-tips-tools"
+  ]);
+  relatedMap["deals"] = published
+    .filter((a) => commercialSlugs.has(slugifyCategory(a.category)))
+    .slice(0, 6)
+    .map((a) => ({
+      title: a.title,
+      url: a.url,
+      image: a.image,
+      date: a.date,
+      category: a.category,
+      slug: a.slug,
+    }));
+
   writeFileSync(
     path.join(PUBLIC_DIR, "related-feed.json"),
     JSON.stringify(relatedMap)

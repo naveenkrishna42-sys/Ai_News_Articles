@@ -390,7 +390,11 @@ export default {
               "sbicard.com", "au.bank.in", "hdfc.bank.in", "axis.bank.in", "scapia.cards",
               "gokiwi.in", "kotak811.com", "bobcard.in", "makemytrip.com", "goibibo.com",
               "cleartrip.com", "boat-lifestyle.com", "healthkart.com", "lenovo.com/in",
-              "store.acer.com/en-in", "bluehost.in"
+              "store.acer.com/en-in", "bluehost.in", "biba.in", "libas.in", "chumbak.com",
+              "sugarcosmetics.com", "aldoshoes.in", "akasaair.com", "airindia.com",
+              "buyindusvalley.in", "thewalletstore.in", "railyatri.in", "krvvy.com",
+              "plumgoodness.com", "pepejeans.in", "zanducare.com", "gharsoaps.shop",
+              "earthrhythm.com", "palmonas.com", "kindlife.in", "sleepwell.com"
             ];
             return new HTMLRewriter()
               .on('a[href*="amazon.in"]', {
@@ -419,7 +423,7 @@ export default {
                   const isTaggedIn = el.getAttribute("data-geo") === "IN";
                   let rawHref = el.getAttribute("href") || "";
                   try { rawHref = decodeURIComponent(rawHref).toLowerCase(); } catch { rawHref = rawHref.toLowerCase(); }
-                  const matchesInDomain = inOnlyDomains.some((d) => rawHref.includes(d));
+                  const matchesInDomain = inOnlyDomains.some((d) => rawHref.includes(d)) || (/\.in(?:\/|\?|#|$)/.test(rawHref) && !rawHref.includes("amazon.in"));
                   if (isTaggedIn || matchesInDomain) {
                     el.setAttribute("hidden", "");
                     el.setAttribute("data-geo-hidden", "1");

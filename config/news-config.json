@@ -10,10 +10,10 @@
     "concurrency": 4
   },
   "newCategoryVolume": {
-    "Gadget Comparisons": 4,
-    "Product Deals & Offers": 3,
-    "Credit Cards & Cashback": 3,
-    "AI Tips & Tools": 3,
+    "Gadget Comparisons": 6,
+    "Product Deals & Offers": 12,
+    "Credit Cards & Cashback": 6,
+    "AI Tips & Tools": 4,
     "Sacred Places": 2
   },
   "retention": {
@@ -104,13 +104,13 @@
     "World",
     "Business",
     "Technology",
+    "Product Deals & Offers",
+    "Gadget Comparisons",
+    "Credit Cards & Cashback",
+    "AI Tips & Tools",
     "Sports",
     "Health",
-    "Entertainment",
-    "Gadget Comparisons",
-    "Product Deals & Offers",
-    "Credit Cards & Cashback",
-    "AI Tips & Tools"
+    "Entertainment"
   ],
   "specials": {
     "horoscopesPerDay": true,
@@ -233,23 +233,19 @@
     },
     {
       "category": "AI Tips & Tools",
-      "url": "https://news.google.com/rss/search?q=AI+tool+launch+chatgpt+gemini+claude+prompt&hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/search?q=(best+AI+tools+OR+ChatGPT+tips+OR+Gemini+AI+features+OR+Claude+AI+review)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "category": "Gadget Comparisons",
-      "url": "https://news.google.com/rss/search?q=smartphone%20launch%20review%20specifications&hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/search?q=(smartphone+review+OR+iphone+vs+OR+galaxy+s26+OR+pixel+review+OR+oneplus+review)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "category": "Gadget Comparisons",
-      "url": "https://news.google.com/rss/search?q=smartwatch%20launch%20review%20specifications&hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/search?q=(best+laptop+review+OR+macbook+vs+OR+gaming+laptop+deals+OR+tablet+review)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "category": "Gadget Comparisons",
-      "url": "https://news.google.com/rss/search?q=earbuds%20TWS%20launch%20review%20specifications&hl=en-IN&gl=IN&ceid=IN:en"
-    },
-    {
-      "category": "Gadget Comparisons",
-      "url": "https://news.google.com/rss/search?q=laptop%20computer%20hardware%20launch%20review%20specifications&hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/search?q=(best+earbuds+tws+review+OR+smartwatch+review+OR+headphones+comparison)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "category": "Product Deals & Offers",
@@ -330,14 +326,14 @@
     "India",
     "World",
     "Business",
+    "Technology",
+    "Product Deals & Offers",
+    "Gadget Comparisons",
+    "Credit Cards & Cashback",
+    "AI Tips & Tools",
     "Sports",
     "Entertainment",
-    "Technology",
     "Health",
-    "Product Deals & Offers",
-    "Credit Cards & Cashback",
-    "Gadget Comparisons",
-    "AI Tips & Tools",
     "Politics",
     "Movies",
     "Markets",

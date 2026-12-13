@@ -33,6 +33,8 @@ const UNMONETIZABLE_REGIONAL_PATTERN = /\b(?:verizon|at&t|t-mobile|mint\s+mobile
 
 const US_STREAMING_BUNDLE_PATTERN = /\b(?:streaming\s+deals?.*\b(?:max|apple\s+tv\+|paramount|hulu|peacock)|\b(?:max|paramount\+|hulu|peacock)\b.*streaming\s+deals?)\b/i;
 
+const FOREIGN_CREDIT_CARD_PATTERN = /\b(?:canadian|canada|uk|british|australian|0%\s*apr|chase\s+sapphire|capital\s+one|wells\s+fargo|citi\s+strata|discover\s+it|amex\s+us)\b/i;
+
 /**
  * Filters out hyper-local / carrier-locked / US-only brick-and-mortar or streaming deals
  * in commercial categories while allowing global hardware & Amazon tech deals (Option A).
@@ -47,6 +49,9 @@ export function isUnmonetizableRegionalDeal(title = "", summary = "", category =
   if (cat && !commercialCats.has(cat)) return false;
 
   const combined = `${title} ${summary}`;
+  if (cat === "Credit Cards & Cashback" && FOREIGN_CREDIT_CARD_PATTERN.test(title)) {
+    return true;
+  }
   if (UNMONETIZABLE_REGIONAL_PATTERN.test(title) || US_STREAMING_BUNDLE_PATTERN.test(title)) {
     return true;
   }
@@ -197,7 +202,7 @@ export async function fetchAsinFromArticle(articleUrl, timeoutMs = 3500) {
 function getCuelinksApiKey() {
   return (process.env.CUELINKS_API_KEY || process.env.CUELINKS_BEARER_TOKEN || "").trim();
 }
-const CUELINKS_REGEX = /(?:flipkart\.com|fkrt\.it|myntra\.com|croma\.com|tatacliq\.com|nykaa\.com|vijaysales\.com|boat-lifestyle\.com)\/[^\s'"]+/i;
+const CUELINKS_REGEX = /(?:tatacliq\.com|nykaa\.com|vijaysales\.com|boat-lifestyle\.com|ajio\.com|healthkart\.com|firstcry\.com)\/[^\s'"]+/i;
 
 /**
  * Scans article HTML for Cuelinks-supported merchants and converts them via V3 API
@@ -228,7 +233,7 @@ export async function fetchCuelinksUrlFromArticle(articleUrl, timeoutMs = 4500) 
           "Authorization": "Token " + cuelinksApiKey,
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({ url: rawUrl }),
+        body: JSON.stringify({ url: rawUrl, channel_id: 316413 }),
         signal: controller.signal
       });
       

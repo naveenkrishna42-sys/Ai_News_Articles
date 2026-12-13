@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { sanitizeProductName, tagIndiaOnlyLinks, renderBuyBox } from "../scripts/lib/affiliate.mjs";
+import { sanitizeProductName, tagIndiaOnlyLinks, renderBuyBox, injectInlineListicleButtons, UNTRACKED_CUELINKS_DOMAINS } from "../scripts/lib/affiliate.mjs";
 import { extractCleanProductName, isUnmonetizableRegionalDeal } from "../scripts/lib/deal-extractor.mjs";
 import { buildNichePrompt } from "../scripts/lib/gadget-prompts.mjs";
 import { normalizeInlineMarkdown, renderArticlePage } from "../scripts/lib/template.mjs";
@@ -129,5 +129,22 @@ try {
   globalThis.fetch = origFetch;
 }
 console.log("✓ Test 5: ProviderPool HTTP 200 in-band credit exhaustion retirement & failover passed");
+
+// 6. Enforce zero untracked Cuelinks domains in generated Buy Boxes & inline buttons across all verticals
+const probeCases = [
+  renderBuyBox(["Google Pixel 10"], {}, "Product Deals & Offers", "", "Google Pixel 10 Deal"),
+  renderBuyBox(["Top 10 Shopping Sites"], {}, "Product Deals & Offers", "", "Top 10 Best Online Shopping Sites for Clothes"),
+  renderBuyBox(["Best Travel Destinations"], {}, "Product Deals & Offers", "", "Top 5 International Holiday Flight & Hotel Deals"),
+  renderBuyBox(["Online Data Science Course"], {}, "Education", "", "Best Online Certification Courses in 2026"),
+  renderBuyBox(["Cloud Web Hosting"], {}, "AI Tips & Tools", "", "Best Cloud Web Hosting & AI SaaS Tools"),
+  renderBuyBox(["Motor Insurance"], {}, "Credit Cards & Cashback", "", "Best Motor Car Insurance Plans"),
+  injectInlineListicleButtons("<h3>1. Sony WH-1000XM5</h3><p>Great ANC.</p>", {}, "Product Deals & Offers", "Top Headphones"),
+];
+for (const htmlOut of probeCases) {
+  for (const deadDomain of UNTRACKED_CUELINKS_DOMAINS) {
+    assert.ok(!htmlOut.toLowerCase().includes(deadDomain), `Generated affiliate HTML must NEVER contain untracked domain ${deadDomain}`);
+  }
+}
+console.log("✓ Test 6: Zero untracked Cuelinks domains emitted across all 7 monetization verticals passed");
 
 console.log("\n✅ ALL Pipeline & Geo-Smart Audit tests passed!\n");

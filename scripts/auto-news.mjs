@@ -188,13 +188,21 @@ let fetchedTotal = 0;
 for (const items of byCategory.values()) fetchedTotal += items.length;
 console.log(`Fetched ${fetchedTotal} raw stories across ${byCategory.size} categories.`);
 
-// Product-First Commercial Engine: Prepend verified real-time merchant deals & active campaigns
+// Product-First Commercial Engine: Interleave Amazon/hardware deals (2:1) ahead of Cuelinks D2C offers
 try {
   const verifiedDeals = await getVerifiedProductDeals(today);
   if (verifiedDeals.length > 0) {
     const existingDeals = byCategory.get("Product Deals & Offers") || [];
-    byCategory.set("Product Deals & Offers", [...verifiedDeals, ...existingDeals]);
-    console.log(`Injected ${verifiedDeals.length} verified product-first deals into Product Deals & Offers.`);
+    const interleavedDeals = [];
+    let ei = 0;
+    let vi = 0;
+    while (ei < existingDeals.length || vi < verifiedDeals.length) {
+      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
+      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
+      if (vi < verifiedDeals.length) interleavedDeals.push(verifiedDeals[vi++]);
+    }
+    byCategory.set("Product Deals & Offers", interleavedDeals);
+    console.log(`Interleaved ${existingDeals.length} hardware/RSS deals + ${verifiedDeals.length} verified Cuelinks offers into Product Deals & Offers.`);
   }
 } catch (e) {
   console.warn(`[Deals Engine] Could not pre-fetch live Cuelinks deals: ${e.message}`);
@@ -203,17 +211,6 @@ try {
 const priority = config.categoryPriority.filter((c) => byCategory.has(c));
 for (const c of byCategory.keys()) if (!priority.includes(c)) priority.push(c);
 
-// Gadget Comparisons / AI Tips & Tools are capped at
-// newCategoryVolume[category] PUBLISHED PER DAY (across all runs), not per
-// run like every other category's PER_CATEGORY. We enforce that by reusing
-// the existing registry bookkeeping (registry[key].d === today, .c ===
-// category) rather than a parallel counter — the same data every other
-// piece of daily-cap logic in this file already relies on. If the config
-// value is missing or 0 for one of these three categories, the computed
-// budget is 0 and the category silently produces nothing that day — no
-// crash, no special-cased error path, config-only toggle.
-// Target volume calibration:
-// Default: 50 articles per run (12 runs * 50 = 600 daily target)
 const DEFAULT_RUN_TARGET = 200;
 const runTarget = args.includes("--per-category")
   ? Math.min(budget, PER_CATEGORY * priority.length)
@@ -227,30 +224,86 @@ const COMMERCIAL_CATEGORIES = new Set([
   "AI Tips & Tools"
 ]);
 
-// Pass 1: Balanced distribution across both monetization and general news
-const candidatePool = [];
-const perMonetizationTarget = Math.max(15, PER_CATEGORY);
-const perNewsTarget = Math.max(12, PER_CATEGORY);
+// Enforce daily caps for configured niche/commercial categories using today's registry counts
+const todayCategoryCounts = new Map();
+for (const row of Object.values(registry)) {
+  if (row && row.d === today && row.c) {
+    todayCategoryCounts.set(row.c, (todayCategoryCounts.get(row.c) || 0) + 1);
+  }
+}
+const COMMERCIAL_RUN_QUOTAS = [
+  ["Product Deals & Offers", 4],
+  ["Gadget Comparisons", 2],
+  ["Credit Cards & Cashback", 2],
+  ["AI Tips & Tools", 1],
+];
 
-for (const category of priority) {
-  const items = byCategory.get(category) || [];
+const commercialQueue = [];
+for (const [cat, perRunQuota] of COMMERCIAL_RUN_QUOTAS) {
+  if (ONLY_CATEGORIES.length && !ONLY_CATEGORIES.includes(cat)) continue;
+  const dailyMax = Number(config.newCategoryVolume?.[cat] ?? 0);
+  const alreadyToday = todayCategoryCounts.get(cat) || 0;
+  const remainingDaily = dailyMax > 0 ? Math.max(0, dailyMax - alreadyToday) : 0;
+  const want = Math.min(perRunQuota, remainingDaily);
+  if (want <= 0) continue;
+
+  const items = byCategory.get(cat) || [];
   let picked = 0;
-  const isComm = COMMERCIAL_CATEGORIES.has(category);
-  const categoryCap = isComm ? perMonetizationTarget : perNewsTarget;
-
   for (const item of items) {
-    if (picked >= categoryCap) break;
+    if (picked >= want) break;
     if (item.title.length < 25) continue;
     if (isStaleSeasonalStory(item.title, today)) continue;
-    if (isUnmonetizableRegionalDeal(item.title, item.summary, category)) continue;
+    if (isUnmonetizableRegionalDeal(item.title, item.summary, cat)) continue;
     if (isDuplicate(item)) continue;
     claim(item);
-    candidatePool.push(item);
+    commercialQueue.push(item);
     picked++;
   }
 }
 
-// Pass 2: Combined backfill (interleaving monetization and news reserves up to at least 250 candidates)
+// Round-robin news queue: take 1 story per category per pass so no single feed starves commercial or diverse categories
+const newsQueue = [];
+const perNewsCap = Math.max(12, PER_CATEGORY);
+const newsPerCatPicked = new Map();
+const newsOrder = priority.filter((c) => !COMMERCIAL_CATEGORIES.has(c));
+const reserveLimit = Math.min(budget, Math.max(600, runTarget * 4));
+
+for (let round = 0; round < perNewsCap && (commercialQueue.length + newsQueue.length) < reserveLimit; round++) {
+  let addedInRound = false;
+  for (const category of newsOrder) {
+    if ((commercialQueue.length + newsQueue.length) >= reserveLimit) break;
+    const dailyCap = config.newCategoryVolume?.[category];
+    if (dailyCap !== undefined) {
+      const used = (todayCategoryCounts.get(category) || 0) + (newsPerCatPicked.get(category) || 0);
+      if (used >= Number(dailyCap)) continue;
+    }
+    const items = byCategory.get(category) || [];
+    for (const item of items) {
+      if (item.title.length < 25) continue;
+      if (isStaleSeasonalStory(item.title, today)) continue;
+      if (isUnmonetizableRegionalDeal(item.title, item.summary, category)) continue;
+      if (isDuplicate(item)) continue;
+      claim(item);
+      newsQueue.push(item);
+      newsPerCatPicked.set(category, (newsPerCatPicked.get(category) || 0) + 1);
+      addedInRound = true;
+      break;
+    }
+  }
+  if (!addedInRound) break;
+}
+
+// Interleave 1 commercial candidate every 2 news candidates at the head of candidatePool
+const candidatePool = [];
+let ci = 0;
+let ni = 0;
+while (ci < commercialQueue.length || ni < newsQueue.length) {
+  if (ci < commercialQueue.length) candidatePool.push(commercialQueue[ci++]);
+  if (ni < newsQueue.length) candidatePool.push(newsQueue[ni++]);
+  if (ni < newsQueue.length) candidatePool.push(newsQueue[ni++]);
+}
+
+// Reserve backfill in case upstream errors require extra candidates
 const HIGH_MONETIZATION_ORDER = [
   "Product Deals & Offers",
   "Credit Cards & Cashback",
@@ -270,7 +323,6 @@ const HIGH_MONETIZATION_ORDER = [
   ...priority
 ];
 
-const reserveLimit = Math.min(budget, Math.max(600, runTarget * 4));
 for (const category of HIGH_MONETIZATION_ORDER) {
   if (candidatePool.length >= reserveLimit) break;
   const items = byCategory.get(category) || [];
@@ -440,18 +492,20 @@ async function writeStory(item, { systemPrompt = SYSTEM_PROMPT, minWords = 220, 
   const isNonCommercial = STRICT_NON_COMMERCIAL_CATEGORIES.has(item.category);
 
   if (!isNonCommercial) {
-    // Confine affiliate buy boxes & listicle buttons strictly to high-intent commercial categories
-    // Standard news categories remain 100% clean for Google AdSense compliance
+    // Confine affiliate buy boxes & listicle buttons to commercial categories + non-sensitive Technology product stories
     const commercialCats = new Set([
       "Product Deals & Offers",
       "Credit Cards & Cashback",
       "Gadget Comparisons",
+      "AI Tips & Tools",
     ]);
-    if (commercialCats.has(item.category)) {
+    const cleanTitleProd = sanitizeProductName(title) || extractCleanProductName(title);
+    const isSensitiveTech = /hack|breach|exploit|flaw|cert-in|court|lawsuit|layoff|ban|probe|minister|government|rbi|sebi|fraud|scam|police|arrest|tariff|doping|murder/i.test(title);
+    const isMonetizableTech = item.category === "Technology" && !isSensitiveTech && Boolean(cleanTitleProd && cleanTitleProd.length >= 3 && cleanTitleProd !== "Tech Deals");
+    if (commercialCats.has(item.category) || isMonetizableTech) {
       finalBodyHtml = injectInlineListicleButtons(bodyHtml, config, item.category, title, item.directUrl || item.sourceUrl || "");
 
       const validDirectUrl = (item.directUrl && !item.directUrl.includes("news.google.com")) ? item.directUrl : "";
-      const cleanTitleProd = sanitizeProductName(title) || extractCleanProductName(title);
       const buyBoxHtml = renderBuyBox([cleanTitleProd], config, item.category, validDirectUrl, title);
       if (buyBoxHtml) finalBodyHtml += `\n${buyBoxHtml}`;
 
@@ -737,7 +791,7 @@ async function writeRankingStory(candidateItems) {
   const buyNames = items
     .filter((it) => it.name && it.isLaunched !== false && it.amazonAvailable !== false)
     .map((it) => it.name);
-  const buyBoxHtml = renderBuyBox(buyNames, config);
+  const buyBoxHtml = renderBuyBox(buyNames, config, "Gadget Comparisons", "", title);
   const bodyHtml = `${introHtml}\n${rationaleHtml}\n${itemsHtml}\n${verdictHtml}\n${buyBoxHtml}`;
 
   const articleWords = countWords(`${introHtml}\n${rationaleHtml}\n${itemsHtml}\n${verdictHtml}`);
@@ -1069,7 +1123,7 @@ CATEGORY-SPECIFIC EDITORIAL MANDATE (LONG-FORM FEATURE):
   // Comparisons"] is 0 or missing, it's skipped, no error.
   const gadgetRankKey = `gadget-ranking-${weekKey.replace("feature-", "")}`;
   const gcDailyCap = Number(config.newCategoryVolume?.["Gadget Comparisons"] || 0);
-  const GADGET_RANKING_SILENCED = true; // silenced, not deleted — deals-only for now
+  const GADGET_RANKING_SILENCED = false; // Enabled to publish high-intent multi-product buyer rankings
   if (!GADGET_RANKING_SILENCED && gcDailyCap > 0 && !registry[gadgetRankKey] && budget - results.written > 0) {
     const rankCandidates = (byCategory.get("Gadget Comparisons") || []).slice(0, 8);
     if (rankCandidates.length >= 3) {

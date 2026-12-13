@@ -106,10 +106,10 @@ export function buildTelegramMessage(article) {
     extraCta = `\n\n🎓 <b>Top Certifications:</b> <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fwww.coursera.org">Explore Coursera Certificates</a>`;
   } else if (isHosting) {
     icon = '⚡';
-    extraCta = `\n\n⚡ <b>Web Hosting Deal:</b> <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fwww.bluehost.in">Get Bluehost Cloud &amp; WordPress Hosting</a>`;
+    extraCta = `\n\n⚡ <b>Web Hosting Deal:</b> <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fwww.bluehost.com%2F">Get Bluehost Cloud &amp; WordPress Hosting</a>`;
   } else if (isFashion) {
     icon = '👗';
-    extraCta = `\n\n🛍️ <b>Fashion Sale:</b> <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fajiogram.ajio.com%2F">Shop Ajio Deals (Up to 80% Off)</a> | <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fwww.myntra.com">Myntra Offers</a>`;
+    extraCta = `\n\n🛍️ <b>Fashion Sale:</b> <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fajiogram.ajio.com%2F">Shop Ajio Deals (Up to 80% Off)</a> | <a href="https://linksredirect.com/?cid=316413&subid=tivra_distribute&source=api&url=https%3A%2F%2Fwww.tatacliq.com">Tata CLiQ Offers</a>`;
   } else if (isDeal) {
     icon = '🛍️';
     extraCta = `\n\n⚡ <b>Verified Deals &amp; Cashback:</b> <a href="${sbiCplUrl}">Get 10% Extra Cashback with SBI Simply Click</a> | <a href="https://www.amazon.in/deals?tag=sirmohana-21">Amazon Deals</a>`;
