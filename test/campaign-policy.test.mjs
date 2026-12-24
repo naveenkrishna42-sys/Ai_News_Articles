@@ -3,6 +3,31 @@ import assert from "node:assert/strict";
 import { inspectLink, filterPage, verifyOffer, loadVerifiedOffers, linkKey } from "../scripts/lib/campaign-policy.mjs";
 import { verifyNoCuelinksLeak, verifyAndHealDealLink } from "../scripts/lib/deals-engine.mjs";
 import { convertLinkToCuelinks } from "../scripts/lib/cuelinks-sync.mjs";
+import worker from "../src/index.js";
+
+test("market routing uses Cloudflare country, permits evergreen links and rejects expired offers", async () => {
+  const original = globalThis.HTMLRewriter;
+  const handlers = new Map();
+  globalThis.HTMLRewriter = class {
+    on(name, handler) { handlers.set(name, handler); return this; }
+    transform(response) { return response; }
+  };
+  try {
+    for (const country of ["US", "SG", "CN", "IN", "MY", undefined]) {
+      const request = new Request("https://tivranews.com/articles/example");
+      request.cf = {country};
+      const res = await worker.fetch(request, {ASSETS:{fetch:async()=>new Response("<html></html>")}}, {});
+      assert.match(res.headers.get("Cache-Control"), /no-store/);
+      for (const end of [null, "2001-01-01", "2099-12-31"]) {
+        let removed = false;
+        handlers.get("a[data-markets]").element({
+          getAttribute:name=>name === "data-markets" ? "US,SG,MY" : end, remove(){removed=true;}
+        });
+        assert.equal(removed, !["US","SG","MY"].includes(country) || end === "2001-01-01");
+      }
+    }
+  } finally { globalThis.HTMLRewriter = original; }
+});
 
 const target = new URL("https://shop.example/item?id=1&size=2");
 const url = "https://linksredirect.com/?cid=316413&source=api&url=" + encodeURIComponent(target.href);
@@ -32,8 +57,11 @@ test("campaign checks preserve the exact target, check dates and enforce permiss
 test("old pages keep only confirmed destinations and independent sources", () => {
   const link = '<a href="' + url.replaceAll("&","&amp;") + '">Offer</a>';
   const source = '<a href="https://example.org/">Original source</a>';
-  const checks = {[linkKey(target)]: {date:"2026-12-23", affiliated:true}};
-  assert.equal(filterPage(link + source + link.replace("Offer","Original source"), checks, "2026-12-24"), link + source);
+  const checks = {[linkKey(target)]: {date:"2026-12-23", affiliated:true, markets:"SG,US"}};
+  assert.equal(filterPage(link + source + link.replace("Offer","Original source"), checks, "2026-12-24"), link.replace('>Offer',' data-markets="SG,US">Offer') + source);
+  assert.equal(filterPage(link.replace("<a ", '<a data-markets="IN" '), checks, "2026-12-24"), "");
+  assert.equal(filterPage(link.replace("<a ", '<a data-markets="US,IN" '), checks, "2026-12-24"), link.replace('>Offer',' data-markets="US">Offer'));
+  assert.deepEqual(verifyOffer(offer, {...campaign,countries:[{iso:"US"}]}, now).countries, ["US"]);
   assert.equal(filterPage(link, {}, "2026-12-24"), "");
   assert.equal(filterPage(link, checks, "2027-01-01"), "");
   checks[linkKey(target)].affiliated = false;

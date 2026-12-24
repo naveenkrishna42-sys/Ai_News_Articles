@@ -8,7 +8,7 @@ content = content.replace(/export async function getBestAmazonUrl/g, 'export asy
 
 // 2. Add Cuelinks conversion logic
 const cuelinksCode = `
-const CUELINKS_API_KEY = "xnrsT6vr3TP64MM7FSvCvdwY2jvD_jLrwU7B0zXvReI";
+const CUELINKS_API_KEY = (process.env.CUELINKS_API_KEY || process.env.CUELINKS_BEARER_TOKEN || "").trim();
 const CUELINKS_REGEX = /(?:flipkart\\.com|fkrt\\.it|myntra\\.com|croma\\.com)\\/[^\\s'"]+/i;
 
 /**

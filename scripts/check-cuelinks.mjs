@@ -1,5 +1,5 @@
 // Run after article generation. Only hashes of public merchant URLs and
-// verification dates are persisted. Never request an affiliate redirect.
+// verification dates and eligibility are persisted. Never request an affiliate redirect.
 import fs from "node:fs";
 import { inspectLink, linkKey } from "./lib/campaign-policy.mjs";
 
@@ -12,6 +12,7 @@ const file = "data/cuelinks-checks.json";
 const previous = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
 const checks = {};
 const targets = new Map();
+const details = new Map();
 const pages = ["tools.html", "index.html", "related.js", ...fs.readdirSync("articles")
   .filter(f => f.endsWith(".html")).sort().reverse().map(f => "articles/" + f)];
 for (const page of pages) {
@@ -27,7 +28,7 @@ const ordered = [...targets].sort(([a], [b]) => (previous[a]?.date || "").locale
 for (const [hash, url] of ordered) {
   const last = previous[hash];
   if (last) checks[hash] = last;
-  if (stopped || requests >= 80 || (last && Date.now() - Date.parse(last.date) < 3 * 86400000)) continue;
+  if (stopped || requests >= 80 || (last?.markets && Date.now() - Date.parse(last.date) < 3 * 86400000)) continue;
   try {
     requests++;
     const res = await fetch("https://developers.cuelinks.com/pub_api/v3/links/convert", {
@@ -42,7 +43,32 @@ for (const [hash, url] of ordered) {
     }
     const {data} = await res.json();
     if (typeof data?.affiliated !== "boolean") continue;
-    checks[hash] = { date: today, affiliated: data.affiliated };
+    let markets = [];
+    if (data.affiliated) {
+      const id = data.campaign?.id;
+      if (!Number.isSafeInteger(id)) continue;
+      if (!details.has(id)) {
+        const response = await fetch("https://developers.cuelinks.com/pub_api/v3/campaigns/" + id, {
+          headers: { Authorization: "Token " + token }, redirect: "error", signal: AbortSignal.timeout(10000)
+        });
+        if (!response.ok) {
+          console.warn("Campaign details HTTP", response.status);
+          if ([401,403,429].includes(response.status)) stopped = true;
+          continue;
+        }
+        const campaign = (await response.json()).data;
+        if (campaign?.id !== id) continue;
+        details.set(id, campaign);
+      }
+      const campaign = details.get(id);
+      if (["open","approved"].includes(campaign.access_status) && campaign.media?.allowed?.includes("Text Link") &&
+          !campaign.media?.disallowed?.includes("Text Link") && campaign.platforms?.allowed?.includes("Web") &&
+          campaign.platforms.allowed.includes("Mobile Web")) {
+        markets = [...new Set(campaign.countries.map(c => c.iso).filter(s => /^[A-Z]{2}$/.test(s)))].sort();
+      }
+      if (!markets.length) console.warn("No verified web markets:", url.hostname);
+    }
+    checks[hash] = { date: today, affiliated: data.affiliated, markets: markets.join(",") };
     if (!data.affiliated) console.log("Not affiliated:", url.hostname);
   } catch { console.warn("Cuelinks check unavailable for", url.hostname); }
 }

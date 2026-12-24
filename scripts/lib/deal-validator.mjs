@@ -59,6 +59,7 @@ REQUIRED JSON SCHEMA:
     user: `Headline: ${item.title}
 Category: ${item.category}
 Product/Merchant: ${item.merchant || item.productName || cleanProduct}
+  ${item.affiliateCountries ? "Campaign markets (ISO codes): " + item.affiliateCountries.join(", ") + ". Preserve the source currency and restrictions. Do not imply that all products ship to every market." : ""}
 ${item.couponCode ? `Coupon/Promo Code: ${item.couponCode}` : ""}
 ${item.validUntil ? `Offer Validity: Through ${item.validUntil}` : ""}
 Source: ${item.sourceName || "TIVRA News Commerce Desk"}

@@ -371,25 +371,30 @@ export default {
         // 6b. HTML pages (homepage, articles, categories) + Edge Amazon Geo-Routing
         if (pathLower.endsWith(".html") || pathLower === "/" || !pathLower.includes(".")) {
           const newHeaders = new Headers(response.headers);
-          newHeaders.set("Cache-Control", "public, max-age=0, must-revalidate");
-          newHeaders.set("cloudflare-cdn-cache-control", "public, max-age=30, must-revalidate");
+          newHeaders.set("Cache-Control", "private, no-store");
+          newHeaders.set("cloudflare-cdn-cache-control", "no-store");
           newHeaders.append("Vary", "CF-IPCountry");
 
-          const country = (request.cf && request.cf.country) ? String(request.cf.country).toUpperCase() : "IN";
-          const usAmazonTag = env.AMAZON_US_TAG || "";
+          const country = request.cf?.country?.toUpperCase() || "";
+          const usAmazonTag = country === "US" && /^[a-z0-9_-]+$/i.test(env.AMAZON_US_TAG || "") ? env.AMAZON_US_TAG : "";
           const baseResponse = new Response(response.body, {
             status: response.status,
             statusText: response.statusText,
             headers: newHeaders,
           });
 
-          if (typeof HTMLRewriter !== "undefined") {
-            const rewriter = new HTMLRewriter().on("a[data-markets]", {
+          if (typeof HTMLRewriter !== "undefined" && response.body && request.method !== "HEAD") {
+            const rewriter = new HTMLRewriter().on("html", {
+              element(el) {
+                el.setAttribute("data-market", country);
+                if (usAmazonTag) el.setAttribute("data-us-tag", usAmazonTag);
+              },
+            }).on("a[data-markets]", {
               element(el) {
                 const markets = el.getAttribute("data-markets").split(",");
                 const end = el.getAttribute("data-offer-end");
                 const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
-                if (!markets.includes(request.cf?.country?.toUpperCase()) || !end || end < today) el.remove();
+                if (!markets.includes(country) || (end && end < today)) el.remove();
               },
             });
             if (country === "IN") return rewriter.transform(baseResponse);
@@ -409,7 +414,15 @@ export default {
               .on('a[href*="amazon.in"]', {
                 element(el) {
                   const href = el.getAttribute("href");
-                  if (!href || !href.includes("amazon.in")) return;
+                  if (!/^https?:\/\/(www\.)?amazon\.in\//i.test(href) || !/[?&]tag=/i.test(href)) return;
+                  if (country !== "US" || !usAmazonTag) {
+                    // Preserve product access without attributing a sale to an unrelated storefront.
+                    const original = new URL(href);
+                    original.searchParams.delete("tag");
+                    if (country === "US") original.hostname = "www.amazon.com";
+                    el.setAttribute("href", original.href);
+                    return;
+                  }
                   let rewritten = href.replace(/https?:\/\/(www\.)?amazon\.in/i, "https://www.amazon.com");
                   if (rewritten.includes("mobile+accessories+under+499")) {
                     rewritten = rewritten.replace("mobile+accessories+under+499", "tech+accessories+deals");
@@ -429,6 +442,7 @@ export default {
               })
               .on('a[data-geo="IN"], a[href*="linksredirect.com"]', {
                 element(el) {
+                  if (el.getAttribute("data-markets")) return;
                   const isTaggedIn = el.getAttribute("data-geo") === "IN";
                   let rawHref = el.getAttribute("href") || "";
                   try { rawHref = decodeURIComponent(rawHref).toLowerCase(); } catch { rawHref = rawHref.toLowerCase(); }

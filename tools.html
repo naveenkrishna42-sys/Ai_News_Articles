@@ -502,14 +502,8 @@ calcTax();
 
 (function(){
   try {
-    var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    var lang = (navigator.language || "").toUpperCase();
-    var isIndia = tz === "Asia/Kolkata" || tz === "Asia/Calcutta" || lang.endsWith("-IN");
+    var isIndia = document.documentElement.dataset.market === "IN";
     if (!isIndia) {
-      var amzLinks = document.querySelectorAll('a[href*="amazon.in"]');
-      for (var i = 0; i < amzLinks.length; i++) {
-        amzLinks[i].href = amzLinks[i].href.replace(/https?:\/\/(www\.)?amazon\.in/i, "https://www.amazon.com");
-      }
       var inEls = document.querySelectorAll('a[data-geo="IN"]');
       for (var j = 0; j < inEls.length; j++) inEls[j].style.display = "none";
       var gEls = document.querySelectorAll('a[data-geo="GLOBAL"]');

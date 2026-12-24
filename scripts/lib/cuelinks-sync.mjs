@@ -373,7 +373,8 @@ export async function fetchLiveOffers(apiKey = CUELINKS_API_KEY) {
  */
 export async function getVerifiedProductDeals() {
   const liveOffers = await fetchLiveOffers();
-  const sortedOffers = [...liveOffers].sort((a, b) => scoreOffer(b).score - scoreOffer(a).score);
+  const coverage = offer => ["SG", "US", "CN", "IN", "MY", "VN"].filter(code => offer.countries.includes(code)).length;
+  const sortedOffers = [...liveOffers].sort((a, b) => coverage(b) - coverage(a) || scoreOffer(b).score - scoreOffer(a).score);
   const seenMerchants = new Set();
   const verifiedDeals = [];
 

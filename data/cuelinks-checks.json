@@ -1,198 +1,247 @@
 {
   "4e6266485baec79b3bd951b9d96b074ead733a84db3adff8b476e687e288e1a6": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
   },
   "cd60627564aea447fcf597cbb0edfffe641b6d70b49a6205aeeb610642d4506d": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
   },
   "e75d8e1d408e2d46ad6ea63a8c1fa3c5e784f21019e592f371520365c978dbd7": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "AU,CA,GB,US"
   },
   "f74cf7fa78820f6c21be369c39d7eb7de5bc225dc22234d075fbfa3e2858e6bc": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
   },
   "98db94e06e51337fd3ce1920eb126ddca1d390a4c20a9dc87a5acdc201280aae": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
   },
   "c16ec8c3e5623d0459c815de4e69e15c4fefbd1fc485c3273f8512f8d5cf1594": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
   },
   "10722b3ea7e90c7605cee925546ed5a1210887c850b8ca41552a255d4c3704c7": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
   },
   "76eefb4c6db4b979fb12bba37e4df03f967d113c141df003dc05e2a94ccbb17a": {
     "date": "2026-12-24",
-    "affiliated": true
-  },
-  "847f8c917df70e612385dd6859e9a11be4a7597b2043886a4d1ff04519dbcd9b": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "fc0508ce0bda0376dedac16c78ec641e071f3afc88a1f8667be75da72745cf31": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "2b18bc8f5bd0b208586d7185f38281b5ab6ed401801eeb604b7ae18bc0135e9e": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "62b57e6681f4777f473506fe5d1396808c4590b5a189586e873342e5aecc9276": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "55d88de4f9144ed278702ffe64675ca4694444bacbdde283ef731bc743b8178f": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "3bd741a92af1708ff238ec28045fac540bac3687eac0c595f2f6127ea23be672": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "4316949d7f32e112bf897f375333e4b434dca77a9b510482a2265aa1e707c1c1": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "02575a8bfeba75b1c14331220a857bd3c542fa8dbe376461c59183ab573e5d28": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "09c11c5944eba4e979386908cd48ace6ee0c61be55a2a7f1b0a06f26d23abc29": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "cab6014312366acd44951ffce377f95e750dd3cd3661a1040f6dfec8b4b28a9a": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "cd1ea5591cbf168167d33665d2227c2dff8b742105602c90eb13bd2699099b95": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "c8f864236398d2f86b9ffc402ba97260f019d41e6e2ee788ec0e3f97a1c965ec": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "eeac224b4d987eb7c2cb22411be0ea95d5436f6509d6482ff2e4f520fcbc1753": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "fc06c90c9a5441eb5a02e4a9b8e217800e115ecae4ab65ab027642dfb4386af7": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "8da66d0473f2427495ce66d26457bf30d09827de4014c4d03da33f1b3fc40353": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "4cac652386d56214f1a722aba94826f05c538c6a64aac947ecb98e0a5f432de7": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "31238aeb62d037842b43711804ef010f86f966eaff71c3165e446e481db7ea70": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "8cbeff98956db1372b604110eb0c7ed640b36c2988e4930e824c4aa5b32494f4": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "d3d1708a5a7967d4d77656a3e6463c725bb1b828a8367ff44678cee9e1bafc71": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "b03a3702a9f954908ef1053368553e20c62ac101edd40ce653a4e670fbec09ff": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "14e91054805e1caf9313542817fecbd8ef294e0d8dc6795d001084609a3e2890": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "755da65a290f2df7dd6577002547cc9ad163166e74a1bc6c526a06602f7d48d4": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "cce6f3355d0c15e4d01d12de3b85dc6f987dd3b5b886e07965517d65a7afccb7": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "f2302fea1231c5e67f27c4297642536a337b810b00d577e22a5bba53078afd6a": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "d30830a5986dd3084a2207e967d8a296c8a718eb08267d17ddc812c7e636e7c3": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "03840d7092449947b9f8eb2eccac9f3e49383b64851326944e1a2bd645173775": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "b788829ea4686d2a7efe07b7206e4fe977c94abc04cd80b0a06decfed52e887b": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "f78a5ce9465f06d15024be4da5c758298f4aa2e236849f737603b5e54d03a815": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "e5861dbf1f23cd223726cd56131963b31b7fedca7ea1205f98c7319a0ced883b": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "716fe848de0c16c54d8c3aeb48e8dff9db0b2301455127aa0b58b01fce51cef1": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "38c2727b98f2a968e669eecfec577ae9f36d6c3421233a75be2a23e5aed74784": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "7e4fefddd79f8824ce1735ec6ed1cecbc30927d69fb334dd61ff7984ef969ac4": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "b7776008f286f26b7b91a0c5dc03280fb32d5cb640e81ef896f654b508562dbd": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "b428d1eb8cd6597cc913622c9c8c42a5fae5991a6add042a340d2b94ab2f9125": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "50539b08d0488721eadaeaba9bd5bb7919d48cd739943a3a31b570691e10edb3": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "e42de712dec06840b3d5952e0f260cd5cfbe1388295127629b012048f89a12ac": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "d9a52df732ff2045992b9bc64d76024974d2de92ef4bc6b6e1c152c72f7f9d72": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "59c3e29969842b35b0c5557b4b2dce533da43f559b78ba3c39528b3d80086f3e": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "2becfb560e6b8ce82091e1d8e0ff2a61e01dcad47de9e51e60a8d7acd4032b6e": {
-    "date": "2026-12-24",
-    "affiliated": true
-  },
-  "54780865b6265407100646f7083a22a5bf1721bee288338312ace59b9419e969": {
-    "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
   },
   "bf2cc68401c0baf475c911b2d50d56eaf90f24ad5e143806d24510f30314e64c": {
     "date": "2026-12-24",
-    "affiliated": true
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "54780865b6265407100646f7083a22a5bf1721bee288338312ace59b9419e969": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "3bd741a92af1708ff238ec28045fac540bac3687eac0c595f2f6127ea23be672": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "2becfb560e6b8ce82091e1d8e0ff2a61e01dcad47de9e51e60a8d7acd4032b6e": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "2b18bc8f5bd0b208586d7185f38281b5ab6ed401801eeb604b7ae18bc0135e9e": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "62b57e6681f4777f473506fe5d1396808c4590b5a189586e873342e5aecc9276": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "55d88de4f9144ed278702ffe64675ca4694444bacbdde283ef731bc743b8178f": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "847f8c917df70e612385dd6859e9a11be4a7597b2043886a4d1ff04519dbcd9b": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": ""
+  },
+  "fc0508ce0bda0376dedac16c78ec641e071f3afc88a1f8667be75da72745cf31": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "59c3e29969842b35b0c5557b4b2dce533da43f559b78ba3c39528b3d80086f3e": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "d9a52df732ff2045992b9bc64d76024974d2de92ef4bc6b6e1c152c72f7f9d72": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "e42de712dec06840b3d5952e0f260cd5cfbe1388295127629b012048f89a12ac": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "50539b08d0488721eadaeaba9bd5bb7919d48cd739943a3a31b570691e10edb3": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "b428d1eb8cd6597cc913622c9c8c42a5fae5991a6add042a340d2b94ab2f9125": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "b7776008f286f26b7b91a0c5dc03280fb32d5cb640e81ef896f654b508562dbd": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "7e4fefddd79f8824ce1735ec6ed1cecbc30927d69fb334dd61ff7984ef969ac4": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "38c2727b98f2a968e669eecfec577ae9f36d6c3421233a75be2a23e5aed74784": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "716fe848de0c16c54d8c3aeb48e8dff9db0b2301455127aa0b58b01fce51cef1": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "e5861dbf1f23cd223726cd56131963b31b7fedca7ea1205f98c7319a0ced883b": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "f78a5ce9465f06d15024be4da5c758298f4aa2e236849f737603b5e54d03a815": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "b788829ea4686d2a7efe07b7206e4fe977c94abc04cd80b0a06decfed52e887b": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "755da65a290f2df7dd6577002547cc9ad163166e74a1bc6c526a06602f7d48d4": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": ""
+  },
+  "03840d7092449947b9f8eb2eccac9f3e49383b64851326944e1a2bd645173775": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "d30830a5986dd3084a2207e967d8a296c8a718eb08267d17ddc812c7e636e7c3": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "f2302fea1231c5e67f27c4297642536a337b810b00d577e22a5bba53078afd6a": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "cce6f3355d0c15e4d01d12de3b85dc6f987dd3b5b886e07965517d65a7afccb7": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "14e91054805e1caf9313542817fecbd8ef294e0d8dc6795d001084609a3e2890": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "b03a3702a9f954908ef1053368553e20c62ac101edd40ce653a4e670fbec09ff": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AU,BR,CA,DE,ES,FR,GB,ID,IN,IT,SG,US"
+  },
+  "d3d1708a5a7967d4d77656a3e6463c725bb1b828a8367ff44678cee9e1bafc71": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "8cbeff98956db1372b604110eb0c7ed640b36c2988e4930e824c4aa5b32494f4": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "31238aeb62d037842b43711804ef010f86f966eaff71c3165e446e481db7ea70": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "4cac652386d56214f1a722aba94826f05c538c6a64aac947ecb98e0a5f432de7": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "8da66d0473f2427495ce66d26457bf30d09827de4014c4d03da33f1b3fc40353": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": ""
+  },
+  "fc06c90c9a5441eb5a02e4a9b8e217800e115ecae4ab65ab027642dfb4386af7": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "eeac224b4d987eb7c2cb22411be0ea95d5436f6509d6482ff2e4f520fcbc1753": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "c8f864236398d2f86b9ffc402ba97260f019d41e6e2ee788ec0e3f97a1c965ec": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": ""
+  },
+  "cd1ea5591cbf168167d33665d2227c2dff8b742105602c90eb13bd2699099b95": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "cab6014312366acd44951ffce377f95e750dd3cd3661a1040f6dfec8b4b28a9a": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "09c11c5944eba4e979386908cd48ace6ee0c61be55a2a7f1b0a06f26d23abc29": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "02575a8bfeba75b1c14331220a857bd3c542fa8dbe376461c59183ab573e5d28": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
+  },
+  "4316949d7f32e112bf897f375333e4b434dca77a9b510482a2265aa1e707c1c1": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
   }
 }

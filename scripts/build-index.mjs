@@ -45,7 +45,7 @@ import {
 } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { filterPage, allowedLink } from "./lib/campaign-policy.mjs";
+import { filterPage, allowedLink, inspectLink, linkKey } from "./lib/campaign-policy.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -173,7 +173,8 @@ function resetPublicDir(published) {
       } else if (file === "related.js") {
         const today = new Date().toISOString().slice(0, 10);
         const script = readFileSync(srcPath, "utf8").replace(/^.*url: "(https:\/\/linksredirect\.com[^"]+)".*$/gm,
-          (line, url) => allowedLink(url, checks, today) ? line : "");
+          (line, url) => allowedLink(url, checks, today)
+            ? line.replace("{ label:", '{ markets: "' + checks[linkKey(inspectLink(url).target)].markets + '", label:') : "");
         writeFileSync(path.join(PUBLIC_DIR, file), script);
       } else if (hasAds && file === "ads.txt") {
         let txt = readFileSync(srcPath, "utf-8");

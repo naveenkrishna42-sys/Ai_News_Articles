@@ -40,7 +40,7 @@ export function verifyOffer(offer, campaign, now = new Date()) {
   if (!domain || !(target.hostname === domain || target.hostname.endsWith("." + domain))) return null;
   if (campaign.deeplink_allowed !== true && target.href !== campaign.url) return null;
   const countries = [...new Set((campaign.countries || []).map(c => c.iso).filter(c => /^[A-Z]{2}$/.test(c)))];
-  if (!countries.includes("IN")) return null;
+  if (!countries.length) return null;
   link.searchParams.delete("subid");
   if (campaign.sub_ids_allowed === true) link.searchParams.set("subid", "tivra_offer_" + offer.id);
   return { ...offer, tracking_url: link.href, countries, socialAllowed: campaign.social_media_publishers_allowed === true &&
@@ -56,7 +56,21 @@ export async function loadVerifiedOffers(apiKey, request = fetch, now = new Date
     if (!response.ok) throw new Error("Cuelinks HTTP " + response.status);
     return (await response.json()).data;
   }
-  const offers = await read("offers?channel_id=316413&per_page=50");
+  const offers = await read("offers?channel_id=316413&per_page=100");
+  // Include merchants serving the leading browser markets even when the
+  // newest offers are concentrated in India. Still verify each campaign.
+  const priority = new Set();
+  if (offers.length >= 50) {
+    for (const id of [199, 233, 48, 159]) {
+      try {
+        const campaigns = await read("campaigns?access_status=open&country_id=" + id + "&per_page=100&sort=epc_7d&order=desc");
+        for (const row of campaigns) priority.add(row.id);
+      } catch (error) {
+        if (/HTTP (401|403|429)/.test(error.message)) throw error;
+      }
+    }
+    offers.sort((a,b) => Number(priority.has(b.campaign_id)) - Number(priority.has(a.campaign_id)));
+  }
   const details = new Map();
   const verified = [];
   for (const offer of offers) {
@@ -88,16 +102,25 @@ export function allowedLink(href, checks, today) {
   if (!parsed) return false;
   const record = checks[linkKey(parsed.target)];
   const age = Date.parse(today) - Date.parse(record?.date);
-  return record?.affiliated === true && age >= 0 && age <= 7 * 86400000;
+  return record?.affiliated === true && /^[A-Z]{2}(,[A-Z]{2})*$/.test(record.markets || "") &&
+    age >= 0 && age <= 7 * 86400000;
 }
 
 export function filterPage(html, checks, today = new Date(Date.now() + 19800000).toISOString().slice(0, 10)) {
-  return html.replace(/<a\b([^>]*?\bhref=["'](https?:\/\/(?:linksredirect\.com|clnk\.in)\/[^"']*)["'][^>]*)>([\s\S]*?)<\/a>/gi,
+  // Older pages guessed the country from language and rewrote links a second time.
+  return html.replace(/(var isIndia = tz === "Asia\/Kolkata"[^;]+;\s*)if \(!isIndia\)/g,
+    '$1if (!document.documentElement.hasAttribute("data-market") && !isIndia)')
+    .replace(/<a\b([^>]*?\bhref=["'](https?:\/\/(?:linksredirect\.com|clnk\.in)\/[^"']*)["'][^>]*)>([\s\S]*?)<\/a>/gi,
     (original, attrs, href, text) => {
       if (!allowedLink(href, checks, today)) return "";
       const expiry = attrs.match(/data-offer-end="(\d{4}-\d{2}-\d{2})"/)?.[1];
       if (expiry && expiry < today) return "";
       if (/Original source|Read the original report/i.test(text)) return "";
-      return original;
+      const approved = checks[linkKey(inspectLink(href).target)].markets.split(",");
+      const declared = attrs.match(/data-markets="([^"]*)"/)?.[1]?.split(",");
+      const markets = approved.filter(country => !declared || declared.includes(country));
+      if (!markets.length) return "";
+      const cleaned = attrs.replace(/\sdata-markets="[^"]*"/g, "");
+      return '<a' + cleaned + ' data-markets="' + markets.join(",") + '">' + text + '</a>';
     });
 }
