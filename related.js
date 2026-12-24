@@ -61,7 +61,7 @@
           ? [
               { label: "🛒 Amazon.in Lightning Deals", url: "https://www.amazon.in/gp/goldbox?tag=sirmohana-21", bg: "#e11d48" },
               { label: "⚡ Tech Under ₹499", url: "https://www.amazon.in/s?k=mobile+accessories+under+499&tag=sirmohana-21", bg: "#0369a1" },
-              { label: "💳 Lifetime-Free Credit Cards", url: "https://linksredirect.com/?cid=316413&subid=tivra_related&source=api&url=https%3A%2F%2Fcconboarding.au.bank.in%2Fauccself%2F", bg: "#7c3aed" },
+              { label: "💳 Check AU Bank card terms", url: "https://linksredirect.com/?cid=316413&subid=tivra_related&source=api&url=https%3A%2F%2Fcconboarding.au.bank.in%2Fauccself%2F", bg: "#7c3aed" },
             ]
           : [
               { label: "🛒 Amazon.com Today's Deals", url: "https://www.amazon.com/gp/goldbox?tag=sirmohana-21", bg: "#e11d48" },

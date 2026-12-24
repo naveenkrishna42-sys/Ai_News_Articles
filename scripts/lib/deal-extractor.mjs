@@ -136,7 +136,7 @@ export function extractCleanProductName(headline) {
  * Resolves Google News RSS redirect to the original publisher page
  */
 export async function resolveOriginalUrl(sourceUrl, timeoutMs = 3500) {
-  if (!sourceUrl || !sourceUrl.includes("news.google.com")) {
+  if (!sourceUrl || !/^https:\/\/news\.google\.com\//i.test(sourceUrl)) {
     return sourceUrl;
   }
 
@@ -165,7 +165,7 @@ export async function resolveOriginalUrl(sourceUrl, timeoutMs = 3500) {
  * Scans article HTML for real Amazon ASINs
  */
 export async function fetchAsinFromArticle(articleUrl, timeoutMs = 3500) {
-  if (!articleUrl || articleUrl.includes("news.google.com")) return null;
+  if (!articleUrl || /news\.google\.com|linksredirect\.com|clnk\.in/i.test(articleUrl)) return null;
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), timeoutMs);
@@ -209,7 +209,7 @@ const CUELINKS_REGEX = /(?:tatacliq\.com|nykaa\.com|vijaysales\.com|boat-lifesty
  */
 export async function fetchCuelinksUrlFromArticle(articleUrl, timeoutMs = 4500) {
   const cuelinksApiKey = getCuelinksApiKey();
-  if (!cuelinksApiKey || !articleUrl || articleUrl.includes("news.google.com")) return null;
+  if (!cuelinksApiKey || !articleUrl || /news\.google\.com|linksredirect\.com|clnk\.in/i.test(articleUrl)) return null;
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), timeoutMs);
 
@@ -239,7 +239,7 @@ export async function fetchCuelinksUrlFromArticle(articleUrl, timeoutMs = 4500) 
       
       if (apiRes.ok) {
         const data = await apiRes.json();
-        return (data.data && data.data.tracking_url) ? data.data.tracking_url : (data.tracking_url || null);
+        return data.data?.affiliated === true && inspectLink(data.data.tracking_url) ? data.data.tracking_url : null;
       }
     }
   } catch {
@@ -250,6 +250,7 @@ export async function fetchCuelinksUrlFromArticle(articleUrl, timeoutMs = 4500) 
   return null;
 }
 
+import { inspectLink } from "./campaign-policy.mjs";
 import fs from "fs";
 import path from "path";
 

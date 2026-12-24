@@ -383,7 +383,16 @@ export default {
             headers: newHeaders,
           });
 
-          if (country !== "IN" && typeof HTMLRewriter !== "undefined") {
+          if (typeof HTMLRewriter !== "undefined") {
+            const rewriter = new HTMLRewriter().on("a[data-markets]", {
+              element(el) {
+                const markets = el.getAttribute("data-markets").split(",");
+                const end = el.getAttribute("data-offer-end");
+                const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
+                if (!markets.includes(request.cf?.country?.toUpperCase()) || !end || end < today) el.remove();
+              },
+            });
+            if (country === "IN") return rewriter.transform(baseResponse);
             const inOnlyDomains = [
               "flipkart.com", "vijaysales.com", "tatacliq.com", "ajio.com", "myntra.com",
               "nykaa.com", "firstcry.com", "1mg.com", "starhealth.in", "zurichkotak.com",
@@ -396,7 +405,7 @@ export default {
               "plumgoodness.com", "pepejeans.in", "zanducare.com", "gharsoaps.shop",
               "earthrhythm.com", "palmonas.com", "kindlife.in", "sleepwell.com"
             ];
-            return new HTMLRewriter()
+            return rewriter
               .on('a[href*="amazon.in"]', {
                 element(el) {
                   const href = el.getAttribute("href");

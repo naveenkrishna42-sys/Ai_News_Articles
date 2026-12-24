@@ -68,6 +68,7 @@ jobs:
             EXTRA="--per-category ${{ github.event.inputs.per_category }}"
           fi
           node scripts/auto-news.mjs --target 26 $EXTRA
+          node scripts/check-cuelinks.mjs
 
       - name: Publish incoming uploads with TIVRA branding
         env:

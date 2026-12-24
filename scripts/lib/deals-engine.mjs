@@ -19,6 +19,7 @@
 
 import fs from "fs";
 import path from "path";
+import { inspectLink } from "./campaign-policy.mjs";
 import { fetchLiveOffers } from "./cuelinks-sync.mjs";
 
 function getAffiliateConfig() {
@@ -259,27 +260,11 @@ export function resolveMerchantProductUrl(merchant = "", productName = "", rawUr
   return buildMerchantRedirect(`https://www.${cleanBrand}.com`);
 }
 
-/**
- * Pre-checks if a redirect URL leaks to cuelinks.com
- */
-export async function verifyNoCuelinksLeak(url, timeoutMs = 4000) {
-  if (!url || !url.startsWith("http")) return false;
-  if (!url.includes("linksredirect.com")) return true;
-
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
-  try {
-    const res = await fetch(url, { method: "GET", redirect: "manual", signal: controller.signal });
-    clearTimeout(timeoutId);
-    const location = res.headers.get("location") || "";
-    if (location.includes("cuelinks.com") && !location.includes("linksredirect.com")) {
-      return false;
-    }
-    return true;
-  } catch {
-    clearTimeout(timeoutId);
-    return true;
-  }
+// Never issue a tracking request during verification.
+export async function verifyNoCuelinksLeak(url) {
+  if (!URL.canParse(url) || new URL(url).protocol !== "https:") return false;
+  if (/linksredirect\.com|clnk\.in|cuelinks\.com/i.test(url)) return !!inspectLink(url);
+  return true;
 }
 
 /**
@@ -289,6 +274,7 @@ export async function verifyNoCuelinksLeak(url, timeoutMs = 4000) {
  */
 export async function verifyAndHealDealLink(deal, timeoutMs = 4000) {
   if (!deal || !deal.buyUrl) return deal;
+  if (/linksredirect\.com|clnk\.in|cuelinks\.com|[?&]tag=/i.test(deal.buyUrl)) return deal;
 
   const cleanTitle = (deal.title || "").split("(")[0].trim();
   const merchant = deal.merchant || "";
@@ -307,61 +293,7 @@ export async function verifyAndHealDealLink(deal, timeoutMs = 4000) {
                              .replace(/zurichkotak\.com\/motor-insurance\/car-insurance/gi, "zurichkotak.com/car-insurance");
   }
 
-  // 2. For linksredirect.com URLs: verify redirect is active without leaking to cuelinks.com
-  if (deal.buyUrl.includes("linksredirect.com")) {
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
-    try {
-      const res = await fetch(deal.buyUrl, {
-        method: "GET",
-        redirect: "manual",
-        headers: {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-        },
-        signal: controller.signal
-      });
-      clearTimeout(timeoutId);
-
-      // A 301/302/303/307/308 redirect confirms Cuelinks affiliate dispatch is functioning
-      if (res.status >= 300 && res.status < 400) {
-        const location = res.headers.get("location") || "";
-        if (location.includes("cuelinks.com") && !location.includes("linksredirect.com")) {
-          console.warn(`[Link Healer] Link redirected to cuelinks homepage for "${deal.title}". Healing to official merchant store...`);
-          deal.buyUrl = resolveMerchantProductUrl(merchant, cleanTitle, "");
-          return deal;
-        }
-
-        // Check if downstream affiliate network URL is paused/inactive (e.g. iCubesWire offer inactive)
-        if (location && (location.includes("icubeswire.co") || location.includes("aff_c?") || location.includes("inactive"))) {
-          try {
-            const downRes = await fetch(location, {
-              headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" },
-              signal: AbortSignal.timeout(3000)
-            });
-            const text = await downRes.text();
-            if (text.includes("Offer is not active") || (text.includes("error") && text.length < 200)) {
-              console.warn(`[Link Healer] Downstream affiliate offer inactive for "${deal.title}". Healing to canonical merchant URL.`);
-              const urlMatch = deal.buyUrl.match(/[?&]url=([^&]+)/);
-              if (urlMatch) {
-                const decoded = decodeURIComponent(urlMatch[1]).replace(/motor-insurance\/car-insurance/g, "car-insurance");
-                deal.buyUrl = buildMerchantRedirect(decoded);
-              } else {
-                deal.buyUrl = resolveMerchantProductUrl(merchant, cleanTitle, "");
-              }
-              return deal;
-            }
-          } catch {}
-        }
-        return deal;
-      }
-    } catch {
-      clearTimeout(timeoutId);
-      // On network timeout during pre-flight redirect check, retain the original campaign tracking link
-      return deal;
-    }
-  }
-
-  // 3. For direct URLs (or if linksredirect returned 200/404)
+  // Direct, non-tracking destinations only.
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
 
@@ -962,7 +894,7 @@ export async function getLiveProductDealsQueue(options = {}) {
   try {
     const liveCuelinksOffers = await fetchLiveOffers();
     for (const offer of liveCuelinksOffers) {
-      if (!offer || !offer.title) continue;
+      if (!offer?.socialAllowed || !offer.title) continue;
       const merchant = offer.campaign_name || offer.name || "Verified Merchant";
       let trackingUrl = offer.tracking_url || offer.url || "";
       if (trackingUrl.includes("linksredirect.com")) {
@@ -988,7 +920,7 @@ export async function getLiveProductDealsQueue(options = {}) {
         discount: offer.percent_off ? `${offer.percent_off}% OFF` : "Exclusive Savings",
         cardOffer: offer.coupon_code ? `Use Coupon Code: ${offer.coupon_code}` : "Verified Merchant Deal",
         coupon: offer.coupon_code || null,
-        rating: "4.5 / 5.0 (Verified Partner)",
+        rating: "",
         imageUrl: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1200&q=80",
         highlights: [
           offer.description ? offer.description.slice(0, 90) : "Verified seasonal discount offer",
@@ -1002,38 +934,8 @@ export async function getLiveProductDealsQueue(options = {}) {
     console.warn(`[Deals Engine] Cuelinks offers fetch notice: ${err.message}`);
   }
 
-  // 3. High-Payout CPL & High-EPC Tier 1 Campaigns (Credit Cards ₹1,950/lead, Hosting 52.5%, Travel $32.14)
-  try {
-    const { DEFAULT_CAMPAIGNS } = await import("./cuelinks-sync.mjs");
-    for (const [key, camp] of Object.entries(DEFAULT_CAMPAIGNS)) {
-      dynamicDeals.push({
-        id: `camp-${key}`,
-        title: `${camp.name} — ${camp.payout}`,
-        category: camp.category || "Credit Cards & Cashback",
-        market: camp.country === "US" ? "International" : "National",
-        merchant: camp.name,
-        badge: "💳 HIGH REVENUE OFFER",
-        mrp: "Lifetime Free / Zero Annual Fee",
-        dealPrice: "Instant Online Approval",
-        discount: "High Rewards",
-        cardOffer: camp.payout,
-        coupon: null,
-        rating: "4.9 / 5.0 (Verified Partner)",
-        imageUrl: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1200&q=80",
-        highlights: [
-          "100% paperless digital onboarding",
-          `Verified payout rewards: ${camp.payout}`,
-          "Direct partner application link"
-        ],
-        buyUrl: camp.url
-      });
-    }
-  } catch (err) {
-    console.warn(`[Deals Engine] Campaigns fetch notice: ${err.message}`);
-  }
-
-  // 4. Always append verified curated consumer tech and retail deals
+  // Only API offers explicitly approved for social media can use Cuelinks in broadcasts.
   dynamicDeals.push(...CURATED_PRODUCT_DEALS);
-
-  return dynamicDeals;
+  return dynamicDeals.filter(d => !/linksredirect\.com|clnk\.in/i.test(d.buyUrl) ||
+    (d.id.startsWith("cuelinks-") && inspectLink(d.buyUrl)));
 }
