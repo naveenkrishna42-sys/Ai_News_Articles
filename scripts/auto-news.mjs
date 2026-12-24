@@ -41,6 +41,7 @@ import { buildComparisonSystemPrompt, buildRankingSystemPrompt, buildReviewSyste
 import { getBestMonetizedUrl, extractCleanProductName, isUnmonetizableRegionalDeal } from "./lib/deal-extractor.mjs";
 import { generateAndValidateDealArticle } from "./lib/deal-validator.mjs";
 import { getVerifiedProductDeals } from "./lib/cuelinks-sync.mjs";
+import { inspectLink } from "./lib/campaign-policy.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -197,9 +198,9 @@ try {
     let ei = 0;
     let vi = 0;
     while (ei < existingDeals.length || vi < verifiedDeals.length) {
-      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
-      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
       if (vi < verifiedDeals.length) interleavedDeals.push(verifiedDeals[vi++]);
+      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
+      if (ei < existingDeals.length) interleavedDeals.push(existingDeals[ei++]);
     }
     byCategory.set("Product Deals & Offers", interleavedDeals);
     console.log(`Interleaved ${existingDeals.length} hardware/RSS deals + ${verifiedDeals.length} verified Cuelinks offers into Product Deals & Offers.`);
@@ -908,9 +909,13 @@ async function writeDealStory(item) {
     config.affiliate?.amazonTag || "",
     config.affiliate?.products || {}
   );
+  if (/linksredirect\.com|clnk\.in/i.test(directUrl) && !inspectLink(directUrl)) {
+    throw new Error("Ineligible deal destination");
+  }
   const parsed = await generateAndValidateDealArticle(pool, item, directUrl);
   if (!parsed) {
     const nicheSystem = NICHE_SYSTEM_PROMPTS[item.category];
+    if (item.affiliateCountries) throw new Error("Deal validation failed. Retry with current campaign terms.");
     return writeStory(item, nicheSystem ? { systemPrompt: nicheSystem } : {});
   }
 
@@ -950,7 +955,14 @@ async function writeDealStory(item) {
   const verdictHtml = parsed.verdict ? `<h3>Final Buying Verdict</h3><p>${escapeHtml(parsed.verdict)}</p>` : "";
   const buyBoxHtml = renderBuyBox([productName], config, item.category, directUrl, title);
 
-  const bodyHtml = `${topDealBar}\n${ratingText}\n${parsed.articleBody}\n${prosConsBox}\n${verdictHtml}\n${buyBoxHtml}`;
+  let bodyHtml = `${topDealBar}\n${ratingText}\n${parsed.articleBody}\n${prosConsBox}\n${verdictHtml}\n${buyBoxHtml}`;
+  if (item.affiliateCountries && directUrl) {
+    const flags = `data-offer-end="${item.validUntil.slice(0, 10)}" data-markets="${item.affiliateCountries.join(",")}"`;
+    const attr = `href="${escapeHtml(directUrl)}"`;
+    bodyHtml = bodyHtml.replaceAll(attr, () => `${attr} ${flags}`);
+    const code = item.couponCode ? ` · Code <strong>${escapeHtml(item.couponCode)}</strong>` : "";
+    bodyHtml = `<p><small>Affiliate offer · We may earn a commission on qualifying purchases. Offer ends ${escapeHtml(item.validUntil.slice(0, 10))}${code}. Check final terms at checkout.</small></p>` + bodyHtml;
+  }
 
   let heroImage = "";
   let heroCredit = "Pexels";

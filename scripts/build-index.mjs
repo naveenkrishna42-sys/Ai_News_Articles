@@ -45,10 +45,13 @@ import {
 } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { filterPage, allowedLink, inspectLink, linkKey } from "./lib/campaign-policy.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const ARTICLES_DIR = path.join(ROOT, "articles");
+const checksPath = path.join(ROOT, "data", "cuelinks-checks.json");
+const checks = existsSync(checksPath) ? JSON.parse(readFileSync(checksPath, "utf8")) : {};
 
 // Site config (name, featured category order, canonical URL) lives in
 // config/news-config.json — the same control panel auto-news.mjs uses.
@@ -99,6 +102,8 @@ function copyDir(src, dest) {
     const destPath = path.join(dest, entry);
     if (statSync(srcPath).isDirectory()) {
       copyDir(srcPath, destPath);
+    } else if (entry.endsWith(".html")) {
+      writeFileSync(destPath, filterPage(readFileSync(srcPath, "utf8"), checks));
     } else {
       copyFileSync(srcPath, destPath);
     }
@@ -164,7 +169,13 @@ function resetPublicDir(published) {
             `<div class="grid" id="articleGrid" aria-live="polite">${gridHtml}</div>`
           );
         }
-        writeFileSync(path.join(PUBLIC_DIR, file), html, "utf-8");
+        writeFileSync(path.join(PUBLIC_DIR, file), filterPage(html, checks), "utf-8");
+      } else if (file === "related.js") {
+        const today = new Date().toISOString().slice(0, 10);
+        const script = readFileSync(srcPath, "utf8").replace(/^.*url: "(https:\/\/linksredirect\.com[^"]+)".*$/gm,
+          (line, url) => allowedLink(url, checks, today)
+            ? line.replace("{ label:", '{ markets: "' + checks[linkKey(inspectLink(url).target)].markets + '", label:') : "");
+        writeFileSync(path.join(PUBLIC_DIR, file), script);
       } else if (hasAds && file === "ads.txt") {
         let txt = readFileSync(srcPath, "utf-8");
         const cleanPubId = publisherId.replace(/^ca-/, "");

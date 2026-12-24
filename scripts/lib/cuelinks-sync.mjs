@@ -11,6 +11,7 @@
  * Captures revenue from BOTH CPL Leads (highest ROI) and Sales (CPS).
  */
 
+import { loadVerifiedOffers, inspectLink } from "./campaign-policy.mjs";
 import fs from 'fs';
 import path from 'path';
 
@@ -31,8 +32,7 @@ function loadCuelinksApiKey() {
 }
 
 const CUELINKS_API_KEY = loadCuelinksApiKey();
-const CACHE_FILE = path.resolve('data/cuelinks-offers.json');
-const CACHE_TTL_MS = 3 * 60 * 60 * 1000; // 3 hours cache to avoid rate limits
+
 
 /**
  * Normalizes Zurich Kotak Car Insurance URLs to avoid the expired iCubesWire /motor-insurance/ offer (#7924).
@@ -291,11 +291,11 @@ export function scoreOffer(offer) {
 /**
  * Converts any target URL into an official Cuelinks affiliate link.
  * If shorten=true, requests a branded clnk.in shortlink.
- * Falls back to standard linksredirect.com format if API fails or rate-limits.
+ * A redirect alone does not indicate an affiliated campaign.
  */
 export async function convertLinkToCuelinks(targetUrl, shorten = false, apiKey = CUELINKS_API_KEY) {
   if (!targetUrl || typeof targetUrl !== "string" || !targetUrl.startsWith("http")) return "";
-  const fallback = `https://linksredirect.com/?cid=316413&source=api&url=${encodeURIComponent(targetUrl)}`;
+  const fallback = "";
   if (!apiKey) return fallback;
 
   try {
@@ -318,9 +318,9 @@ export async function convertLinkToCuelinks(targetUrl, shorten = false, apiKey =
 
     if (!res.ok) return fallback;
     const json = await res.json();
-    if (json && json.data) {
+    if (json?.data?.affiliated === true) {
       if (shorten && json.data.short_url) return json.data.short_url;
-      if (json.data.tracking_url) return json.data.tracking_url;
+      if (inspectLink(json.data.tracking_url)) return json.data.tracking_url;
     }
     return fallback;
   } catch (e) {
@@ -353,102 +353,18 @@ export function filterActiveOffers(offers = []) {
   });
 }
 
-/**
- * Fetches live offers & campaigns from Cuelinks API with disk caching.
- * Fetches both high-payout CPL campaigns (Credit Cards & Banking) and live retail offers.
- */
-export async function fetchLiveOffers(apiKey = CUELINKS_API_KEY, countryCode = "", options = {}) {
-  const { allowDefaultFallback = true } = options || {};
-  try {
-    if (fs.existsSync(CACHE_FILE)) {
-      const raw = fs.readFileSync(CACHE_FILE, 'utf8');
-      if (raw && raw.trim().startsWith('{')) {
-        const cached = JSON.parse(raw);
-        if (Date.now() - (cached.timestamp || 0) < CACHE_TTL_MS && Array.isArray(cached.offers) && cached.offers.length > 0) {
-          const active = filterActiveOffers(cached.offers);
-          if (active.length > 0) return active;
-        }
-      }
-    }
-  } catch (e) {}
-
-  if (!apiKey) return allowDefaultFallback ? Object.values(DEFAULT_CAMPAIGNS) : [];
-
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 8000);
-
-  try {
-    // 1. Fetch live CPL campaigns (Credit Cards & Banking Leads)
-    const cplUrl = "https://developers.cuelinks.com/pub_api/v3/campaigns.json?campaign_type=CPL&per_page=50";
-    // 2. Fetch live promotional offers
-    const offersUrl = countryCode
-      ? `https://developers.cuelinks.com/pub_api/v3/offers.json?per_page=50&country=${encodeURIComponent(countryCode)}`
-      : "https://developers.cuelinks.com/pub_api/v3/offers.json?per_page=50";
-
-    const [cplRes, offersRes] = await Promise.allSettled([
-      fetch(cplUrl, { headers: { "Authorization": `Token ${apiKey}`, "Content-Type": "application/json" }, signal: controller.signal }),
-      fetch(offersUrl, { headers: { "Authorization": `Token ${apiKey}`, "Content-Type": "application/json" }, signal: controller.signal })
-    ]);
-    clearTimeout(timeoutId);
-
-    const combined = [];
-
-    // Process CPL campaigns
-    if (cplRes.status === "fulfilled" && cplRes.value.ok) {
-      const cplData = await cplRes.value.json();
-      const campaigns = Array.isArray(cplData.data) ? cplData.data : [];
-      for (const camp of campaigns) {
-        if (!camp.url) continue;
-        const trackingUrl = `https://linksredirect.com/?cid=316413&source=api&url=${encodeURIComponent(camp.url)}`;
-        combined.push({
-          id: camp.id,
-          name: camp.name,
-          title: `${camp.name} — Apply Online (Instant Approval)`,
-          campaign_name: camp.name,
-          payout: `₹${camp.payout} / lead`,
-          commission: "CPL",
-          payout_type: camp.payout_type || "Per Lead",
-          tracking_url: trackingUrl,
-          url: camp.url,
-          category: camp.categories?.[0]?.name || "Credit Cards & Cashback",
-          isCpl: true,
-          status: "active"
-        });
-      }
-    }
-
-    // Process retail offers
-    if (offersRes.status === "fulfilled" && offersRes.value.ok) {
-      const offersData = await offersRes.value.json();
-      const rawOffers = Array.isArray(offersData.data) ? offersData.data : (Array.isArray(offersData.offers) ? offersData.offers : []);
-      for (const o of rawOffers) {
-        combined.push(o);
-      }
-    }
-
-    const active = filterActiveOffers(combined);
-
-    // Save to disk cache atomically
-    try {
-      const dir = path.dirname(CACHE_FILE);
-      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-      const tmpFile = `${CACHE_FILE}.tmp.${Date.now()}`;
-      fs.writeFileSync(tmpFile, JSON.stringify({ timestamp: Date.now(), offers: active }), 'utf8');
-      fs.renameSync(tmpFile, CACHE_FILE);
-    } catch (err) {
-      try {
-        fs.writeFileSync(CACHE_FILE, JSON.stringify({ timestamp: Date.now(), offers: active }), 'utf8');
-      } catch (e) {}
-    }
-
-    return active.length > 0 ? active : (allowDefaultFallback ? Object.values(DEFAULT_CAMPAIGNS) : []);
-  } catch (err) {
-    clearTimeout(timeoutId);
-    return allowDefaultFallback ? Object.values(DEFAULT_CAMPAIGNS) : [];
+// Cache only within a run. Never reuse an earlier run's approvals or fallback claims.
+const pending = new Map();
+export async function fetchLiveOffers(apiKey = CUELINKS_API_KEY) {
+  if (!apiKey) return [];
+  if (!pending.has(apiKey)) {
+    pending.set(apiKey, loadVerifiedOffers(apiKey).catch(() => {
+      console.warn("[Cuelinks] Offer lookup failed. Skipping unverified offers.");
+      return [];
+    }));
   }
+  return pending.get(apiKey);
 }
-
-const UNMONETIZED_CUELINKS_CAMPAIGNS = /\b(flipkart|myntra|croma|reliance\s*digital|1mg|zurich\s*kotak|cashify|agoda|udemy|hostinger|choice\s*hotels|norwegian\s*cruise|appsumo)\b|flipkart\.com|fkrt\.it|myntra\.com|croma\.com|reliancedigital\.in|1mg\.com|zurichkotak\.com|cashify\.in|bluehost\.in|agoda\.com|udemy\.com|hostinger\.com|choicehotels\.com|ncl\.com|appsumo\.com/i;
 
 /**
  * Product-First Verified Deals Selector
@@ -456,8 +372,9 @@ const UNMONETIZED_CUELINKS_CAMPAIGNS = /\b(flipkart|myntra|croma|reliance\s*digi
  * Deduplicates to at most 1 top offer per merchant, scored via scoreOffer(), capped at 10.
  */
 export async function getVerifiedProductDeals() {
-  const liveOffers = await fetchLiveOffers(CUELINKS_API_KEY, "", { allowDefaultFallback: false });
-  const sortedOffers = [...liveOffers].sort((a, b) => scoreOffer(b).score - scoreOffer(a).score);
+  const liveOffers = await fetchLiveOffers();
+  const coverage = offer => ["SG", "US", "CN", "IN", "MY", "VN"].filter(code => offer.countries.includes(code)).length;
+  const sortedOffers = [...liveOffers].sort((a, b) => coverage(b) - coverage(a) || scoreOffer(b).score - scoreOffer(a).score);
   const seenMerchants = new Set();
   const verifiedDeals = [];
 
@@ -471,16 +388,10 @@ export async function getVerifiedProductDeals() {
     const merchantKey = merchant.toLowerCase().trim();
     if (seenMerchants.has(merchantKey)) continue;
 
-    let trackingUrl = offer.tracking_url || offer.url || "";
-    if (UNMONETIZED_CUELINKS_CAMPAIGNS.test(`${merchant} ${trackingUrl}`)) {
-      continue;
-    }
-
+    const trackingUrl = offer.tracking_url;
+    const parsed = inspectLink(trackingUrl);
+    if (!parsed) continue;
     seenMerchants.add(merchantKey);
-
-    if (trackingUrl.includes("linksredirect.com")) {
-      trackingUrl = normalizeZurichKotakUrl(trackingUrl.replace(/cid=\d+/, "cid=316413"));
-    }
 
     // Clean headline
     let cleanTitle = title;
@@ -500,8 +411,9 @@ export async function getVerifiedProductDeals() {
       validUntil: offer.end_date || null,
       directUrl: trackingUrl,
       sourceName: `${merchant} Official Offers`,
-      sourceUrl: trackingUrl,
-      summary: offer.description || `${merchant} verified commercial offer and application link.`,
+      sourceUrl: "",
+      affiliateCountries: offer.countries,
+      summary: [offer.description || title, offer.terms].filter(Boolean).join(" ").replace(/<[^>]*>/g, " ").slice(0, 1800),
       isProductFirstDeal: true
     });
 

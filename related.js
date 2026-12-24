@@ -48,10 +48,8 @@
       }
 
       if (allowDeals) {
-        let tz = "";
-        try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
-        const lang = (navigator.language || "").toUpperCase();
-        const isIndia = tz === "Asia/Kolkata" || tz === "Asia/Calcutta" || lang.endsWith("-IN");
+        const country = document.documentElement.dataset.market || "";
+        const isIndia = country === "IN";
 
         const dealGuides = (map["deals"] || [])
           .filter((a) => a.slug !== slug && (!a.url || !a.url.includes(slug)))
@@ -61,11 +59,11 @@
           ? [
               { label: "🛒 Amazon.in Lightning Deals", url: "https://www.amazon.in/gp/goldbox?tag=sirmohana-21", bg: "#e11d48" },
               { label: "⚡ Tech Under ₹499", url: "https://www.amazon.in/s?k=mobile+accessories+under+499&tag=sirmohana-21", bg: "#0369a1" },
-              { label: "💳 Lifetime-Free Credit Cards", url: "https://linksredirect.com/?cid=316413&subid=tivra_related&source=api&url=https%3A%2F%2Fcconboarding.au.bank.in%2Fauccself%2F", bg: "#7c3aed" },
+              { label: "💳 Check AU Bank card terms", url: "https://linksredirect.com/?cid=316413&subid=tivra_related&source=api&url=https%3A%2F%2Fcconboarding.au.bank.in%2Fauccself%2F", bg: "#7c3aed" },
             ]
           : [
-              { label: "🛒 Amazon.com Today's Deals", url: "https://www.amazon.com/gp/goldbox?tag=sirmohana-21", bg: "#e11d48" },
-              { label: "⭐ Amazon Bestsellers", url: "https://www.amazon.com/gp/bestsellers?tag=sirmohana-21", bg: "#0369a1" },
+              { label: "🛒 Amazon.com Today's Deals", url: "https://www.amazon.com/gp/goldbox", bg: "#e11d48" },
+              { label: "⭐ Amazon Bestsellers", url: "https://www.amazon.com/gp/bestsellers", bg: "#0369a1" },
               { label: "✈️ Trip.com Flight & Hotel Deals", url: "https://linksredirect.com/?cid=316413&subid=tivra_related&source=api&url=https%3A%2F%2Fwww.trip.com", bg: "#0284c7" },
             ];
 
@@ -83,6 +81,10 @@
             : "") +
           '<div style="display:flex;flex-wrap:wrap;gap:10px;">' +
           geoPills
+            .filter(p => p.url.includes("linksredirect.com") ? p.markets?.split(",").includes(country)
+              : country === "IN" || (country === "US" && document.documentElement.dataset.usTag))
+            .map(p => p.url.startsWith("https://www.amazon.com/") ? { ...p,
+              url: p.url + "?tag=" + encodeURIComponent(document.documentElement.dataset.usTag) } : p)
             .map(
               (p) => `<a href="${p.url}" target="_blank" rel="nofollow sponsored noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;background:${p.bg};color:#ffffff;font-weight:700;font-size:.84rem;text-decoration:none;padding:9px 15px;border-radius:8px;"><span>${p.label}</span></a>`
             )
