@@ -1,4 +1,9 @@
 {
+  "e5cd181e206c30e642805f3e828d1848259e553125e73e516e3725f7750e18f2": {
+    "date": "2026-12-25",
+    "affiliated": true,
+    "markets": "IN"
+  },
   "4e6266485baec79b3bd951b9d96b074ead733a84db3adff8b476e687e288e1a6": {
     "date": "2026-12-24",
     "affiliated": true,
@@ -44,6 +49,11 @@
     "affiliated": true,
     "markets": "IN"
   },
+  "fc0508ce0bda0376dedac16c78ec641e071f3afc88a1f8667be75da72745cf31": {
+    "date": "2026-12-24",
+    "affiliated": true,
+    "markets": "IN"
+  },
   "2b18bc8f5bd0b208586d7185f38281b5ab6ed401801eeb604b7ae18bc0135e9e": {
     "date": "2026-12-24",
     "affiliated": true,
@@ -60,16 +70,6 @@
     "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
   },
   "bf2cc68401c0baf475c911b2d50d56eaf90f24ad5e143806d24510f30314e64c": {
-    "date": "2026-12-24",
-    "affiliated": true,
-    "markets": "IN"
-  },
-  "847f8c917df70e612385dd6859e9a11be4a7597b2043886a4d1ff04519dbcd9b": {
-    "date": "2026-12-25",
-    "affiliated": true,
-    "markets": ""
-  },
-  "fc0508ce0bda0376dedac16c78ec641e071f3afc88a1f8667be75da72745cf31": {
     "date": "2026-12-24",
     "affiliated": true,
     "markets": "IN"
@@ -164,11 +164,6 @@
     "affiliated": true,
     "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
   },
-  "755da65a290f2df7dd6577002547cc9ad163166e74a1bc6c526a06602f7d48d4": {
-    "date": "2026-12-25",
-    "affiliated": true,
-    "markets": ""
-  },
   "03840d7092449947b9f8eb2eccac9f3e49383b64851326944e1a2bd645173775": {
     "date": "2026-12-24",
     "affiliated": true,
@@ -219,11 +214,6 @@
     "affiliated": true,
     "markets": "IN"
   },
-  "8da66d0473f2427495ce66d26457bf30d09827de4014c4d03da33f1b3fc40353": {
-    "date": "2026-12-25",
-    "affiliated": true,
-    "markets": ""
-  },
   "fc06c90c9a5441eb5a02e4a9b8e217800e115ecae4ab65ab027642dfb4386af7": {
     "date": "2026-12-24",
     "affiliated": true,
@@ -233,11 +223,6 @@
     "date": "2026-12-24",
     "affiliated": true,
     "markets": "AD,AE,AF,AG,AI,AL,AM,AN,AO,AQ,AR,AS,AT,AU,AW,AX,AZ,BA,BB,BD,BE,BF,BG,BH,BI,BJ,BL,BM,BN,BO,BQ,BR,BS,BT,BV,BW,BY,BZ,CA,CC,CD,CF,CG,CH,CI,CK,CL,CM,CN,CO,CR,CS,CU,CV,CW,CX,CY,CZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,EH,ER,ES,ET,FI,FJ,FK,FM,FO,FR,GA,GB,GD,GE,GF,GG,GH,GI,GL,GM,GN,GP,GQ,GR,GS,GT,GU,GW,GY,HK,HM,HN,HR,HT,HU,ID,IE,IL,IM,IN,IO,IQ,IR,IS,IT,JE,JM,JO,JP,KE,KG,KH,KI,KM,KN,KP,KR,KW,KY,KZ,LA,LB,LC,LI,LK,LR,LS,LT,LU,LV,LY,MA,MC,MD,ME,MF,MG,MH,MK,ML,MM,MN,MO,MP,MQ,MR,MS,MT,MU,MV,MW,MX,MY,MZ,NA,NC,NE,NF,NG,NI,NL,NO,NP,NR,NU,NZ,OM,PA,PE,PF,PG,PH,PK,PL,PM,PN,PR,PS,PT,PW,PY,QA,RE,RO,RS,RU,RW,SA,SB,SC,SD,SE,SG,SH,SI,SJ,SK,SL,SM,SN,SO,SR,ST,SV,SX,SY,SZ,TC,TD,TF,TG,TH,TJ,TK,TL,TM,TN,TO,TR,TT,TV,TW,TZ,UA,UG,UM,US,UY,UZ,VA,VC,VE,VG,VI,VN,VU,WF,WS,XK,YE,YT,ZA,ZM,ZW"
-  },
-  "c8f864236398d2f86b9ffc402ba97260f019d41e6e2ee788ec0e3f97a1c965ec": {
-    "date": "2026-12-25",
-    "affiliated": true,
-    "markets": ""
   },
   "cd1ea5591cbf168167d33665d2227c2dff8b742105602c90eb13bd2699099b95": {
     "date": "2026-12-24",
@@ -263,5 +248,25 @@
     "date": "2026-12-24",
     "affiliated": true,
     "markets": "IN"
+  },
+  "847f8c917df70e612385dd6859e9a11be4a7597b2043886a4d1ff04519dbcd9b": {
+    "date": "2026-12-25",
+    "affiliated": true,
+    "markets": ""
+  },
+  "755da65a290f2df7dd6577002547cc9ad163166e74a1bc6c526a06602f7d48d4": {
+    "date": "2026-12-25",
+    "affiliated": true,
+    "markets": ""
+  },
+  "8da66d0473f2427495ce66d26457bf30d09827de4014c4d03da33f1b3fc40353": {
+    "date": "2026-12-25",
+    "affiliated": true,
+    "markets": ""
+  },
+  "c8f864236398d2f86b9ffc402ba97260f019d41e6e2ee788ec0e3f97a1c965ec": {
+    "date": "2026-12-25",
+    "affiliated": true,
+    "markets": ""
   }
 }
