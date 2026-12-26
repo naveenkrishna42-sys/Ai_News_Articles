@@ -17825,5 +17825,187 @@
   "c": "India",
   "k": "news",
   "p": "vercel-nemotron-free"
+ },
+ "38db51ff9d094874": {
+  "t": "US Nationals Detained in Jaipur for Child Abuse Ring",
+  "d": "2026-12-26",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "695657eecff60bc9": {
+  "t": "Shafali Verma, Richa Ghosh Power India to 1-0 Series Lead",
+  "d": "2026-12-26",
+  "c": "Sports",
+  "k": "news",
+  "p": "gemini"
+ },
+ "618a1853c9fe1e1b": {
+  "t": "Avengers: Doomsday Box Office Milestone Hits North America",
+  "d": "2026-12-26",
+  "c": "Entertainment",
+  "k": "news",
+  "p": "gemini"
+ },
+ "44c9bb41828e23e9": {
+  "t": "AI Medical Chatbots Fail Safety Protocols Under Patient Pressure",
+  "d": "2026-12-26",
+  "c": "Health",
+  "k": "news",
+  "p": "gemini"
+ },
+ "84a53c10368b49a3": {
+  "t": "UP Election 2027: Akhilesh Yadav Outlines PDA Strategy in Gujarat",
+  "d": "2026-12-26",
+  "c": "Politics",
+  "k": "news",
+  "p": "gemini"
+ },
+ "acf1edbea159fde2": {
+  "t": "Shah Rukh Khan Defends ‘King’ After Durga Scene Cut, Cites Entertainment Goal",
+  "d": "2026-12-26",
+  "c": "Movies",
+  "k": "news",
+  "p": "groq"
+ },
+ "5f26f7d543676502": {
+  "t": "BSE Sets New Price Bands for 38 Stocks, Including Shalimar Paints and SJ Corp",
+  "d": "2026-12-26",
+  "c": "Business",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "344eb93f27f43459": {
+  "t": "NSE Live Market Update: Trading Quotes and Data Insights",
+  "d": "2026-12-26",
+  "c": "Markets",
+  "k": "news",
+  "p": "gemini"
+ },
+ "547504778c37c64a": {
+  "t": "Hyderabad Cybercrime Drops 62%, Yet Financial Losses Hit ₹161 Cr",
+  "d": "2026-12-26",
+  "c": "Hyderabad",
+  "k": "news",
+  "p": "gemini"
+ },
+ "8fd3315c750ce208": {
+  "t": "AI Integration, Muted Hiring Shape 2026 IT Industry",
+  "d": "2026-12-26",
+  "c": "Bengaluru",
+  "k": "news",
+  "p": "gemini"
+ },
+ "478310450d94e69b": {
+  "t": "Chennai Regional Commissioners Inspect Urban Infrastructure Projects",
+  "d": "2026-12-26",
+  "c": "Chennai",
+  "k": "news",
+  "p": "gemini"
+ },
+ "86b6a3b7d3b07ba8": {
+  "t": "NASA Astronaut Captures Mesmerizing Christmas Aurora From ISS",
+  "d": "2026-12-26",
+  "c": "Science",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ea0ccb9afbda4ea9": {
+  "t": "Upcoming Smartphones in January 2027: Xiaomi 18 Pro, iQOO 16, and More",
+  "d": "2026-12-26",
+  "c": "Technology",
+  "k": "news",
+  "p": "gemini"
+ },
+ "60fd3fe23dfb7b67": {
+  "t": "RBI Allows Indian Banks to Use Foreign Litigation Funders",
+  "d": "2026-12-26",
+  "c": "Banking",
+  "k": "news",
+  "p": "gemini"
+ },
+ "2a4f27ec30cf974a": {
+  "t": "Princess of Wales' Boxing Day Wellies: Stylish, Warm, and 1/3 the Price",
+  "d": "2026-12-26",
+  "c": "Lifestyle",
+  "k": "news",
+  "p": "groq"
+ },
+ "d28635a58b564341": {
+  "t": "Coimbatore Techie Murder: Lake Searched as Political Heat Rises",
+  "d": "2026-12-26",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "28b7aa9b546ac100": {
+  "t": "Congress Unveils 51 Candidates for 2027 Punjab Assembly: A Mix of Veterans and New Faces",
+  "d": "2026-12-26",
+  "c": "India",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "bd5824c79bd58d2a": {
+  "t": "Maldives Reverses Christmas Ban After Swift Global Backlash",
+  "d": "2026-12-26",
+  "c": "World",
+  "k": "news",
+  "p": "gemini"
+ },
+ "891af6a6f697c3a3": {
+  "t": "Nifty 25,000 Support Test: Technical Outlook and Smallcap Bets",
+  "d": "2026-12-26",
+  "c": "Business",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ce404b3f3372976d": {
+  "t": "One UI 9.5 Preview: Samsung's Next Big Upgrade & Top 3 Features",
+  "d": "2026-12-26",
+  "c": "Technology",
+  "k": "news",
+  "p": "gemini"
+ },
+ "7c83793c6faf9787": {
+  "t": "Sydney Sixers Claim BBL Victory Marred by Shocking SCG Collision",
+  "d": "2026-12-26",
+  "c": "Sports",
+  "k": "news",
+  "p": "gemini"
+ },
+ "eef44ff4d0060452": {
+  "t": "HBO's Harry Potter Series Earns Praise From JK Rowling",
+  "d": "2026-12-26",
+  "c": "Entertainment",
+  "k": "news",
+  "p": "gemini"
+ },
+ "a12b1a1aa98b14fe": {
+  "t": "New Clinical Study Links Obesity to Elevated Stomach Cancer Risk",
+  "d": "2026-12-26",
+  "c": "Health",
+  "k": "news",
+  "p": "gemini"
+ },
+ "d20d036f35076005": {
+  "t": "Shah Rukh Khan Confirms Durga Puja Scene Cut from ‘King’ Amid Controversy",
+  "d": "2026-12-26",
+  "c": "Movies",
+  "k": "news",
+  "p": "groq"
+ },
+ "d9aaee3d24af7a11": {
+  "t": "Sensex Tumbles 460 Points After Three-Day Market Rally",
+  "d": "2026-12-26",
+  "c": "Markets",
+  "k": "news",
+  "p": "gemini"
+ },
+ "524c887a18666954": {
+  "t": "Hyderabad Students Launch ANANTHA COM‑SAT: A New Era for Nano‑Satellites",
+  "d": "2026-12-26",
+  "c": "Hyderabad",
+  "k": "news",
+  "p": "groq-fast"
  }
 }
