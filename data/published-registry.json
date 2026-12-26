@@ -1,241 +1,4 @@
 {
- "f3d1945b1dea5507": {
-  "t": "Pawan Kalyan, Anna Konidala Announce Separation After 13-Year Marriage",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "openrouter-liquid"
- },
- "1dde45a01b274cb9": {
-  "t": "Trump Alleges FBI Probe into Nvidia CEO's Spy Affair",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "f2cc48f735654102": {
-  "t": "India's Diplomatic Push: Modi, Zelenskyy Engage Ahead of Abu Dhabi Talks",
-  "d": "2026-11-10",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
- "0557490ed883607d": {
-  "t": "Bank of America Offers Free GHA Titanium Hotel Status: Is This Elite Perk Worth It?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "53786512328ab2f1": {
-  "t": "FPIs Boost Indian Equities: 83 Stocks Defy Selloff Trend",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "ed5c12cdde2a6efa": {
-  "t": "Indian Equities Dip: Sensex Lower, Nifty Breaks 24,500 Amid Sector Weakness",
-  "d": "2026-11-10",
-  "c": "Markets",
-  "k": "news",
-  "p": "gemini"
- },
- "588bbfb8eca6f7d2": {
-  "t": "Indian Equities Dip: IT Sector Woes Fuel Early Market Decline",
-  "d": "2026-11-10",
-  "c": "Markets",
-  "k": "news",
-  "p": "gemini"
- },
- "475da1b4e067773a": {
-  "t": "Sonia Gandhi's 'Belonging': Unpacking Candid Political & Personal Insights",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "2169ac663c743635": {
-  "t": "GCC's Deepavali Aftermath: 200 Tonnes Cracker Waste Cleared",
-  "d": "2026-11-10",
-  "c": "Chennai",
-  "k": "news",
-  "p": "gemini"
- },
- "1247bbf7db3333af": {
-  "t": "Samvat 2083: 8 triggers that could flip correction into rally by Diwali",
-  "d": "2026-11-10",
-  "c": "Markets",
-  "k": "news",
-  "p": "openrouter-xing4.0-29b-a4b:free"
- },
- "cb29b399d25fedac": {
-  "t": "ECI Flags Separatist Allegations Against Waris Punjab De to Delhi HC",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "601ef60b9405b773": {
-  "t": "Sonia Gandhi's 'Shock' Over Pranab Mukherjee's PM Ambition Ignites Debate",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "deal-trip.com-international-flights-&-stays-2026-11-10": {
-  "t": "Trip.com International: Is This Your Next Global Travel Platform?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-agoda-worldwide-hotel-booking-2026-11-10": {
-  "t": "Agoda Worldwide Hotel Booking Review: Unlocking Global Travel Value",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-bob-card-etihad-travel-perks-2026-11-10": {
-  "t": "BOB Card Etihad Travel Perks Review: Is This Premium Card Worth It?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-makemytrip-flights-&-hotels-2026-11-10": {
-  "t": "MakeMyTrip Flights & Hotels: A Comprehensive Buyer's Guide",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "deal-udemy-tech-&-business-courses-2026-11-10": {
-  "t": "Udemy Tech & Business Courses: Unlocking Value in Online Learning",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "f6b911ae8bbb69e8": {
-  "t": "LG C3 OLED 55-inch Review: Is This 50% Off Deal Worth It?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "89d9839ddf8ed02f": {
-  "t": "Sony WH-1000XM6 Review: Is This $378 Deal Worth It in 2026?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "f2bd39d00bebe37c": {
-  "t": "Dakshin Diaries: Counterpoint Crew's Anticipated Bengaluru Exhibition",
-  "d": "2026-11-10",
-  "c": "Bengaluru",
-  "k": "news",
-  "p": "gemini"
- },
- "800af1210140b39e": {
-  "t": "Nandini Milk: Spider Incident Raises Serious Food Safety Questions",
-  "d": "2026-11-10",
-  "c": "Bengaluru",
-  "k": "news",
-  "p": "gemini"
- },
- "d7eda3996c56d40c": {
-  "t": "Bengaluru's Deepavali Cracker Crisis: Unregulated Sales Spark Major Safety Fears",
-  "d": "2026-11-10",
-  "c": "Bengaluru",
-  "k": "news",
-  "p": "gemini"
- },
- "984470b1a4dcad49": {
-  "t": "Bengaluru's Public Parks: A Crisis of Access?",
-  "d": "2026-11-10",
-  "c": "Bengaluru",
-  "k": "news",
-  "p": "gemini"
- },
- "afcbde6e37b5348f": {
-  "t": "Karnataka HC Curbs ED Powers: No Private Complaints",
-  "d": "2026-11-10",
-  "c": "Bengaluru",
-  "k": "news",
-  "p": "gemini"
- },
- "9fd56fb7ba116f44": {
-  "t": "Hoka Bondi 9: Max Cushioning for Joint Pain, Now 20% Off",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "7de5dd89a56bc551": {
-  "t": "Nike Air Force 1 '07 Women's: Is the 11.11 Sale the Time to Buy?",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "deal",
-  "p": "gemini"
- },
- "1c406ef4832735b0": {
-  "t": "Podiatrist-Approved, Stylist-Loved: The Sneaker Brands Redefining Comfort and Style",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "6bd05fbd37b76711": {
-  "t": "Hegseth's Impeachment Battle: 'Punish Our Own Warriors' Remark Sparks Outcry",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "91eece9b289ff57f": {
-  "t": "Sensex, Nifty 50 Outlook: Five Global Cues Shaping India's Market on November 9",
-  "d": "2026-11-10",
-  "c": "Markets",
-  "k": "news",
-  "p": "gemini"
- },
- "d0689738e10122a0": {
-  "t": "Maximize Amex Platinum: Top 10 FHR Hotels for Your Annual Credit",
-  "d": "2026-11-10",
-  "c": "Product Deals & Offers",
-  "k": "news",
-  "p": "gemini"
- },
- "analysis-1b09115134da370c": {
-  "t": "ECI’s Internal Records of 2024 Elections: In 51 Seats of Two States and a UT, Votes Cast Do Not Match Votes Counted",
-  "d": "2026-11-10",
-  "c": "Analysis",
-  "k": "analysis"
- },
- "5665cbb73426e713": {
-  "t": "Carlsen Dominates Blitz Tiebreaker at Total Chess Pilot Debut",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
- "8e451641b1b6cf74": {
-  "t": "Hegseth Under Fire: Iran Policy Sparks Impeachment Battle",
-  "d": "2026-11-10",
-  "c": "Top Stories",
-  "k": "news",
-  "p": "gemini"
- },
- "4435a85d4fffb247": {
-  "t": "Urgent Alert: Google Patches Critical Chrome XML Zero-Day Exploited in the Wild",
-  "d": "2026-11-10",
-  "c": "Breaking News",
-  "k": "news",
-  "p": "gemini"
- },
  "c7655ec53dbb8884": {
   "t": "Sairang-Kolkata Express Derailment in Assam: Safety Under Scrutiny",
   "d": "2026-11-11",
@@ -17315,5 +17078,206 @@
   "c": "Banking",
   "k": "news",
   "p": "gemini"
+ },
+ "a5457826479b2427": {
+  "t": "Paramount+ Annual Subscription Deal: 50% Off Premium Review",
+  "d": "2026-12-26",
+  "c": "Product Deals & Offers",
+  "k": "deal",
+  "p": "gemini"
+ },
+ "ffccaf11d1216ab3": {
+  "t": "Best Women's Running Shoes 2026: Expert Performance Review",
+  "d": "2026-12-26",
+  "c": "Product Deals & Offers",
+  "k": "deal",
+  "p": "gemini"
+ },
+ "8dcf20a8eabb8335": {
+  "t": "Bank of India Suspends Digital Services After Cyber Incidents",
+  "d": "2026-12-26",
+  "c": "Business",
+  "k": "news",
+  "p": "gemini"
+ },
+ "beb726a4d84da508": {
+  "t": "iPhone Users Frustrated by Siri AI Daily Task Limits",
+  "d": "2026-12-26",
+  "c": "Technology",
+  "k": "news",
+  "p": "gemini"
+ },
+ "c19c3bd546dd7d63": {
+  "t": "Budget Fitness Trackers: Top 5 Picks for 2026",
+  "d": "2026-12-26",
+  "c": "Product Deals & Offers",
+  "k": "deal",
+  "p": "gemini-flash-lite"
+ },
+ "7adde1941e37c312": {
+  "t": "India Coach Sets New Standards After Historic ODI Wicket Haul",
+  "d": "2026-12-26",
+  "c": "Sports",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ed7a378a60d751c8": {
+  "t": "Shah Rukh Khan's King Sees Massive Christmas Day 2 Surge",
+  "d": "2026-12-26",
+  "c": "Entertainment",
+  "k": "news",
+  "p": "gemini"
+ },
+ "404b0afb0ac30fec": {
+  "t": "Samsung Galaxy S27: 4K Underwater Video Worth the Price?",
+  "d": "2026-12-26",
+  "c": "Gadget Comparisons",
+  "k": "review",
+  "p": "gemini-flash-lite"
+ },
+ "5ae3ee5b46f7422a": {
+  "t": "Amazon Canada Boxing Day Deals 2026: Top Tech & Home Markdowns",
+  "d": "2026-12-26",
+  "c": "Product Deals & Offers",
+  "k": "deal",
+  "p": "gemini"
+ },
+ "e1b6a2cbf95d0829": {
+  "t": "Itch Receptor Emerges as Potential Melanoma Drug Target",
+  "d": "2026-12-26",
+  "c": "Health",
+  "k": "news",
+  "p": "gemini"
+ },
+ "288d6df7188ff657": {
+  "t": "At least eight killed in illegal rat-hole mine blast in Meghalaya, several feared trapped",
+  "d": "2026-12-26",
+  "c": "India",
+  "k": "news",
+  "p": "vercel-nemotron-free"
+ },
+ "9095892aface74c8": {
+  "t": "UP Elections 2027: Political Currents & Cultural Shifts",
+  "d": "2026-12-26",
+  "c": "Politics",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "42ce5f6d84b9ec97": {
+  "t": "Bollywood Explained: A Deep Dive into India's Film Industry History",
+  "d": "2026-12-26",
+  "c": "Movies",
+  "k": "news",
+  "p": "groq"
+ },
+ "92b5da056849c3a5": {
+  "t": "NSE, BSE Holiday Schedule: Christmas Closures Confirmed",
+  "d": "2026-12-26",
+  "c": "Markets",
+  "k": "news",
+  "p": "gemini-flash-lite"
+ },
+ "9dbb307c34e62d10": {
+  "t": "How to Fly Southeast Asia on Points: 2026 Travel Card Guide",
+  "d": "2026-12-26",
+  "c": "Credit Cards & Cashback",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "722ac37a752871d8": {
+  "t": "Hyderabad Cyber Police Bust Fake Appliance Service Centre Racket",
+  "d": "2026-12-26",
+  "c": "Hyderabad",
+  "k": "news",
+  "p": "gemini"
+ },
+ "7706d0e08b1399d4": {
+  "t": "Fresh Casino Bonus Codes & Weekend Promo Codes Guide 2026",
+  "d": "2026-12-26",
+  "c": "Credit Cards & Cashback",
+  "k": "news",
+  "p": "gemini"
+ },
+ "2fa00667b66634a2": {
+  "t": "Chennai Police Crack Down on Drunken Driving With 307 Cases Booked",
+  "d": "2026-12-26",
+  "c": "Chennai",
+  "k": "news",
+  "p": "gemini"
+ },
+ "5d7a48722b4a7af3": {
+  "t": "Bengaluru New Year 2027: Traffic Curbs and Extended Metro Timings",
+  "d": "2026-12-26",
+  "c": "Bengaluru",
+  "k": "news",
+  "p": "gemini"
+ },
+ "943d6d38fa619df8": {
+  "t": "Astronauts Complete Critical Christmas Eve Spacewalk on ISS",
+  "d": "2026-12-26",
+  "c": "Science",
+  "k": "news",
+  "p": "gemini"
+ },
+ "04a8cd0944d77bc2": {
+  "t": "Top 10 Gemini AI Alternatives Matched to Your Workflow Needs",
+  "d": "2026-12-26",
+  "c": "AI Tips & Tools",
+  "k": "news",
+  "p": "gemini"
+ },
+ "ac933b21fa8512b4": {
+  "t": "RBI Consults Gold Loan NBFCs on Regulatory Relief Options",
+  "d": "2026-12-26",
+  "c": "Banking",
+  "k": "news",
+  "p": "gemini"
+ },
+ "323bbbeb2c11ac51": {
+  "t": "Queen Camilla’s Four Must‑Read Classics for Winter 2026",
+  "d": "2026-12-26",
+  "c": "Lifestyle",
+  "k": "news",
+  "p": "groq"
+ },
+ "07ca8597a718a627": {
+  "t": "UP Man Arrested After Killing Wife and 6‑Year‑Old Son Over Infidelity",
+  "d": "2026-12-26",
+  "c": "Breaking News",
+  "k": "news",
+  "p": "groq-fast"
+ },
+ "db9a359d2e7cbd17": {
+  "t": "Punjab Polls: Congress Releases First List of 51 Candidates",
+  "d": "2026-12-26",
+  "c": "India",
+  "k": "news",
+  "p": "gemini"
+ },
+ "7797839c6d0d90b0": {
+  "t": "Russia Intensifies Ukraine Blitz as Festive Truce Collapses",
+  "d": "2026-12-26",
+  "c": "Top Stories",
+  "k": "news",
+  "p": "gemini"
+ },
+ "horoscopes-2026-12-26": {
+  "t": "daily horoscopes",
+  "d": "2026-12-26",
+  "c": "Astrology",
+  "k": "special",
+  "p": "gemini"
+ },
+ "analysis-d0ed758ecdc3f22f": {
+  "t": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+  "d": "2026-12-26",
+  "c": "Analysis",
+  "k": "analysis"
+ },
+ "analysis-11f22fbe17cdbe36": {
+  "t": "Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP",
+  "d": "2026-12-26",
+  "c": "Analysis",
+  "k": "analysis"
  }
 }
