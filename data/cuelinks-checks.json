@@ -1,5 +1,5 @@
 {
-  "ff0b86b4ed7c0350390d54811899cb05d6232b470457ad5229e00a5bf9d28543": {
+  "058cacdccfa3ff55de35620000658f6ededae6331dd066ee8ccb1e8ba70c88f0": {
     "date": "2026-12-26",
     "affiliated": true,
     "markets": "IN"
@@ -261,6 +261,11 @@
   },
   "f8ad090c2c7980e6116369091f0a78174ad2b38eaed8a433d34215221be6fcd0": {
     "date": "2026-12-25",
+    "affiliated": true,
+    "markets": "IN"
+  },
+  "ff0b86b4ed7c0350390d54811899cb05d6232b470457ad5229e00a5bf9d28543": {
+    "date": "2026-12-26",
     "affiliated": true,
     "markets": "IN"
   },
