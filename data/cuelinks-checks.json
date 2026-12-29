@@ -1,5 +1,5 @@
 {
-  "31f46efca00b3b7e45240819c920668f9a4bd08245612c685f89ffa38ec4cd55": {
+  "1be4c28d99935f9ead88ccbb94f4a42787a4e8d94bfba2edb9f00c33b69576f7": {
     "date": "2026-12-29",
     "affiliated": true,
     "markets": "IN"
@@ -298,6 +298,11 @@
     "date": "2026-12-29",
     "affiliated": true,
     "markets": "SG"
+  },
+  "31f46efca00b3b7e45240819c920668f9a4bd08245612c685f89ffa38ec4cd55": {
+    "date": "2026-12-29",
+    "affiliated": true,
+    "markets": "IN"
   },
   "755da65a290f2df7dd6577002547cc9ad163166e74a1bc6c526a06602f7d48d4": {
     "date": "2026-12-29",
